@@ -164,21 +164,20 @@ em { color: var(--navy-soft); }
 .card.big { grid-column: span 2; grid-row: span 2; }
 .card a {
   position: relative; display: flex; flex-direction: column; height: 100%; text-decoration: none;
-  background: var(--paper); border: 3px solid var(--yellow-line); border-radius: 20px; padding: var(--s1);
-  transition: transform .3s var(--ease), border-color .3s;
+  transition: transform .3s var(--ease);
 }
-.card-img { position: relative; flex: 1; border-radius: 14px; overflow: hidden; aspect-ratio: 202 / 158; }
+.card-img { position: relative; flex: 1; border-radius: 16px; overflow: hidden; aspect-ratio: 202 / 158; }
 .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
 .card-tag {
-  position: absolute; top: 14px; left: 14px; z-index: 1; font-size: 12px; font-weight: 700;
+  position: absolute; top: 12px; left: 12px; z-index: 1; font-size: 12px; font-weight: 700;
   background: var(--paper); padding: 5px 10px; border-radius: 6px; transition: transform .35s var(--ease) .05s;
 }
-.card-body { display: flex; align-items: center; gap: 10px; padding: 12px 8px 6px; }
+.card-body { display: flex; align-items: center; gap: 10px; padding: 12px 2px 0; }
 .card-body h3 { font: 700 var(--t1)/1.3 var(--body); }
 .card.big .card-body h3 { font: 800 var(--t2)/1.1 var(--display); }
 .card-body p { font-size: 13px; color: var(--navy-soft); }
 .card-go { margin-left: auto; flex: none; width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; background: var(--yellow-soft); font-size: 12px; transition: transform .35s var(--pop) .08s, background .2s; }
-.card a:hover { transform: translateY(-6px); border-color: var(--yellow); }
+.card a:hover { transform: translateY(-6px); }
 .card a:hover .card-img img { transform: scale(1.05); }
 .card a:hover .card-tag { transform: translateX(4px); }
 .card a:hover .card-go { transform: rotate(90deg); background: var(--yellow); }
