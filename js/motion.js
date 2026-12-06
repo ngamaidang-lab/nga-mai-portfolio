@@ -6,8 +6,10 @@
   // Title: one span per letter so they can pop in one after another.
   const name = document.querySelector('.hero-name');
   if (name && !still) {
-    name.innerHTML = [...name.textContent].map((ch, i) =>
-      ch === ' ' ? ' ' : `<span class="ch" style="--i:${i}">${ch}</span>`).join('');
+    // letters are wrapped per word so a word never breaks across lines
+    let i = 0;
+    name.innerHTML = name.textContent.split(' ').map(w =>
+      `<span class="word">${[...w].map(ch => `<span class="ch" style="--i:${i++}">${ch}</span>`).join('')}</span>`).join(' ');
   }
 
   // Chibi: click or tap = a jump plus a burst of sparkles.
