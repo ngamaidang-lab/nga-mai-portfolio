@@ -19,7 +19,7 @@ function render() {
   const p = PROJECTS[i];
   const x = projectText(p);
   const next = PROJECTS[(i + 1) % PROJECTS.length];
-  document.title = `${x.title}, Mai Nga`;
+  document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
     <a class="back" href="index.html#work">${t('project.back')}</a>
     <p class="project-meta">${x.meta}</p>
@@ -31,8 +31,8 @@ function render() {
       : media(b, false)).join('')}
     </div>
     <div class="next">
-      <a class="btn btn-yellow" href="index.html#work">${t('project.all')}</a>
-      <a class="btn btn-orange" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
+      <a class="btn btn-light" href="index.html#work">${t('project.all')}</a>
+      <a class="btn btn-main" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
     </div>`;
 }
 
