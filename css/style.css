@@ -82,10 +82,20 @@ em { opacity: .85; }
 .btn-soft:active { transform: scale(.96); }
 
 /* hero */
+/* full-width paper scene behind the hero text */
+.hero-scene { position: relative; overflow: hidden; min-height: clamp(580px, 84vh, 820px); display: flex; align-items: center; }
+.scene { position: absolute; inset: 0; }
+.scene-bg { position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px); object-fit: cover; object-position: 62% 50%; }
+/* the backdrop is only a dim forest, like the page behind the reference album; fade into the page at the bottom */
+.scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(46, 45, 48, 0) 70%, var(--bg) 100%); }
 .hero {
-  max-width: var(--wrap); min-height: 620px; margin: 0 auto; padding: var(--s2) 32px 72px;
+  position: relative; z-index: 1; width: 100%;
+  max-width: var(--wrap); margin: 0 auto; padding: var(--s3) 32px;
   display: grid; grid-template-columns: 48fr 52fr; gap: var(--s2); align-items: center;
 }
+/* the framed paper scene on the right */
+.diorama { position: relative; width: min(560px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 28px; overflow: hidden; clip-path: inset(0 round 28px); box-shadow: 0 30px 60px rgba(10, 8, 14, .45); }
+.diorama > .layer { position: absolute; inset: -14px; width: calc(100% + 28px); height: calc(100% + 28px); object-fit: cover; }
 /* ribbon sits on the title so both read as one game logo */
 .logo { position: relative; display: inline-block; padding-top: 28px; margin-bottom: 20px; }
 .ribbon {
@@ -103,13 +113,12 @@ em { opacity: .85; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .hero-art { position: relative; }
-.diorama { width: min(560px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 28px; overflow: hidden; isolation: isolate; }
-.diorama .layer { position: absolute; will-change: transform; }
-.diorama > .layer { inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px); object-fit: cover; }
 /* the girl stands in the clearing; the wrapper idles, the image takes the parallax */
-.girl-wrap { position: absolute; left: 50%; bottom: 9%; width: 44%; translate: -50% 0; }
-.girl-wrap .layer { position: relative; width: 100%; height: auto; filter: drop-shadow(0 10px 8px rgba(30, 28, 36, .45)); }
+.girl-wrap { position: absolute; z-index: 1; left: 50%; bottom: 8%; width: 44%; translate: -50% 0; }
+.girl-wrap .layer { position: relative; display: block; width: 100%; height: auto; filter: drop-shadow(0 12px 10px rgba(20, 18, 26, .5)); }
+.scene .layer { will-change: transform; }
 .firefly { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #FFE3A0; box-shadow: 0 0 10px 3px rgba(255, 214, 120, .7); }
+.firefly { z-index: 1; }
 .f1 { top: 38%; left: 24%; } .f2 { top: 30%; right: 22%; } .f3 { top: 56%; right: 30%; width: 4px; height: 4px; }
 
 /* entrance 400ms / 12px / 60ms stagger; only the character idles (5px, 4s) */
@@ -119,7 +128,9 @@ em { opacity: .85; }
 .hero-text > * { animation: rise 400ms var(--ease) both; }
 .hero-text > :nth-child(2) { animation-delay: 60ms; } .hero-text > :nth-child(3) { animation-delay: 120ms; }
 .hero-text > :nth-child(4) { animation-delay: 180ms; }
+.scene-bg { animation: fade 700ms ease both; }
 .diorama { animation: rise 500ms var(--ease) 120ms both; }
+@keyframes fade { from { opacity: 0; } }
 .girl-wrap { animation: float 4s ease-in-out 700ms infinite; }
 .firefly { animation: twinkle 3s ease-in-out infinite; }
 .f2 { animation-delay: 1s; } .f3 { animation-delay: 2s; }
@@ -254,7 +265,8 @@ em { opacity: .85; }
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; padding-top: var(--s2); }
   .hero { min-height: 0; }
-  .hero-art { max-width: 420px; width: 100%; justify-self: center; order: -1; }
+  .hero-scene { min-height: 0; }
+  .diorama { max-width: 420px; order: -1; }
   .hero-name { font-size: 72px; }
   .profile { grid-template-columns: 1fr; }
   .bento { grid-template-columns: repeat(2, 1fr); }
