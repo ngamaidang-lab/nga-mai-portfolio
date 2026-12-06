@@ -10,7 +10,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/tennis-saga-ui-design.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#F6C1CD"
   },
   "blocks": [
    {
@@ -362,7 +363,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/the-sheep-project-uiasset-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#D5F6C1"
   },
   "blocks": [
    {
@@ -601,7 +603,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/summoner-era-ariyuu-heros-event-ui-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#C1DFF6"
   },
   "blocks": [
    {
@@ -721,7 +724,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/summoner-era-battle-pass-ui-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#F6CEC1"
   },
   "blocks": [
    {
@@ -800,7 +804,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/summoner-era-zodiac-challenge-ui-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#C1C7F6"
   },
   "blocks": [
    {
@@ -851,7 +856,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/empire-warrior-halloween-challenge-ui-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#E2C1F6"
   },
   "blocks": [
    {
@@ -906,7 +912,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/empire-warrior-battle-pass-ui-outsource.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#F6D3C1"
   },
   "blocks": [
    {
@@ -939,7 +946,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/tangle-rope.webp",
    "w": 900,
-   "h": 704
+   "h": 704,
+   "tint": "#F6D1C1"
   },
   "blocks": [
    {
@@ -961,7 +969,8 @@ window.PROJECTS = [
    "src": "assets/covers/fruitpop-animationvfx.webp",
    "w": 540,
    "h": 422,
-   "video": "assets/covers/fruitpop-animationvfx.mp4"
+   "video": "assets/covers/fruitpop-animationvfx.mp4",
+   "tint": "#F6EAC1"
   },
   "blocks": [
    {
@@ -1025,7 +1034,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/freelance-ui-pixel-2023.webp",
    "w": 815,
-   "h": 638
+   "h": 638,
+   "tint": "#D8F6C1"
   },
   "blocks": [
    {
@@ -1102,7 +1112,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/personal-project-2024.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#F6EBC1"
   },
   "blocks": [
    {
@@ -1177,7 +1188,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/personal-project-1.webp",
    "w": 808,
-   "h": 632
+   "h": 632,
+   "tint": "#F6DCC1"
   },
   "blocks": [
    {
@@ -1263,7 +1275,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/character-design-1.webp",
    "w": 900,
-   "h": 704
+   "h": 704,
+   "tint": "#F6DFC1"
   },
   "blocks": [
    {
@@ -1314,7 +1327,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/personal-painting.webp",
    "w": 900,
-   "h": 704
+   "h": 704,
+   "tint": "#F6C1C3"
   },
   "blocks": [
    {
@@ -1347,7 +1361,8 @@ window.PROJECTS = [
    "t": "img",
    "src": "assets/covers/studyfanart.webp",
    "w": 900,
-   "h": 704
+   "h": 704,
+   "tint": "#C1D2F6"
   },
   "blocks": [
    {
