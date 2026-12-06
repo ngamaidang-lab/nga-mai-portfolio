@@ -367,7 +367,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 359
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9EBF0",
+   "panel": "#F2D9E2",
+   "accent": "#BA2C61",
+   "deep": "#511F32",
+   "soft": "#7C5060",
+   "alt": "#C8E0EF"
+  }
  },
  {
   "slug": "personal-project-2024",
@@ -459,7 +467,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 447
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F4EB",
+   "panel": "#F2E9D9",
+   "accent": "#BA852C",
+   "deep": "#513E1F",
+   "soft": "#7C6C50",
+   "alt": "#C8EAEF"
+  }
  },
  {
   "slug": "personal-project-1",
@@ -562,7 +578,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F4EB",
+   "panel": "#F2E9D9",
+   "accent": "#BA852C",
+   "deep": "#513E1F",
+   "soft": "#7C6C50",
+   "alt": "#C8E0EF"
+  }
  },
  {
   "slug": "the-sheep-project-uiasset-outsource",
@@ -818,7 +842,15 @@ window.PROJECTS = [
     "w": 360,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#EDF9EB",
+   "panel": "#DCF2D9",
+   "accent": "#3FBA2C",
+   "deep": "#26511F",
+   "soft": "#567C50",
+   "alt": "#EFE1C8"
+  }
  },
  {
   "slug": "summoner-era-ariyuu-heros-event-ui-outsource",
@@ -955,7 +987,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#EBF9F7",
+   "panel": "#D9F2EF",
+   "accent": "#2CBAA7",
+   "deep": "#1F514B",
+   "soft": "#507C76",
+   "alt": "#E1EFC8"
+  }
  },
  {
   "slug": "summoner-era-battle-pass-ui-outsource",
@@ -1051,7 +1091,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9EDEB",
+   "panel": "#F2DCD9",
+   "accent": "#BA3D2C",
+   "deep": "#51251F",
+   "soft": "#7C5550",
+   "alt": "#E0C8EF"
+  }
  },
  {
   "slug": "summoner-era-zodiac-challenge-ui-outsource",
@@ -1119,7 +1167,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#EBEDF9",
+   "panel": "#D9DCF2",
+   "accent": "#2C3DBA",
+   "deep": "#1F2551",
+   "soft": "#50557C",
+   "alt": "#C8EFEA"
+  }
  },
  {
   "slug": "empire-warrior-halloween-challenge-ui-outsource",
@@ -1191,7 +1247,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F4EBF9",
+   "panel": "#E9D9F2",
+   "accent": "#852CBA",
+   "deep": "#3E1F51",
+   "soft": "#6C507C",
+   "alt": "#EFCDC8"
+  }
  },
  {
   "slug": "empire-warrior-battle-pass-ui-outsource",
@@ -1241,7 +1305,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9EDEB",
+   "panel": "#F2DCD9",
+   "accent": "#BA3D2C",
+   "deep": "#51251F",
+   "soft": "#7C5550",
+   "alt": "#C8E0EF"
+  }
  },
  {
   "slug": "tangle-rope",
@@ -1269,7 +1341,15 @@ window.PROJECTS = [
     "w": 61,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F0EB",
+   "panel": "#F2E2D9",
+   "accent": "#BA612C",
+   "deep": "#51321F",
+   "soft": "#7C6050",
+   "alt": "#C8E0EF"
+  }
  },
  {
   "slug": "fruitpop-animationvfx",
@@ -1346,7 +1426,15 @@ window.PROJECTS = [
     "w": 360,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9EBF4",
+   "panel": "#F2D9E9",
+   "accent": "#BA2C85",
+   "deep": "#511F3E",
+   "soft": "#7C506C",
+   "alt": "#EFD6C8"
+  }
  },
  {
   "slug": "freelance-ui-pixel-2023",
@@ -1440,7 +1528,15 @@ window.PROJECTS = [
     "w": 640,
     "h": 360
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F0EB",
+   "panel": "#F2E2D9",
+   "accent": "#BA612C",
+   "deep": "#51321F",
+   "soft": "#7C6050",
+   "alt": "#D6EFC8"
+  }
  },
  {
   "slug": "character-design-1",
@@ -1508,7 +1604,15 @@ window.PROJECTS = [
     "w": 442,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F0EB",
+   "panel": "#F2E2D9",
+   "accent": "#BA612C",
+   "deep": "#51321F",
+   "soft": "#7C6050",
+   "alt": "#EFCDC8"
+  }
  },
  {
   "slug": "personal-painting",
@@ -1558,7 +1662,15 @@ window.PROJECTS = [
     "w": 539,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#F9F0EB",
+   "panel": "#F2E2D9",
+   "accent": "#BA612C",
+   "deep": "#51321F",
+   "soft": "#7C6050",
+   "alt": "#C8E0EF"
+  }
  },
  {
   "slug": "studyfanart",
@@ -1632,6 +1744,14 @@ window.PROJECTS = [
     "w": 450,
     "h": 640
    }
-  ]
+  ],
+  "theme": {
+   "bg": "#EBF4F9",
+   "panel": "#D9E9F2",
+   "accent": "#2C85BA",
+   "deep": "#1F3E51",
+   "soft": "#506C7C",
+   "alt": "#EFE0C8"
+  }
  }
 ];

@@ -18,9 +18,20 @@ function render() {
   }
   const p = PROJECTS[i];
   const x = projectText(p);
+  // each project page takes its mood (colours) from the project's own art
+  if (p.theme) {
+    const r = document.documentElement.style, c = p.theme;
+    r.setProperty('--bg', c.bg); r.setProperty('--panel', c.panel); r.setProperty('--panel-hover', c.panel);
+    r.setProperty('--red', c.accent); r.setProperty('--red-depth', c.deep);
+    r.setProperty('--navy', c.deep); r.setProperty('--navy-soft', c.soft);
+    r.setProperty('--on-dark', c.deep); r.setProperty('--on-dark-soft', c.soft);
+    r.setProperty('--tape-a', c.panel); r.setProperty('--tape-b', c.alt);
+    document.body.classList.add('themed');
+  }
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
+    <div class="project-mood" aria-hidden="true" style="background-image: url('${p.cover.src}')"></div>
     <a class="back" href="index.html#work">${t('project.back')}</a>
     <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
     <p class="project-meta">${x.meta}</p>

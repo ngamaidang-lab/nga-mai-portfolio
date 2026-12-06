@@ -477,6 +477,23 @@ em { opacity: .85; }
 .hero-name .ch { animation-delay: calc(.45s + var(--i) * 55ms) !important; }
 .ribbon { animation-delay: .35s !important; }
 
+/* ---------- project pages take their mood from the project's art (theme in data.js) ---------- */
+body.themed { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); background-blend-mode: multiply; transition: background-color .4s; }
+body.themed .topbar { background: linear-gradient(var(--bg) 75%, transparent); }
+body.themed .topbar::before {
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, .7) 1.6px, transparent 2px) 0 0 / 14px 14px,
+    repeating-linear-gradient(-45deg, var(--tape-a) 0 12px, #FFFFFF99 12px 24px, var(--tape-b) 24px 36px, #FFFFFF99 36px 48px);
+}
+body.themed .project { position: relative; }
+.project-mood { position: absolute; z-index: -1; left: 50%; top: -80px; width: 100vw; height: 760px; translate: -50% 0;
+  background-size: cover; background-position: center; filter: blur(80px) saturate(1.5) brightness(1.35); opacity: .3;
+  -webkit-mask: linear-gradient(#000 40%, transparent); mask: linear-gradient(#000 40%, transparent); pointer-events: none; }
+body.themed .project-meta { color: var(--red); }
+body.themed .blocks h2::before { color: var(--red); }
+body.themed .back { background: var(--panel); color: var(--navy); }
+body.themed .btn-soft { background: var(--panel); color: var(--navy); }
+
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */
