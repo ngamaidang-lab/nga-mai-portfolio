@@ -11,25 +11,28 @@ function media(b, inRow) {
   return `<figure class="shot${narrow}">${el}${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
 }
 
-if (i < 0) {
-  root.innerHTML = `<a class="back" href="index.html#work">Back to all work</a><h1 class="project-title">Project not found</h1>`;
-} else {
+function render() {
+  if (i < 0) {
+    root.innerHTML = `<a class="back" href="index.html#work">${t('project.back')}</a><h1 class="project-title">${t('project.missing')}</h1>`;
+    return;
+  }
   const p = PROJECTS[i];
+  const x = projectText(p);
   const next = PROJECTS[(i + 1) % PROJECTS.length];
-  document.title = `${p.title}, Nga Mai`;
+  document.title = `${x.title}, Mai Nga`;
   root.innerHTML = `
-    <a class="back" href="index.html#work">Back to all work</a>
-    <p class="project-meta">${p.meta}</p>
-    <h1 class="project-title">${p.title}</h1>
-    <p class="project-blurb">${p.blurb}</p>
+    <a class="back" href="index.html#work">${t('project.back')}</a>
+    <p class="project-meta">${x.meta}</p>
+    <h1 class="project-title">${x.title}</h1>
+    <p class="project-blurb">${x.blurb}</p>
     <div class="blocks">${p.blocks.map(b =>
       b.t === 'h' ? `<h2>${b.text}</h2>`
-      : b.t === 'row' ? `<div class="row">${b.items.map(x => media(x, true)).join('')}</div>`
+      : b.t === 'row' ? `<div class="row">${b.items.map(m => media(m, true)).join('')}</div>`
       : media(b, false)).join('')}
     </div>
     <div class="next">
-      <a class="btn btn-light" href="index.html#work">All work</a>
-      <a class="btn btn-pink" href="project.html?p=${next.slug}">Next: ${next.title}</a>
+      <a class="btn btn-yellow" href="index.html#work">${t('project.all')}</a>
+      <a class="btn btn-orange" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
     </div>`;
 }
 
@@ -42,3 +45,6 @@ root.addEventListener('click', e => {
   box.showModal();
 });
 box.addEventListener('click', () => box.close());
+
+onLang.push(render);
+applyLang();

@@ -1258,7 +1258,7 @@ window.PROJECTS = [
   "title": "Character design",
   "cat": "character",
   "meta": "Character design",
-  "blurb": "Character concepts and turnarounds.",
+  "blurb": "Character concepts.",
   "cover": {
    "t": "img",
    "src": "assets/covers/character-design-1.webp",

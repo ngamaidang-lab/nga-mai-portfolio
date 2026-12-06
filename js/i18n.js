@@ -1,0 +1,90 @@
+// EN / VI switch. English lives in the HTML and data.js; Vietnamese is here.
+const VI = {
+  'nav.profile': 'Hồ sơ',
+  'nav.work': 'Dự án',
+  'nav.contact': 'Liên hệ',
+  'hero.role': 'Họa sĩ 2D game',
+  'hero.work': 'Xem dự án',
+  'hero.contact': 'Liên hệ',
+  'about.title': 'Giới thiệu',
+  'about.text': 'Là một 2D game artist đầy đam mê với 4–5 năm kinh nghiệm, tôi chuyên thiết kế nhân vật và giao diện game. Tôi tập trung tạo ra những thiết kế chất lượng, cân bằng giữa thẩm mỹ và trải nghiệm người chơi.',
+  'skills.title': 'Kỹ năng',
+  'skills.ui': 'Thiết kế UI',
+  'skills.ai': 'Công cụ AI cho workflow',
+  'exp.title': 'Kinh nghiệm',
+  'exp.ezg': 'UI Artist | EZG Studios | 02/2025 – nay',
+  'exp.ezg1': 'Làm UI chính, art cho các event và phát triển tính năng cho nhiều dự án: Night Fall, Keep the Crown <em>(game thủ thành)</em> và một game mô phỏng siêu thị.',
+  'exp.ezg2': 'Tạo asset game, reskin animation trong Unity và làm VFX đơn giản.',
+  'exp.ezg3': 'Làm technical UI artist trong Unity.',
+  'exp.fl': 'Freelance UI Artist | 2022 – 2025',
+  'exp.fl1': 'Thiết kế UI event cho Zitga Studio <em>(game Summoners Era, Empire Warrior)</em>.',
+  'exp.fl2': 'Thiết kế concept UI đầu tiên cho dự án The Sheep <em>(Zitga Studio)</em>.',
+  'exp.fl3': 'Làm tài nguyên UI <em>(asset, icon kỹ năng và icon game)</em> cho các dự án outsource.',
+  'exp.fl4': 'Phát triển concept và thiết kế UI cho nhiều game PC và mobile.',
+  'exp.mk': 'Thiết kế đồ họa Marketing | 10/2023 – 06/2024',
+  'exp.mk1': 'Thiết kế và chỉnh sửa ấn phẩm truyền thông.',
+  'exp.jr': 'Junior 2D Artist | SaiGon Dragon Studios | 07/2021 – 01/2023',
+  'exp.jr1': 'Tạo asset game, trang phục, concept môi trường và thiết kế nhân vật.',
+  'edu.title': 'Học vấn',
+  'edu.major': 'Thiết kế đồ họa',
+  'edu.school': 'Đại học Mỹ thuật Công nghiệp',
+  'work.title': 'Dự án',
+  'work.all': 'Tất cả',
+  'work.character': 'Nhân vật',
+  'work.art': 'Tranh vẽ',
+  'contact.title': 'Liên hệ',
+  'contact.city': 'Hà Nội',
+  'contact.send': 'Gửi email cho tôi',
+  'project.back': 'Về danh sách dự án',
+  'project.all': 'Tất cả dự án',
+  'project.next': 'Tiếp theo',
+  'project.missing': 'Không tìm thấy dự án',
+};
+const EN = {
+  'project.back': 'Back to all work',
+  'project.all': 'All work',
+  'project.next': 'Next',
+  'project.missing': 'Project not found',
+};
+
+// Project text in Vietnamese, by slug: [title, meta, blurb]. Empty title keeps the English one.
+const PROJECTS_VI = {
+  'tennis-saga-ui-design': ['', 'Thiết kế UI · Outsource', 'Trọn bộ UI cho một game RPG tennis: màn chính, trận đấu, nhân vật, túi đồ, cửa hàng, chiến dịch, cốt truyện, cài đặt, cùng icon kỹ năng.'],
+  'the-sheep-project-uiasset-outsource': ['', 'UI & asset · Zitga Studio', 'Concept UI đầu tiên cho dự án, sau đó làm tài nguyên outsource: vòng quay may mắn, dungeon, mastery, relic, trang bị và icon kỹ năng.'],
+  'summoner-era-ariyuu-heros-event-ui-outsource': ['Summoners Era: Event tướng Ariyuu', 'UI event · Zitga Studio', 'Bộ event tướng: màn chủ đề, điểm danh hằng ngày, kho báu tướng, cửa hàng độc quyền, thử tướng và nhiệm vụ, cùng icon kỹ năng.'],
+  'summoner-era-battle-pass-ui-outsource': ['', 'UI event · Zitga Studio', 'Battle pass theo mùa cho bốn tướng: Renak, Nero, Kazetsu và Grimm.'],
+  'summoner-era-zodiac-challenge-ui-outsource': ['', 'UI event · Zitga Studio', 'Màn đổi thưởng arena, gói universe và nhiệm vụ universe cho event Zodiac.'],
+  'empire-warrior-halloween-challenge-ui-outsource': ['', 'UI event · Zitga Studio', 'Event Halloween: màn chủ đề, đổi thưởng, gói bán và chiến dịch.'],
+  'empire-warrior-battle-pass-ui-outsource': ['', 'UI event · Zitga Studio', 'Các màn battle pass cho Empire Warrior.'],
+  'tangle-rope': ['', 'Thiết kế UI · Outsource', 'Thiết kế UI cho một game giải đố gỡ dây casual.'],
+  'fruitpop-animationvfx': ['', 'Art & animation', 'Art màn loading, màn chọn level và gameplay cho một game mobile casual.'],
+  'freelance-ui-pixel-2023': ['', 'UI & asset · 2023', 'UI và asset pixel art từ các job freelance năm 2023.'],
+  'personal-project-2024': ['', 'Dự án cá nhân · 2024', 'Concept game cá nhân: nhân vật và UI.'],
+  'personal-project-1': ['Dự án cá nhân 1', 'Dự án cá nhân', 'Concept game nông trại và phiêu lưu: nhân vật, menu chính, túi đồ và background.'],
+  'character-design-1': ['Thiết kế nhân vật', 'Thiết kế nhân vật', 'Concept nhân vật.'],
+  'personal-painting': ['Tranh cá nhân', 'Minh họa', 'Tranh vẽ cá nhân.'],
+  'studyfanart': ['', 'Study', 'Bài study và fanart.'],
+};
+
+let LANG = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang')) === 'vi' ? 'vi' : 'en';
+const t = key => (LANG === 'vi' && VI[key]) || EN[key] || key;
+function projectText(p) {
+  const v = LANG === 'vi' && PROJECTS_VI[p.slug];
+  return v ? { title: v[0] || p.title, meta: v[1], blurb: v[2] } : p;
+}
+
+const onLang = [];   // pages register their re-render here
+function applyLang() {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
+    el.innerHTML = LANG === 'vi' && VI[el.dataset.i18n] ? VI[el.dataset.i18n] : el.dataset.en;
+  });
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === LANG));
+  onLang.forEach(fn => fn());
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
+  LANG = b.dataset.lang;
+  localStorage.setItem('lang', LANG);
+  applyLang();
+}));

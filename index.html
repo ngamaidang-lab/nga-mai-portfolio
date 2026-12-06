@@ -3,126 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nga Mai, 2D game artist</title>
-<meta name="description" content="Nga Mai (Đặng Thị Mai Nga), 2D game artist in Ha Noi: game UI, icons and character design.">
+<title>Dang Thi Mai Nga, 2D game artist</title>
+<meta name="description" content="Đặng Thị Mai Nga, 2D game artist in Ha Noi: game UI, icons and character design.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="doodles" aria-hidden="true">
+  <svg class="d1" viewBox="0 0 200 130"><path d="M40 20h120a35 35 0 0 1 33 46l-14 42a20 20 0 0 1-33 7l-22-22H76l-22 22a20 20 0 0 1-33-7L7 66a35 35 0 0 1 33-46z"/><path d="M52 50v30M37 65h30"/><circle cx="140" cy="55" r="7"/><circle cx="158" cy="72" r="7"/></svg>
+  <svg class="d2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38"/><circle cx="50" cy="50" r="14"/></svg>
+  <svg class="d3" viewBox="0 0 100 100"><path d="M38 10h24v28h28v24H62v28H38V62H10V38h28z"/></svg>
+  <svg class="d4" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30"/></svg>
+</div>
+
 <header class="topbar">
-  <a class="brand" href="#top">Nga Mai</a>
   <nav class="nav" aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#profile">Profile</a>
-    <a href="#contact">Contact</a>
+    <a href="#profile" data-i18n="nav.profile">Profile</a>
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
   </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+  </div>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="hero-text">
-      <h1 class="title-logo">Nga Mai</h1>
-      <p class="hero-role">2D game artist</p>
-      <p class="hero-lead">I design game UI, icons and characters for mobile and PC games. Event UI for Summoners Era and Empire Warrior, the first UI concepts for The Sheep, and full screen sets for Tennis Saga.</p>
-      <div class="hero-actions">
-        <a class="btn btn-pink" href="#work">See my work</a>
-        <a class="btn btn-light" href="#contact">Contact me</a>
-      </div>
+    <div class="hero-photo">
+      <img src="assets/img/photo.webp" width="440" height="442" alt="Portrait of Mai Nga">
     </div>
-    <div class="hero-stack" aria-hidden="true">
-      <img src="assets/covers/the-sheep-project-uiasset-outsource.webp" alt="">
-      <img src="assets/covers/summoner-era-ariyuu-heros-event-ui-outsource.webp" alt="">
-      <img src="assets/covers/tennis-saga-ui-design.webp" alt="">
+    <div class="hero-name">
+      <h1>
+        <span class="name-top">Dang Thi</span>
+        <img class="name-sign" src="assets/img/mai-nga.webp" width="700" height="313" alt="Mai Nga">
+      </h1>
+      <p class="hero-role" data-i18n="hero.role">2D game artist</p>
+      <div class="hero-actions">
+        <a class="btn btn-orange" href="#work" data-i18n="hero.work">See my work</a>
+        <a class="btn btn-yellow" href="#contact" data-i18n="hero.contact">Contact me</a>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="work">
-    <div class="section-head">
-      <h2 class="section-title">Work</h2>
+  <section class="cv" id="profile">
+    <div class="cv-side">
+      <h2 class="side-title" data-i18n="about.title">About Me</h2>
+      <p data-i18n="about.text">As a passionate 2D game artist with 4–5 years of experience, I specialize in creating characters and game interfaces. I focus on delivering high-quality designs that balance aesthetics with player experience.</p>
+
+      <h2 class="side-title" data-i18n="skills.title">Skills</h2>
+      <ul class="skills">
+        <li data-i18n="skills.ui">UI design</li>
+        <li>Concept art</li>
+        <li>Adobe Photoshop</li>
+        <li>Adobe Illustrator</li>
+        <li>Unity</li>
+        <li>Figma</li>
+        <li>Spine</li>
+        <li>Blender</li>
+        <li data-i18n="skills.ai">AI tools for workflow</li>
+      </ul>
+    </div>
+
+    <div class="cv-main">
+      <div class="panel">
+        <h2 class="panel-tab" data-i18n="exp.title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <h3 data-i18n="exp.ezg">UI Artist | EZG Studios | Feb 2025 – present</h3>
+            <ul>
+              <li data-i18n="exp.ezg1">Core game UI, art events and new features for several projects, including Night Fall, Keep the Crown <em>(tower defense game)</em> and a supermarket simulation game.</li>
+              <li data-i18n="exp.ezg2">Generated game assets, reskinned animations in Unity and created simple VFX.</li>
+              <li data-i18n="exp.ezg3">Worked as a technical UI artist in Unity.</li>
+            </ul>
+          </li>
+          <li>
+            <h3 data-i18n="exp.fl">Freelance UI Artist | 2022 – 2025</h3>
+            <ul>
+              <li data-i18n="exp.fl1">Created event UI for Zitga Studio <em>(Summoners Era, Empire Warrior games)</em>.</li>
+              <li data-i18n="exp.fl2">Designed the first UI concepts for The Sheep project <em>(Zitga Studio)</em>.</li>
+              <li data-i18n="exp.fl3">Produced UI resources <em>(assets, skill icons and game icons)</em> for outsourced projects.</li>
+              <li data-i18n="exp.fl4">Developed creative UI concepts and designs for various PC and mobile games.</li>
+            </ul>
+          </li>
+          <li>
+            <h3 data-i18n="exp.mk">Marketing Graphic Design | Oct 2023 – Jun 2024</h3>
+            <ul><li data-i18n="exp.mk1">Designed and edited media publications.</li></ul>
+          </li>
+          <li>
+            <h3 data-i18n="exp.jr">Junior 2D Artist | SaiGon Dragon Studios | Jul 2021 – Jan 2023</h3>
+            <ul><li data-i18n="exp.jr1">Created game assets, outfits, environment concepts and character designs.</li></ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-tab" data-i18n="edu.title">Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3 data-i18n="edu.major">Graphic design</h3>
+            <p data-i18n="edu.school">University of Industrial Fine Arts</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2 class="panel-tab" data-i18n="work.title">Work</h2>
       <div class="tabs" role="tablist" aria-label="Filter work">
-        <button class="tab" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="tab" role="tab" aria-selected="true" data-filter="all" data-i18n="work.all">All</button>
         <button class="tab" role="tab" aria-selected="false" data-filter="ui">Game UI</button>
-        <button class="tab" role="tab" aria-selected="false" data-filter="character">Characters</button>
-        <button class="tab" role="tab" aria-selected="false" data-filter="art">Art</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="character" data-i18n="work.character">Characters</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="art" data-i18n="work.art">Art</button>
       </div>
     </div>
     <ul class="grid" id="grid"></ul>
   </section>
 
-  <section class="section" id="profile">
-    <h2 class="section-title">Profile</h2>
-    <div class="profile">
-      <aside class="sheet">
-        <div class="sheet-top">
-          <div class="badge" aria-hidden="true">NM</div>
-          <div>
-            <p class="sheet-name">Đặng Thị Mai Nga</p>
-            <p class="sheet-class">2D game artist, Ha Noi</p>
-          </div>
-        </div>
-        <p class="sheet-about">2D game artist since 2021, working on characters and game interfaces. I focus on designs that balance good looks with a smooth player experience.</p>
-        <h3 class="sheet-h">Skills</h3>
-        <ul class="chips">
-          <li>Game UI design</li><li>Icons &amp; assets</li><li>Concept art</li><li>Character design</li>
-        </ul>
-        <h3 class="sheet-h">Tools</h3>
-        <ul class="slots">
-          <li><span class="slot ps">Ps</span>Photoshop</li>
-          <li><span class="slot ai">Ai</span>Illustrator</li>
-          <li><span class="slot fg">Fg</span>Figma</li>
-          <li><span class="slot sp">Sp</span>Spine</li>
-          <li><span class="slot bl">Bl</span>Blender</li>
-        </ul>
-      </aside>
-
-      <div class="log">
-        <h3 class="log-title">Experience</h3>
-        <ol class="timeline">
-          <li>
-            <p class="when">2022 – now</p>
-            <h4>Freelance UI artist</h4>
-            <ul>
-              <li>Event UI for Zitga Studio's Summoners Era and Empire Warrior.</li>
-              <li>First UI concepts for The Sheep (Zitga Studio), then outsourced UI resources: assets, skill and game icons.</li>
-              <li>UI concepts and designs for Tennis Saga, Tangle Rope and other PC and mobile games.</li>
-            </ul>
-          </li>
-          <li>
-            <p class="when">Oct 2023 – Jun 2024</p>
-            <h4>Marketing graphic designer</h4>
-            <ul><li>Designed and edited media publications.</li></ul>
-          </li>
-          <li>
-            <p class="when">Jul 2021 – Jan 2023</p>
-            <h4>Junior 2D artist, SaiGon Dragon Studios</h4>
-            <ul><li>Game assets, outfits, environment concepts and character designs.</li></ul>
-          </li>
-        </ol>
-        <h3 class="log-title">Education</h3>
-        <div class="edu">
-          <h4>Graphic design</h4>
-          <p>University of Industrial Fine Arts, Ha Noi</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact" id="contact">
-    <h2 class="section-title">Contact</h2>
-    <p class="contact-lead">Have a game that needs UI or 2D art? Send me an email.</p>
-    <a class="contact-mail" href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
-    <div class="hero-actions">
-      <a class="btn btn-pink" href="mailto:ngamaidang@gmail.com">Send an email</a>
-      <a class="btn btn-light" href="https://www.behance.net/ngamai2000" target="_blank" rel="noopener">Behance</a>
-    </div>
+  <section class="contact" id="contact">
+    <h2 class="side-title" data-i18n="contact.title">Contact</h2>
+    <ul class="contact-list">
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6.5 12 13l10-6.5V5H2zM2 8.8V19h20V8.8L12 15.3z"/></svg>
+        <a href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <span data-i18n="contact.city">Ha Noi</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM8.5 19a4.5 4.5 0 0 1-3.2-7.7l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a2.5 2.5 0 0 0 3.5 3.5l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1A4.5 4.5 0 0 1 8.5 19zm7.4-4.8a1 1 0 0 1-.7-1.7l2.1-2.1a2.5 2.5 0 0 0-3.5-3.5l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1a4.5 4.5 0 0 1 6.4 6.4l-2.1 2.1a1 1 0 0 1-.8.2z"/></svg>
+        <a href="https://www.behance.net/ngamai2000" target="_blank" rel="noopener">behance.net/ngamai2000</a>
+      </li>
+    </ul>
+    <a class="btn btn-orange" href="mailto:ngamaidang@gmail.com" data-i18n="contact.send">Send me an email</a>
   </section>
 </main>
 
-<footer class="footer">© Nga Mai</footer>
+<footer class="footer">© Dang Thi Mai Nga</footer>
 
 <script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
