@@ -13,6 +13,4 @@ window.SHIPPED = [
   { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Supermarket Manager', play: 'com.deviloper.supermarket.simulator.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'My Car Empire', play: 'com.deviloper.car.empire.idle.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: 'Throne Arena', play: 'com.throne.arena.strategy.rpg', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: 'Flowdom', play: 'com.deviloper.flowdom', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
 ];
