@@ -67,7 +67,8 @@ em { opacity: .85; }
 }
 /* the header sits on a strip of washi tape: pastel stripes with tiny dots, zigzag-torn ends, slightly askew */
 .topbar::before {
-  content: ""; position: absolute; z-index: -1; top: 9px; bottom: 9px;
+  /* tape is exactly as tall as the row, so the tabs sit flush on its edges (no gap) */
+  content: ""; position: absolute; z-index: -1; top: 16px; bottom: 16px;
   left: max(12px, calc((100vw - var(--wrap)) / 2 + 12px)); right: max(12px, calc((100vw - var(--wrap)) / 2 + 12px));
   background:
     radial-gradient(circle, rgba(255, 255, 255, .8) 1.4px, transparent 1.9px) 0 0 / 14px 14px,
