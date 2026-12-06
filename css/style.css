@@ -64,7 +64,7 @@ em { opacity: .85; }
   padding: 16px max(32px, calc((100vw - var(--wrap)) / 2 + 32px));
   background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
 }
-.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 22px/1 var(--display); color: var(--navy); background: #FFF6EA; padding: 8px 16px 6px 12px; border-radius: 999px; box-shadow: 0 3px 0 rgba(90, 55, 30, .3); }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 24px/1 var(--display); color: var(--navy); }
 .gem { width: 14px; height: 14px; border-radius: 50%; background: var(--red); box-shadow: inset 0 0 0 3px var(--yellow); }
 .nav { display: flex; gap: 4px; }
 .nav a { display: flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 600; font-size: 15px; padding: 8px 14px; border-radius: 10px; color: var(--on-dark-soft); transition: color .2s, background .2s; }
