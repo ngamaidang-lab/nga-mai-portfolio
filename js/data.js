@@ -864,7 +864,7 @@ window.PROJECTS = [
    "alt": "#EFE1C8"
   },
   "stage": {
-   "bg": "#060809",
+   "bg": "#51617D",
    "dark": true
   }
  },
