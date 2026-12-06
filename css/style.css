@@ -116,7 +116,9 @@ em { opacity: .85; }
 /* the girl stands in the clearing; the wrapper idles, the image takes the parallax */
 .girl-wrap { position: absolute; z-index: 1; left: 50%; bottom: 8%; width: 44%; translate: -50% 0; }
 .girl-wrap .layer { position: relative; display: block; width: 100%; height: auto; filter: drop-shadow(0 12px 10px rgba(20, 18, 26, .5)); }
-.scene .layer { will-change: transform; }
+.scene .layer, .diorama .layer { will-change: transform; }
+/* layers are oversized for parallax travel, so lift the global img max-width */
+.scene-bg, .diorama > .layer { max-width: none; }
 .firefly { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #FFE3A0; box-shadow: 0 0 10px 3px rgba(255, 214, 120, .7); }
 .firefly { z-index: 1; }
 .f1 { top: 38%; left: 24%; } .f2 { top: 30%; right: 22%; } .f3 { top: 56%; right: 30%; width: 4px; height: 4px; }
