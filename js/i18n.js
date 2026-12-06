@@ -10,6 +10,7 @@ const VI = {
   'story.c3': 'Chương 3 · Từ trang giấy thành game',
   'story.c4': 'Phần kết · Cùng viết chương tiếp theo',
   'story.tbc': 'Còn tiếp…',
+  'scene.work': 'Mỗi dự án là một thế giới nhỏ mình ghim vào cuốn sổ vẽ.',
   'guide.profile': 'Chào! Mình nè',
   'guide.work': 'Truyện mình thích nhất!',
   'guide.shipped': 'Mấy game này đang chạy đó!',

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=44">
+<link rel="stylesheet" href="css/style.css?v=45">
 <script>try { if (sessionStorage.getItem("opened")) document.documentElement.classList.add("no-intro"); sessionStorage.setItem("opened", "1"); } catch (e) {}</script>
 </head>
 <body>
@@ -156,11 +156,14 @@
   <!-- pencil line: the chibi's pencil stroke leads into the next chapter (drawn on scroll, js/motion.js) -->
   <div class="pencil-link" aria-hidden="true"><svg viewBox="0 0 1000 170" preserveAspectRatio="none"><path d="M 130 0 C 120 50, 260 60, 520 70 S 860 95, 880 150"/></svg><span class="pencil-end end-right">✦</span></div>
   <section class="section" id="work">
-    <!-- guide: the chibi from the book leads the reader through the chapters -->
-    <div class="guide guide-read" aria-hidden="true"><img src="assets/img/chibi-read.webp" alt=""><p class="bubble" data-i18n="guide.work">My favourite stories!</p></div>
-    <div class="section-head">
-      <p class="chapter-kicker" data-i18n="story.c2">Chapter 2 · Worlds I've created</p>
-    <h2 class="banner" data-tag="My portfolio!"><span class="sec-no">02</span><span data-i18n="work.title">Work</span></h2>
+    <!-- chapter opener: a full illustrated scene with the title written on it (temporary AI art) -->
+    <div class="scene-opener">
+      <img class="scene-art" src="assets/img/scene-work.webp" width="1672" height="941" alt="The little artist pinning her works into a giant sketchbook">
+      <div class="scene-title">
+        <p class="chapter-kicker" data-i18n="story.c2">Chapter 2 · Worlds I've created</p>
+        <h2 class="banner" data-tag="My portfolio!"><span class="sec-no">02</span><span data-i18n="work.title">Work</span></h2>
+        <p class="scene-line" data-i18n="scene.work">Every project is a little world I pinned into my sketchbook.</p>
+      </div>
     </div>
     <!-- Featured projects as chapters, then the rest as a grid -->
     <div class="chapters" id="chapters"></div>
@@ -217,12 +220,12 @@
 
 <footer class="footer">© Nga Mai</footer>
 
-<script src="js/data.js?v=44"></script>
-<script src="js/shipped.js?v=44"></script>
-<script src="js/featured.js?v=44"></script>
-<script src="js/i18n.js?v=44"></script>
-<script src="js/main.js?v=44"></script>
-<script src="js/parallax.js?v=44"></script>
-<script src="js/motion.js?v=44"></script>
+<script src="js/data.js?v=45"></script>
+<script src="js/shipped.js?v=45"></script>
+<script src="js/featured.js?v=45"></script>
+<script src="js/i18n.js?v=45"></script>
+<script src="js/main.js?v=45"></script>
+<script src="js/parallax.js?v=45"></script>
+<script src="js/motion.js?v=45"></script>
 </body>
 </html>
