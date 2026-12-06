@@ -25,7 +25,6 @@ function render() {
     r.setProperty('--red', c.accent); r.setProperty('--red-depth', c.deep);
     r.setProperty('--navy', c.deep); r.setProperty('--navy-soft', c.soft);
     r.setProperty('--on-dark', c.deep); r.setProperty('--on-dark-soft', c.soft);
-    r.setProperty('--tape-a', c.panel); r.setProperty('--tape-b', c.alt);
     document.body.classList.add('themed');
   }
   // the page takes the project's own background colour, so the art runs straight into the page

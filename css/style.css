@@ -488,11 +488,6 @@ em { opacity: .85; }
 /* ---------- project pages take their mood from the project's art (theme in data.js) ---------- */
 body.themed { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg); background-blend-mode: multiply; transition: background-color .4s; }
 body.themed .topbar { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg); background-blend-mode: multiply; }
-body.themed .topbar::before {
-  background:
-    radial-gradient(circle, rgba(255, 255, 255, .7) 1.6px, transparent 2px) 0 0 / 14px 14px,
-    repeating-linear-gradient(-45deg, var(--tape-a) 0 12px, #FFFFFF99 12px 24px, var(--tape-b) 24px 36px, #FFFFFF99 36px 48px);
-}
 body.themed .project { position: relative; }
 body.themed .project-meta { color: var(--red); }
 body.themed .blocks h2::before { color: var(--red); }
@@ -523,6 +518,9 @@ body.stage-dark .back, body.stage-dark .btn-soft { background: rgba(255, 255, 25
 body.stage-dark .project-meta { color: #FFD45C; }
 body.stage-dark .footer { color: #CBBFAE; }
 body.stage-light { color: var(--navy); }
+/* the header tape is the same pastel washi on every page, fully opaque so a dark stage never shows through */
+body.staged .topbar::before { opacity: 1; }
+body.staged .gem { background: #8B5E3C; }
 /* the sticker tabs keep their own dark ink on any stage */
 body.staged .nav a, body.staged .lang button, body.staged .topbar .brand { color: #5A3A2E; }
 body.staged .lang button[aria-pressed="true"] { color: #5A3A2E; }
