@@ -350,6 +350,23 @@ window.PROJECTS = [
     "w": 1400,
     "h": 534
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/tennis-saga-ui-design-1.webp",
+    "w": 640,
+    "h": 361
+   },
+   {
+    "src": "assets/thumbs/tennis-saga-ui-design-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/tennis-saga-ui-design-3.webp",
+    "w": 640,
+    "h": 359
+   }
   ]
  },
  {
@@ -424,6 +441,23 @@ window.PROJECTS = [
     "src": "assets/work/personal-project-2024/10.webp",
     "w": 1400,
     "h": 416
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/personal-project-2024-1.webp",
+    "w": 640,
+    "h": 427
+   },
+   {
+    "src": "assets/thumbs/personal-project-2024-2.webp",
+    "w": 640,
+    "h": 414
+   },
+   {
+    "src": "assets/thumbs/personal-project-2024-3.webp",
+    "w": 640,
+    "h": 447
    }
   ]
  },
@@ -510,6 +544,23 @@ window.PROJECTS = [
    {
     "t": "h",
     "text": "Concept farm mode"
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/personal-project-1-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/personal-project-1-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/personal-project-1-3.webp",
+    "w": 640,
+    "h": 360
    }
   ]
  },
@@ -750,6 +801,23 @@ window.PROJECTS = [
     "w": 1113,
     "h": 1597
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/the-sheep-project-uiasset-outsource-1.webp",
+    "w": 360,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/the-sheep-project-uiasset-outsource-2.webp",
+    "w": 360,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/the-sheep-project-uiasset-outsource-3.webp",
+    "w": 360,
+    "h": 640
+   }
   ]
  },
  {
@@ -870,6 +938,23 @@ window.PROJECTS = [
     "t": "h",
     "text": "Hero quest"
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/summoner-era-ariyuu-heros-event-ui-outsource-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/summoner-era-ariyuu-heros-event-ui-outsource-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/summoner-era-ariyuu-heros-event-ui-outsource-3.webp",
+    "w": 640,
+    "h": 360
+   }
   ]
  },
  {
@@ -949,6 +1034,23 @@ window.PROJECTS = [
     "t": "h",
     "text": "Grimm battle pass"
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/summoner-era-battle-pass-ui-outsource-1.webp",
+    "w": 640,
+    "h": 359
+   },
+   {
+    "src": "assets/thumbs/summoner-era-battle-pass-ui-outsource-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/summoner-era-battle-pass-ui-outsource-3.webp",
+    "w": 640,
+    "h": 360
+   }
   ]
  },
  {
@@ -999,6 +1101,23 @@ window.PROJECTS = [
    {
     "t": "h",
     "text": "Universe quest"
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/summoner-era-zodiac-challenge-ui-outsource-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/summoner-era-zodiac-challenge-ui-outsource-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/summoner-era-zodiac-challenge-ui-outsource-3.webp",
+    "w": 640,
+    "h": 360
    }
   ]
  },
@@ -1055,6 +1174,23 @@ window.PROJECTS = [
     "t": "h",
     "text": "Campaign halloween"
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/empire-warrior-halloween-challenge-ui-outsource-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/empire-warrior-halloween-challenge-ui-outsource-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/empire-warrior-halloween-challenge-ui-outsource-3.webp",
+    "w": 640,
+    "h": 360
+   }
   ]
  },
  {
@@ -1088,6 +1224,23 @@ window.PROJECTS = [
     "w": 1800,
     "h": 1012
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/empire-warrior-battle-pass-ui-outsource-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/empire-warrior-battle-pass-ui-outsource-2.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/empire-warrior-battle-pass-ui-outsource-3.webp",
+    "w": 640,
+    "h": 360
+   }
   ]
  },
  {
@@ -1108,6 +1261,13 @@ window.PROJECTS = [
     "src": "assets/work/tangle-rope/01.webp",
     "w": 1440,
     "h": 15146
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/tangle-rope-1.webp",
+    "w": 61,
+    "h": 640
    }
   ]
  },
@@ -1173,6 +1333,18 @@ window.PROJECTS = [
     "src": "assets/work/fruitpop-animationvfx/06.webp",
     "w": 1080,
     "h": 1920
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/fruitpop-animationvfx-1.webp",
+    "w": 640,
+    "h": 524
+   },
+   {
+    "src": "assets/thumbs/fruitpop-animationvfx-2.webp",
+    "w": 360,
+    "h": 640
    }
   ]
  },
@@ -1251,6 +1423,23 @@ window.PROJECTS = [
     "w": 1800,
     "h": 537
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/freelance-ui-pixel-2023-1.webp",
+    "w": 640,
+    "h": 360
+   },
+   {
+    "src": "assets/thumbs/freelance-ui-pixel-2023-2.webp",
+    "w": 640,
+    "h": 361
+   },
+   {
+    "src": "assets/thumbs/freelance-ui-pixel-2023-3.webp",
+    "w": 640,
+    "h": 360
+   }
   ]
  },
  {
@@ -1302,6 +1491,23 @@ window.PROJECTS = [
     "w": 1800,
     "h": 1489
    }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/character-design-1-1.webp",
+    "w": 640,
+    "h": 592
+   },
+   {
+    "src": "assets/thumbs/character-design-1-2.webp",
+    "w": 488,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/character-design-1-3.webp",
+    "w": 442,
+    "h": 640
+   }
   ]
  },
  {
@@ -1334,6 +1540,23 @@ window.PROJECTS = [
     "src": "assets/work/personal-painting/03.webp",
     "w": 1800,
     "h": 2137
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/personal-painting-1.webp",
+    "w": 460,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/personal-painting-2.webp",
+    "w": 595,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/personal-painting-3.webp",
+    "w": 539,
+    "h": 640
    }
   ]
  },
@@ -1391,6 +1614,23 @@ window.PROJECTS = [
     "src": "assets/work/studyfanart/07.webp",
     "w": 1800,
     "h": 1204
+   }
+  ],
+  "thumbs": [
+   {
+    "src": "assets/thumbs/studyfanart-1.webp",
+    "w": 640,
+    "h": 428
+   },
+   {
+    "src": "assets/thumbs/studyfanart-2.webp",
+    "w": 438,
+    "h": 640
+   },
+   {
+    "src": "assets/thumbs/studyfanart-3.webp",
+    "w": 450,
+    "h": 640
    }
   ]
  }

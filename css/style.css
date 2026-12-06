@@ -218,6 +218,35 @@ em { opacity: .85; }
 .card a:active .card-img img { transform: scale(1.015); }
 .card[hidden] { display: none; }
 
+/* featured chapters: big art on one side, facts on the other, alternating */
+.chapters { display: grid; gap: 72px; margin: 8px 0 88px; }
+.chapter { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: center; }
+.chapter.flip { grid-template-columns: 5fr 7fr; }
+.chapter.flip .chapter-art { order: 2; }
+.chapter-art { display: block; border-radius: 24px; overflow: hidden; aspect-ratio: 202 / 158; background: var(--panel); }
+.chapter-art img { width: 100%; height: 100%; object-fit: cover; transition: transform 400ms var(--ease); }
+.chapter-art:hover img { transform: scale(1.03); }
+.chapter-no { font: 800 var(--t1)/1 var(--display); color: var(--navy-soft); letter-spacing: .08em; margin-bottom: 10px; }
+.chapter-info h3 { font: 800 var(--t3)/1.05 var(--display); margin-bottom: 12px; }
+.chapter-blurb { color: var(--on-dark-soft); margin-bottom: 20px; max-width: 46ch; }
+.chapter-facts { display: grid; grid-template-columns: 92px 1fr; gap: 8px 16px; margin: 0 0 22px; font-size: 14px; }
+.chapter-facts dt { font-weight: 700; color: var(--navy-soft); }
+.chapter-facts dd { margin: 0; }
+.chapter-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 26px; }
+.chapter-thumbs img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 12px; background: var(--panel); transition: transform 200ms var(--ease); }
+.chapter-thumbs img:hover { transform: translateY(-3px); }
+.more-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: var(--s2); }
+.more-title { font: 800 var(--t2)/1 var(--display); }
+
+/* hover peek: two screens from inside the project fade over the cover in turn */
+.card-img .peek { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; }
+@keyframes peek-a { 0%, 8% { opacity: 0; } 14%, 50% { opacity: 1; } 56%, 100% { opacity: 0; } }
+@keyframes peek-b { 0%, 50% { opacity: 0; } 56%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@media (hover: hover) {
+  .card a:hover .peek-1 { animation: peek-a 3.2s ease-in-out infinite; }
+  .card a:hover .peek-2 { animation: peek-b 3.2s ease-in-out infinite; }
+}
+
 /* shipped games */
 .credits { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--s3); }
 .credit { break-inside: avoid; display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 2px dashed var(--paper-2); }
@@ -275,6 +304,8 @@ em { opacity: .85; }
   .hero-name { font-size: 72px; }
   .profile { grid-template-columns: 1fr; }
   .bento { grid-template-columns: repeat(2, 1fr); }
+  .chapter, .chapter.flip { grid-template-columns: 1fr; gap: 24px; }
+  .chapter.flip .chapter-art { order: 0; }
   .credits { columns: 1; }
 }
 /* mobile: stack, nav moves to a fixed bar at the bottom */

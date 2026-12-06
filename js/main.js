@@ -1,23 +1,55 @@
-// Home page: render the work bento and shipped games, wire the filter tabs.
+// Home page: featured chapters, the work grid with hover peeks, shipped games, filter tabs.
 const grid = document.getElementById('grid');
+const chapters = document.getElementById('chapters');
 let filter = 'all';
-const BIG = ['tennis-saga-ui-design'];   // "main dishes" of the bento
 const CAT_LABEL = { ui: 'Game UI', character: 'work.character', art: 'work.art' };
+const FEATURED_SLUGS = FEATURED.map(f => f.slug);
 
 function catLabel(cat) {
   const key = CAT_LABEL[cat];
   return key.startsWith('work.') ? (LANG === 'vi' ? VI[key] : { 'work.character': 'Character', 'work.art': 'Art' }[key]) : key;
 }
+const vi = (f, k) => (LANG === 'vi' && f[k + '_vi']) || f[k];
+
+function renderChapters() {
+  chapters.innerHTML = FEATURED.map((f, n) => {
+    const p = PROJECTS.find(x => x.slug === f.slug);
+    const x = projectText(p);
+    const thumbs = (p.thumbs || []).map(t =>
+      `<img src="${t.src}" width="${t.w}" height="${t.h}" alt="" loading="lazy">`).join('');
+    return `
+  <article class="chapter${n % 2 ? ' flip' : ''}">
+    <a class="chapter-art" href="project.html?p=${p.slug}" aria-label="${x.title}">
+      <img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}">
+    </a>
+    <div class="chapter-info">
+      <p class="chapter-no">0${n + 1}</p>
+      <h3>${x.title}</h3>
+      <p class="chapter-blurb">${x.blurb}</p>
+      <dl class="chapter-facts">
+        <dt>${t('feat.role')}</dt><dd>${vi(f, 'role')}</dd>
+        <dt>${t('feat.genre')}</dt><dd>${vi(f, 'genre')}</dd>
+        <dt>${t('feat.work')}</dt><dd>${vi(f, 'work')}</dd>
+        <dt>${t('feat.tools')}</dt><dd>${f.tools}</dd>
+      </dl>
+      <div class="chapter-thumbs">${thumbs}</div>
+      <a class="btn btn-main" href="project.html?p=${p.slug}">${t('feat.view')}</a>
+    </div>
+  </article>`;
+  }).join('');
+}
 
 function renderGrid() {
-  grid.innerHTML = PROJECTS.map(p => {
+  grid.innerHTML = PROJECTS.filter(p => !FEATURED_SLUGS.includes(p.slug)).map(p => {
     const x = projectText(p);
-    const big = BIG.includes(p.slug) ? ' big' : '';
+    // stacked peek images cross-fade over the cover on hover
+    const peek = (p.thumbs || []).slice(0, 2).map((th, i) =>
+      `<img class="peek peek-${i + 1}" src="${th.src}" alt="" loading="lazy">`).join('');
     return `
-  <li class="card${big}" data-cat="${p.cat}"${filter !== 'all' && p.cat !== filter ? ' hidden' : ''}>
+  <li class="card" data-cat="${p.cat}"${filter !== 'all' && p.cat !== filter ? ' hidden' : ''}>
     <a href="project.html?p=${p.slug}">
       <span class="card-tag">${catLabel(p.cat)}</span>
-      <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}"></div>
+      <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}">${peek}</div>
       <div class="card-body">
         <div><h3>${x.title}</h3><p>${x.meta}</p></div>
         <span class="card-go" aria-hidden="true">↗</span>
@@ -50,11 +82,11 @@ function renderShipped() {
   }).join('');
 }
 
-onLang.push(renderGrid, renderShipped);
+onLang.push(renderChapters, renderGrid, renderShipped);
 applyLang();
 
-// Sections fade up once as they scroll into view.
+// Sections and chapters fade up once as they scroll into view.
 const io = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
 }), { threshold: 0.1 });
-document.querySelectorAll('.section').forEach(s => { s.classList.add('reveal'); io.observe(s); });
+document.querySelectorAll('.section, .chapter').forEach(s => { s.classList.add('reveal'); io.observe(s); });
