@@ -8,16 +8,17 @@
 */
 :root {
   /* palette: ngamai's COLOR EXAMPLE (paper puppetry), lamp yellow only as a glow accent */
-  --bg: #2E2D30;
-  --bg-2: #3A3842;
-  --bg-3: #47444F;
-  --cream: #2E2D30;
-  --paper: #FCF4DD;
-  --paper-2: #EFE5C9;
-  --panel: #39363F;
-  --panel-hover: #413E48;
-  --panel-pressed: #4A4652;
-  --tab-hover: #47444F;
+  /* light: page matches the cream sketch paper, panels a step darker, slate ink */
+  --bg: #FDF3D8;
+  --bg-2: #F2E6C8;
+  --bg-3: #E9DBB8;
+  --cream: #FDF3D8;
+  --paper: #FFFAEC;
+  --paper-2: #F7EDD4;
+  --panel: #F5EAD0;
+  --panel-hover: #EFE2C4;
+  --panel-pressed: #E8D9B8;
+  --tab-hover: #E9DBB8;
   --yellow: #F2C46D;
   --yellow-hover: #F7D188;
   --yellow-pressed: #E3B25A;
@@ -27,8 +28,8 @@
   --yellow-line: #B4AD9D;
   --navy: #322F3D;
   --navy-soft: #6D6157;
-  --on-dark: #FCF4DD;
-  --on-dark-soft: #B4AD9D;
+  --on-dark: #322F3D;
+  --on-dark-soft: #6D6157;
   --display: "Baloo 2", "Be Vietnam Pro", sans-serif;
   --body: "Be Vietnam Pro", system-ui, sans-serif;
   --t1: 16px; --t2: 26px; --t3: 41px; --t4: 66px; --t5: 105px;
@@ -66,7 +67,7 @@ em { opacity: .85; }
 .nav-ico { font-size: 10px; color: var(--yellow); }
 .lang { display: flex; width: 84px; height: 32px; padding: 3px; border-radius: 16px; background: var(--bg-2); }
 .lang button { flex: 1; border: 0; background: none; cursor: pointer; font: 700 12px/1 var(--body); color: var(--on-dark-soft); border-radius: 13px; transition: background .15s; }
-.lang button[aria-pressed="true"] { background: var(--paper); color: var(--navy); }
+.lang button[aria-pressed="true"] { background: var(--navy); color: var(--paper); }
 
 /* buttons: primary has a 4px depth, secondary is flat */
 .btn {
@@ -87,20 +88,20 @@ em { opacity: .85; }
 .scene { position: absolute; inset: 0; }
 .scene-bg { position: absolute; inset: -16px; width: calc(100% + 32px); height: calc(100% + 32px); object-fit: cover; object-position: 62% 50%; }
 /* the backdrop is only a dim forest, like the page behind the reference album; fade into the page at the bottom */
-.scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(46, 45, 48, 0) 70%, var(--bg) 100%); }
+.scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(253, 243, 216, 0) 70%, var(--bg) 100%); }
 .hero {
   position: relative; z-index: 1; width: 100%;
   max-width: var(--wrap); margin: 0 auto; padding: var(--s3) 32px;
   display: grid; grid-template-columns: 48fr 52fr; gap: var(--s2); align-items: center;
 }
 /* the framed paper scene on the right */
-.diorama { position: relative; width: min(560px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 28px; overflow: hidden; clip-path: inset(0 round 28px); box-shadow: 0 30px 60px rgba(10, 8, 14, .45); }
+.diorama { position: relative; width: min(560px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 28px; overflow: hidden; clip-path: inset(0 round 28px); box-shadow: 0 24px 48px rgba(80, 64, 40, .22); }
 .diorama > .layer { position: absolute; inset: -14px; width: calc(100% + 28px); height: calc(100% + 28px); object-fit: cover; }
 /* ribbon sits on the title so both read as one game logo */
 .logo { position: relative; display: inline-block; padding-top: 28px; margin-bottom: 20px; }
 .ribbon {
   position: absolute; top: 0; left: 6px; z-index: 1; height: 38px; display: flex; align-items: center;
-  font: 700 18px/1 var(--body); color: var(--navy); background: var(--paper); padding: 0 24px; transform: rotate(-3deg);
+  font: 700 18px/1 var(--body); color: var(--navy); background: var(--yellow); padding: 0 24px; transform: rotate(-3deg);
   clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%);
 }
 .hero-name { font: 800 112px/.95 var(--display); letter-spacing: -.02em; padding-top: 10px; }
@@ -146,8 +147,8 @@ em { opacity: .85; }
 
 /* flat panel: solid fill, no rim, no ornaments */
 .frame { position: relative; background: var(--panel); color: var(--navy); border-radius: 20px; padding: var(--s2); }
-/* panels and cards are dark slate on the dark page: flip the ink tokens inside them */
-.frame, .card a { --navy: var(--on-dark); --navy-soft: var(--on-dark-soft); --paper: #4A4652; --paper-2: #45424D; }
+/* small chips inside panels and cards sit one step lighter than the panel */
+.frame, .card a { --paper: #FFFAEC; --paper-2: #FBF3DF; }
 .frame-title { font: 800 var(--t2)/1.1 var(--display); margin-bottom: 16px; }
 .frame-note { color: var(--navy-soft); font-size: 15px; margin-bottom: 16px; max-width: 60ch; }
 
@@ -160,7 +161,7 @@ em { opacity: .85; }
 .profile { display: grid; grid-template-columns: 1fr 2fr; gap: var(--s2); align-items: start; }
 .profile-side { display: grid; gap: var(--s2); }
 .frame-head { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
-.badge { flex: none; width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: var(--bg); color: var(--yellow); font: 800 22px/1 var(--display); }
+.badge { flex: none; width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: var(--navy); color: var(--yellow); font: 800 22px/1 var(--display); }
 .frame-head h3 { font: 700 19px/1.2 var(--body); }
 .frame-head p, .about > p { font-size: 15px; color: var(--navy-soft); }
 /* skills and tools as inventory slots: skills big, tools small */
@@ -188,7 +189,7 @@ em { opacity: .85; }
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 .tab { min-height: 40px; padding: 0 20px; border: 0; border-radius: 12px; background: var(--bg-2); cursor: pointer; font: 700 14px/1 var(--body); color: var(--on-dark); transition: background-color 150ms ease, transform 120ms ease; }
 .tab:hover { background: var(--tab-hover); }
-.tab[aria-selected="true"] { background: var(--paper); color: var(--navy); }
+.tab[aria-selected="true"] { background: var(--navy); color: var(--paper); }
 .tab:active { transform: scale(.96); }
 .bento { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; grid-auto-flow: dense; }
 .card.big { grid-column: span 2; grid-row: span 2; }
