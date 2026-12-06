@@ -392,6 +392,58 @@ em { opacity: .85; }
 @keyframes guide-bob { 50% { translate: 0 -6px; } }
 @keyframes guide-peek { 0%, 70%, 100% { rotate: 0deg; } 78% { rotate: -6deg; } 86% { rotate: 3deg; } }
 
+/* ---------- story thread (from the GPT storyboard: Sketch -> Create -> Publish -> Collaborate) ---------- */
+.section-head:has(.chapter-kicker) { display: block; }
+.chapter-kicker { font: 700 15px/1 var(--body); color: var(--navy-soft); letter-spacing: .02em; margin-bottom: 10px; }
+/* pencil line between chapters, drawn on scroll; it runs in the gap, never over content */
+.pencil-link { position: relative; max-width: var(--wrap); height: 150px; margin: -28px auto -40px; padding: 0 32px; pointer-events: none; }
+.pencil-link svg { width: 100%; height: 100%; overflow: visible; }
+.pencil-link path { fill: none; stroke: #6D6157; stroke-width: 2.2; stroke-linecap: round; opacity: .7; vector-effect: non-scaling-stroke;
+ }
+.pencil-end { position: absolute; bottom: -6px; font-size: 18px; color: var(--yellow); opacity: 0; transform: scale(.3); transition: opacity .3s, transform .45s var(--pop); }
+.pencil-end.end-left { left: calc(32px + 15.5%); } .pencil-end.end-right { left: calc(32px + 86.5%); }
+.pencil-link.done .pencil-end { opacity: 1; transform: none; }
+.pages > .pencil-link:first-child { margin-top: -10px; }
+
+/* Chapter 3 is the one night scene: the toy chest glows in a dark room */
+.section.night {
+  max-width: none; margin: 0; padding: 72px max(32px, calc((100% - var(--wrap)) / 2 + 32px)) 80px;
+  background:
+    radial-gradient(ellipse 50% 40% at 50% 22%, rgba(255, 200, 110, .22), transparent 70%),
+    radial-gradient(circle, rgba(255, 255, 255, .05) 1.5px, transparent 2px) 0 0 / 26px 26px,
+    #2C2738;
+  color: #F6EAD6;
+}
+.night .banner, .night .chapter-kicker, .night .sec-no { color: #F6EAD6; }
+.night .chapter-kicker { color: #CDBFA8; }
+.night .sec-no { background: #F6EAD6; color: #2C2738; }
+.night::after { display: none; }
+.night .frame { background: #3A3448; outline-color: rgba(246, 234, 214, .25); --navy: #F6EAD6; --navy-soft: #CDBFA8; }
+.night .credit { border-bottom-color: rgba(246, 234, 214, .14); }
+.night .stores a { background: #4A4358; color: #F6EAD6; }
+.night .stores a:hover { background: var(--yellow); color: #2C2738; }
+.night .frame-note { color: #CDBFA8; }
+.night .bubble { background: #F6EAD6; } .night .bubble::after { background: #F6EAD6; }
+.toybox { width: 220px; margin: -10px auto 18px; position: relative; }
+.toybox img { width: 100%; filter: drop-shadow(0 0 40px rgba(255, 190, 90, .45)); }
+.reveal .toybox { opacity: 0; transform: translateY(30px) scale(.85); transition: opacity .5s ease .1s, transform .7s var(--pop) .1s; }
+.reveal.in .toybox { opacity: 1; transform: none; }
+.reveal.in .toybox img { animation: chest-glow 3.2s ease-in-out 1s infinite; }
+@keyframes chest-glow { 50% { filter: drop-shadow(0 0 60px rgba(255, 200, 110, .7)); } }
+
+/* Epilogue: the contact card is a letter, the envelope beside it */
+.letter-scene { position: relative; display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: center; }
+.envelope { width: 100%; rotate: -6deg; filter: drop-shadow(0 8px 10px rgba(80, 50, 30, .2)); }
+.reveal .envelope { opacity: 0; transform: translate(-30px, 20px) rotate(-10deg); transition: opacity .5s ease .2s, transform .7s var(--pop) .2s; }
+.reveal.in .envelope { opacity: 1; transform: none; }
+.letter-paper { text-align: left !important;
+  background: repeating-linear-gradient(180deg, transparent 0 33px, rgba(214, 150, 140, .28) 33px 34px) 0 18px, #FFFBF1 !important; }
+.letter-paper .hero-actions { justify-content: flex-start !important; }
+.signoff { margin-top: 18px; font: 800 24px/1 var(--display); color: var(--navy-soft); rotate: -3deg; text-align: right; }
+.to-be-continued { margin-top: 40px; text-align: center; font: 800 clamp(28px, 4vw, 44px)/1 var(--display); color: var(--navy-soft); font-style: italic; }
+.reveal .to-be-continued { opacity: 0; letter-spacing: .3em; transition: opacity 1s ease .6s, letter-spacing 1.4s var(--ease) .6s; }
+.reveal.in .to-be-continued { opacity: 1; letter-spacing: 0; }
+
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */
@@ -511,6 +563,9 @@ body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(
   .snaps { gap: 14px; } .snap { width: 28%; padding: 5px 5px 0; } .snap span { font-size: 11px; padding: 5px 0 6px; } .snap::before { top: -8px; width: 46px; height: 14px; }
   .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
   .pages { margin: 0 8px; }
+  .pencil-link { height: 90px; margin: -16px auto -24px; padding: 0 12px; }
+  .letter-scene { grid-template-columns: 1fr; } .envelope { width: 140px; justify-self: center; }
+  .section.night { padding-left: 16px; padding-right: 16px; }
   .guide { width: 84px !important; } .guide .bubble { display: none; }
   .guide-peek { right: -6px; top: 10px; } .guide-read { right: 4%; top: 0; } .guide-game { right: 2%; top: -4px; } .guide-letter { left: auto; right: 4%; bottom: auto; top: 10px; }
   .pages::before, .pages::after { display: none; }

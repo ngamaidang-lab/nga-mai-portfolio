@@ -37,3 +37,28 @@
     el.style.setProperty('--d', `${siblings.indexOf(el) * 60}ms`);
   });
 })();
+
+// Pencil lines between chapters: each one draws itself as it scrolls through the viewport.
+(() => {
+  const links = [...document.querySelectorAll('.pencil-link')].map(el => {
+    const path = el.querySelector('path');
+    const len = path.getTotalLength();
+    path.style.strokeDasharray = len;
+    return { el, path, len };
+  });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let raf = 0;
+  function draw() {
+    raf = 0;
+    const vh = innerHeight;
+    for (const { el, path, len } of links) {
+      const r = el.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, (vh * 0.9 - r.top) / (r.height + vh * 0.3)));
+      path.style.strokeDashoffset = len * (1 - p);
+      el.classList.toggle('done', p >= 0.98);
+    }
+  }
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(draw); }, { passive: true });
+  addEventListener('resize', draw);
+  draw();
+})();
