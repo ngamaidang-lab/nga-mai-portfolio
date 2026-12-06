@@ -8,16 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=26">
+<link rel="stylesheet" href="css/style.css?v=27">
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="#top"><span class="gem" aria-hidden="true"></span>Nga Mai</a>
+  <span class="year-pill">2025–2026</span>
   <nav class="nav" aria-label="Main">
-    <a href="#profile"><span class="nav-ico" aria-hidden="true">◆</span><span data-i18n="nav.profile">Profile</span></a>
-    <a href="#work"><span class="nav-ico" aria-hidden="true">◆</span><span data-i18n="nav.work">Work</span></a>
-    <a href="#shipped"><span class="nav-ico" aria-hidden="true">◆</span><span data-i18n="nav.shipped">Games</span></a>
-    <a href="#contact"><span class="nav-ico" aria-hidden="true">◆</span><span data-i18n="nav.contact">Contact</span></a>
+    <a href="#profile"><span data-i18n="nav.profile">Profile</span></a>
+    <a href="#work"><span data-i18n="nav.work">Work</span></a>
+    <a href="#shipped"><span data-i18n="nav.shipped">Games</span></a>
+    <a href="#contact"><span data-i18n="nav.contact">Contact</span></a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -58,11 +59,11 @@
 
   <!-- Profile: 1/3 about + skills, 2/3 experience -->
   <section class="section" id="profile">
-    <h2 class="banner"><span data-i18n="profile.title">Profile</span></h2>
+    <h2 class="banner" data-tag="About me!"><span class="sec-no">01</span><span data-i18n="profile.title">Profile</span></h2>
     <div class="profile">
       <div class="profile-side">
         <article class="frame about">
-          <div class="frame-head"><span class="badge">NM</span><div><h3>Đặng Thị Mai Nga</h3><p data-i18n="sheet.class">2D game artist, Ha Noi</p></div></div>
+          <div class="frame-head"><span class="stamp"><img src="assets/img/avatar.webp" width="300" height="300" alt="Nga Mai"></span><div><h3>Đặng Thị Mai Nga</h3><p data-i18n="sheet.class">2D game artist, Ha Noi</p></div></div>
           <p data-i18n="about.text">As a passionate 2D game artist with 4–5 years of experience, I specialize in creating characters and game interfaces. I focus on delivering high-quality designs that balance aesthetics with player experience.</p>
         </article>
         <article class="frame">
@@ -89,7 +90,7 @@
         </article>
       </div>
 
-      <article class="frame frame-main">
+      <article class="frame frame-main notebook">
         <h3 class="frame-title" data-i18n="exp.title">Experience</h3>
         <ol class="quests">
           <li>
@@ -133,7 +134,7 @@
   <!-- Work: bento, main dishes span two columns -->
   <section class="section" id="work">
     <div class="section-head">
-      <h2 class="banner"><span data-i18n="work.title">Work</span></h2>
+      <h2 class="banner" data-tag="My portfolio!"><span class="sec-no">02</span><span data-i18n="work.title">Work</span></h2>
     </div>
     <!-- Featured projects as chapters, then the rest as a grid -->
     <div class="chapters" id="chapters"></div>
@@ -150,7 +151,7 @@
   </section>
 
   <section class="section" id="shipped">
-    <h2 class="banner"><span data-i18n="shipped.title">Shipped games</span></h2>
+    <h2 class="banner" data-tag="Shipped!"><span class="sec-no">03</span><span data-i18n="shipped.title">Shipped games</span></h2>
     <article class="frame frame-main shipped-frame">
       <p class="frame-note" data-i18n="shipped.lead">EZG Studios, 2025 – now. Art from these games can't be shown here, so here are the store links.</p>
       <ul class="credits" id="shipped-list"></ul>
@@ -158,7 +159,7 @@
   </section>
 
   <section class="section contact" id="contact">
-    <h2 class="banner"><span data-i18n="contact.title">Contact</span></h2>
+    <h2 class="banner" data-tag="Say hi!"><span class="sec-no">04</span><span data-i18n="contact.title">Contact</span></h2>
     <article class="frame contact-card">
       <p class="contact-lead" data-i18n="contact.lead">Have a game that needs UI or 2D art? Send me an email.</p>
       <a class="contact-mail" href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
@@ -172,11 +173,11 @@
 
 <footer class="footer">© Nga Mai</footer>
 
-<script src="js/data.js?v=26"></script>
-<script src="js/shipped.js?v=26"></script>
-<script src="js/featured.js?v=26"></script>
-<script src="js/i18n.js?v=26"></script>
-<script src="js/main.js?v=26"></script>
-<script src="js/parallax.js?v=26"></script>
+<script src="js/data.js?v=27"></script>
+<script src="js/shipped.js?v=27"></script>
+<script src="js/featured.js?v=27"></script>
+<script src="js/i18n.js?v=27"></script>
+<script src="js/main.js?v=27"></script>
+<script src="js/parallax.js?v=27"></script>
 </body>
 </html>

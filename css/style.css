@@ -284,6 +284,61 @@ em { opacity: .85; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .reveal.in { opacity: 1; transform: none; }
 
+/* ---------- scrapbook layer (ngamai's binder/portfolio-book ref) ---------- */
+/* nav as coloured index tabs */
+.year-pill { font: 700 12px/1 var(--body); color: #FFF6EA; background: var(--navy); padding: 6px 10px; border-radius: 6px; margin: 0 auto 0 -10px; }
+.topbar .brand { margin-right: 0; }
+.nav { gap: 6px; align-self: flex-end; }
+.nav a { border-radius: 12px 12px 4px 4px; padding: 9px 16px 8px; color: var(--navy); font-weight: 700; }
+.nav a::before { content: "#"; opacity: .7; margin-right: 1px; }
+.nav a:nth-child(1) { background: #FFF0A8; } .nav a:nth-child(2) { background: #CFE6F7; }
+.nav a:nth-child(3) { background: #F9D1D8; } .nav a:nth-child(4) { background: #CFE8B0; }
+.nav a:hover { color: var(--navy); filter: brightness(1.04); transform: translateY(-2px); }
+.nav a { transition: transform 150ms var(--ease); }
+
+/* section titles: number pill + big rounded title + a kraft tag sticker */
+.banner { position: relative; gap: 12px; font-size: clamp(40px, 5vw, 64px); }
+.banner::before, .banner::after { content: none; }
+.sec-no { font: 700 13px/1 var(--body); color: #FFF6EA; background: var(--navy); padding: 7px 10px; border-radius: 6px; align-self: center; }
+.banner[data-tag]::after {
+  content: attr(data-tag); position: relative; top: -14px; margin-left: 6px;
+  font: 800 13px/1 var(--display); color: #FFF6EA; text-transform: uppercase; letter-spacing: .02em;
+  background: #B97A4E; padding: 8px 12px 6px 22px; border-radius: 4px; transform: rotate(-8deg);
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
+  background-image: radial-gradient(circle at 9px 50%, var(--bg) 3px, transparent 3.5px);
+}
+/* little crosshair marks like the ref, top-right of each section */
+.section { position: relative; }
+.section::after { content: "+"; position: absolute; top: 34px; right: 32px; font: 300 28px/1 var(--body); color: #CDB79C; }
+
+/* panels: paper with a stitched dashed inner line */
+.frame, .card a { outline: 1.5px dashed #EBC3B5; outline-offset: -10px; }
+/* experience = notebook page: punched holes down the left edge */
+.notebook { padding-left: 64px; background:
+  radial-gradient(circle at 26px 50%, #F1DFC6 7px, #E2C6A4 7.5px, #E2C6A4 8.5px, transparent 9px) 0 0 / 52px 64px repeat-y,
+  var(--panel); }
+/* avatar as a perforated postage stamp with a paperclip */
+.stamp { position: relative; flex: none; width: 78px; height: 78px; transform: rotate(-4deg);
+  background: radial-gradient(circle, var(--panel) 3px, #fff 3.6px) -5px -5px / 10px 10px; filter: drop-shadow(0 2px 2px rgba(120, 70, 40, .15)); }
+.stamp img { position: absolute; inset: 7px; width: calc(100% - 14px); height: calc(100% - 14px); object-fit: cover; }
+.about { position: relative; }
+.about::before { content: ""; position: absolute; top: -12px; left: 34px; width: 16px; height: 42px; z-index: 2;
+  border: 3px solid #A9B4BE; border-radius: 10px; transform: rotate(-12deg); }
+
+/* project art: a strip of washi tape on top, a push pin on alternate chapters */
+.chapter-art { position: relative; overflow: visible; }
+.chapter-art img { border-radius: 20px; }
+.chapter-art::before { content: ""; position: absolute; z-index: 2; top: -12px; left: 50%; width: 120px; height: 28px; translate: -50% 0; rotate: -3deg;
+  background: repeating-linear-gradient(45deg, rgba(249, 209, 216, .85) 0 8px, rgba(255, 240, 168, .85) 8px 16px); }
+.chapter.flip .chapter-art::before { rotate: 4deg; background: repeating-linear-gradient(45deg, rgba(207, 230, 247, .85) 0 8px, rgba(255, 250, 240, .85) 8px 16px); }
+.chapter-no { display: inline-block; font: 800 15px/1 var(--display); color: var(--navy); background: transparent;
+  border: 1.5px dashed var(--navy-soft); border-radius: 999px; padding: 6px 14px; }
+.chapter-facts dt::after { content: ""; }
+.chapter-facts dd { padding-bottom: 8px; border-bottom: 1px dashed #EBC3B5; }
+.card-tag { background: #CFE6F7; }
+.card[data-cat="character"] .card-tag { background: #F9D1D8; }
+.card[data-cat="art"] .card-tag { background: #CFE8B0; }
+
 @media (max-width: 960px) {
   .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; }
   .twinkle { display: none; }
@@ -302,7 +357,11 @@ em { opacity: .85; }
     position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; justify-content: space-around;
     background: var(--panel); border-radius: 18px; padding: 6px; box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
   }
-  .nav a { flex-direction: column; gap: 2px; font-size: 11px; color: var(--on-dark-soft); padding: 6px 8px; }
+  .nav a { flex-direction: column; gap: 2px; font-size: 11px; color: var(--navy); padding: 8px 10px; border-radius: 10px; }
+  .year-pill { display: none; }
+  .topbar .brand { margin-right: auto; }
+  .banner[data-tag]::after { display: none; }
+  .notebook { padding-left: 52px; }
   .nav a:hover { background: none; color: var(--on-dark); }
   .nav-ico { color: var(--yellow); }
   .nav-ico { font-size: 12px; }
