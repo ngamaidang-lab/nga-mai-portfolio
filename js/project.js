@@ -22,6 +22,7 @@ function render() {
   document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
     <a class="back" href="index.html#work">${t('project.back')}</a>
+    <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
     <p class="project-meta">${x.meta}</p>
     <h1 class="project-title">${x.title}</h1>
     <p class="project-blurb">${x.blurb}</p>
@@ -31,8 +32,8 @@ function render() {
       : media(b, false)).join('')}
     </div>
     <div class="next">
-      <a class="btn btn-light" href="index.html#work">${t('project.all')}</a>
-      <a class="btn btn-main" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
+      <a class="link" href="index.html#work">${t('project.all')}</a>
+      <a class="btn" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
     </div>`;
 }
 

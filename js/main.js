@@ -1,4 +1,4 @@
-// Home page: render the work grid from data.js and wire the filter tabs.
+// Home page: render the work grid and shipped games, wire the filter tabs.
 const grid = document.getElementById('grid');
 let filter = 'all';
 
@@ -8,7 +8,7 @@ function renderGrid() {
     return `
   <li class="card" data-cat="${p.cat}"${filter !== 'all' && p.cat !== filter ? ' hidden' : ''}>
     <a href="project.html?p=${p.slug}">
-      <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy"></div>
+      <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}"></div>
       <h3>${x.title}</h3>
       <p>${x.meta}</p>
     </a>
@@ -28,7 +28,7 @@ function renderShipped() {
   shippedList.innerHTML = SHIPPED.map(g => {
     const role = LANG === 'vi' ? g.role_vi || g.role : g.role;
     return `
-  <li class="game">
+  <li class="credit">
     <h3>${g.name}</h3>
     ${role ? `<p>${role}</p>` : ''}
     <div class="stores">
@@ -41,3 +41,9 @@ function renderShipped() {
 
 onLang.push(renderGrid, renderShipped);
 applyLang();
+
+// Sections fade up once as they scroll into view.
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: 0.12 });
+document.querySelectorAll('.section').forEach(s => { s.classList.add('reveal'); io.observe(s); });
