@@ -32,7 +32,7 @@ function render() {
       : media(b, false)).join('')}
     </div>
     <div class="next">
-      <a class="btn btn-ghost" href="index.html#work">${t('project.all')}</a>
+      <a class="btn btn-soft" href="index.html#work">${t('project.all')}</a>
       <a class="btn btn-main" href="project.html?p=${next.slug}">${t('project.next')}: ${projectText(next).title}</a>
     </div>`;
 }

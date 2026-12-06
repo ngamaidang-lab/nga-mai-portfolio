@@ -20,7 +20,7 @@ function renderGrid() {
       <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}"></div>
       <div class="card-body">
         <div><h3>${x.title}</h3><p>${x.meta}</p></div>
-        <span class="card-go" aria-hidden="true">◆</span>
+        <span class="card-go" aria-hidden="true">↗</span>
       </div>
     </a>
   </li>`;

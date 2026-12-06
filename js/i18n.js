@@ -20,6 +20,7 @@ const VI = {
   'skills.concept': 'Concept art',
   'skills.character': 'Thiết kế nhân vật',
   'skills.ai': 'Công cụ AI cho workflow',
+  'skills.unity': 'Dựng UI trong Unity',
   'tools.title': 'Công cụ',
   'exp.title': 'Kinh nghiệm',
   'exp.ezg.when': '2025 – nay',
