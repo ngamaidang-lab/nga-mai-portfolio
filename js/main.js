@@ -23,5 +23,21 @@ tabs.forEach(tab => tab.addEventListener('click', () => {
   grid.querySelectorAll('.card').forEach(c => { c.hidden = filter !== 'all' && c.dataset.cat !== filter; });
 }));
 
-onLang.push(renderGrid);
+const shippedList = document.getElementById('shipped-list');
+function renderShipped() {
+  shippedList.innerHTML = SHIPPED.map(g => {
+    const role = LANG === 'vi' ? g.role_vi || g.role : g.role;
+    return `
+  <li class="game">
+    <h3>${g.name}</h3>
+    ${role ? `<p>${role}</p>` : ''}
+    <div class="stores">
+      <a href="https://play.google.com/store/apps/details?id=${g.play}" target="_blank" rel="noopener">Google Play</a>
+      ${g.ios ? `<a href="${g.ios}" target="_blank" rel="noopener">App Store</a>` : ''}
+    </div>
+  </li>`;
+  }).join('');
+}
+
+onLang.push(renderGrid, renderShipped);
 applyLang();

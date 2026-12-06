@@ -38,6 +38,8 @@ const VI = {
   'work.all': 'Tất cả',
   'work.character': 'Nhân vật',
   'work.art': 'Tranh vẽ',
+  'shipped.title': 'Game đã phát hành',
+  'shipped.lead': 'Các game tôi tham gia ở EZG Studios. Art của các game này không được đăng ở đây, nhưng game đã có trên store.',
   'contact.title': 'Liên hệ',
   'contact.lead': 'Cần UI hay 2D art cho game? Gửi email cho tôi nhé.',
   'contact.send': 'Gửi email',
