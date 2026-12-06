@@ -1,0 +1,123 @@
+/* Flipbook draft (book.html): the whole site is one storybook; scrolling turns the leaves.
+   Book art is 1672 x 941; pages sit at x 4.5%–50% (left) and 50%–95.5% (right), y 6%–88%.
+   Sizes inside the book use cqw (1cqw = 1% of the book width). */
+
+html:has(.flipbook) { scroll-snap-type: y mandatory; }
+.flipbook .flip-scroll { position: relative; }
+.flipbook .snap { height: 100vh; scroll-snap-align: start; }
+.flipbook .stage {
+  position: sticky; top: 0; height: 100vh; margin-bottom: -100vh; z-index: 1;
+  display: grid; place-items: center; padding-top: 70px;
+}
+.fbook {
+  position: relative; container-type: inline-size;
+  width: min(1280px, 94vw, calc((100vh - 110px) * 1.777));
+  aspect-ratio: 1672 / 941; perspective: 3000px;
+}
+.fbook-art { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; filter: drop-shadow(0 16px 18px rgba(45, 28, 15, .4)); }
+
+/* page boxes */
+.fpage, .leaf { position: absolute; top: 6%; height: 82%; width: 45.5%; }
+.fpage.base-left { left: 4.5%; }
+.fpage.base-right, .leaf { left: 50%; }
+.leaf { transform-origin: 0 50%; transform-style: preserve-3d; will-change: transform; }
+.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; border-radius: 3px 8px 8px 3px; }
+.face.back { transform: rotateY(180deg); border-radius: 8px 3px 3px 8px; }
+.leaf.turning .face { box-shadow: 0 10px 30px rgba(60, 35, 15, .25); }
+
+/* paper: the book's own (quiet) left page art as texture; mirrored on right-hand pages so the
+   spine shading sits at the spine */
+.paper { isolation: isolate; }
+.paper::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: url("../assets/img/hero-book-cut.webp") -4.5cqw -3.38cqw / 100cqw auto no-repeat;
+}
+.front.paper::before, .base-right.paper::before { transform: scaleX(-1); }
+.art-right { background: url("../assets/img/hero-book-cut.webp") -50cqw -3.38cqw / 100cqw auto no-repeat; }
+
+/* page content */
+.fpage, .face { padding: 3.6cqw 3.6cqw 3cqw 4cqw; color: var(--navy); font-size: max(12px, 1.05cqw); line-height: 1.55; }
+.face.back, .fpage.base-left { padding: 3.6cqw 4cqw 3cqw 3.6cqw; }
+.fp-title { display: flex; align-items: center; gap: .8cqw; font: 800 3.4cqw/1 var(--display); margin-bottom: 1.6cqw; }
+.fp-title .sec-no { font-size: max(10px, .9cqw); padding: .45cqw .7cqw; }
+.fp-title .sec-no:empty { display: none; }
+.fp-text { color: var(--navy-soft); margin-bottom: 1.4cqw; }
+.fp-text.small { font-size: .95em; }
+.fp-h { font: 800 1.5cqw/1 var(--display); margin: 1.2cqw 0 .7cqw; }
+.fp-chips { display: flex; flex-wrap: wrap; gap: .5cqw; }
+.fp-chips span { background: rgba(251, 224, 192, .75); border-radius: 999px; padding: .3cqw .9cqw; font-size: .9em; font-weight: 600; }
+.fp-about { display: flex; align-items: center; gap: 1.2cqw; margin-bottom: 1.2cqw; }
+.fp-about h3 { font: 700 1.4cqw/1.2 var(--body); }
+.fp-about p { color: var(--navy-soft); font-size: .92em; }
+.fp-about .stamp { width: 5.4cqw; height: 5.4cqw; }
+.fp-jobs { list-style: none; margin: 0; padding: 0 0 0 1.6cqw; border-left: 2px dashed #E2CBB2; display: grid; gap: 1.2cqw; }
+.fp-jobs li { position: relative; }
+.fp-jobs li::before { content: ""; position: absolute; left: -2.15cqw; top: .35cqw; width: .9cqw; height: .9cqw; border-radius: 50%; background: var(--red); }
+.fp-jobs .when { font-size: .85em; font-weight: 700; color: var(--navy-soft); }
+.fp-jobs h4 { font: 700 1.25cqw/1.25 var(--body); margin: .1cqw 0 .25cqw; }
+.fp-jobs p { color: var(--navy-soft); font-size: .92em; }
+.fp-edu { margin-top: 1.4cqw; padding-top: 1cqw; border-top: 2px dashed #E2CBB2; font-size: .92em; }
+
+/* project cards on the pages */
+.fgrid { display: grid; gap: 1.4cqw; }
+.fgrid.two { grid-template-columns: 1fr; }
+.fgrid.three { grid-template-columns: repeat(3, 1fr); gap: 1.2cqw 1cqw; }
+.fgrid.top { margin-top: .4cqw; }
+.fcard { display: block; text-decoration: none; color: inherit; background: #FFFDF7; padding: .55cqw .55cqw .7cqw; box-shadow: 0 3px 8px rgba(80, 50, 30, .18); transition: transform 250ms var(--pop); }
+.fcard img { width: 100%; aspect-ratio: 202 / 158; object-fit: cover; }
+.fcard.big { display: grid; grid-template-columns: 52% 1fr; gap: 1.2cqw; align-items: center; }
+.fcard.big img { grid-row: span 2; }
+.fcard-t { display: block; font: 800 1.15cqw/1.2 var(--display); margin-top: .5cqw; }
+.fcard.big .fcard-t { font-size: 1.8cqw; margin: 0; align-self: end; }
+.fcard-m { display: block; font-size: .78em; color: var(--navy-soft); }
+.fcard.big .fcard-m { align-self: start; font-size: .9em; }
+.fgrid.three .fcard:nth-child(odd) { rotate: -1.5deg; } .fgrid.three .fcard:nth-child(even) { rotate: 1.2deg; }
+.fgrid.two .fcard:nth-child(1) { rotate: -1deg; } .fgrid.two .fcard:nth-child(2) { rotate: .8deg; }
+.fcard:hover { transform: translateY(-4px) scale(1.03); }
+.fgames { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1cqw .8cqw; }
+.fgames a { display: grid; justify-items: center; gap: .35cqw; text-decoration: none; color: inherit; font-size: .78em; font-weight: 600; text-align: center; line-height: 1.2; }
+.fgames img { width: 4.4cqw; height: 4.4cqw; border-radius: 1.1cqw; box-shadow: 0 2px 5px rgba(80, 50, 30, .2); transition: transform 200ms var(--pop); }
+.fgames a:hover img { transform: scale(1.1) rotate(-4deg); }
+
+/* first spread */
+.base-left { display: flex; flex-direction: column; justify-content: center; }
+.base-left .hero-name { font-size: 8.4cqw; }
+.base-left .hero-lead { font-size: 1.45cqw; }
+.base-left .stats > div { width: 8.4cqw; height: 5.6cqw; padding: .8cqw 1cqw; }
+.base-left .stats dt { font-size: 2.2cqw; }
+.base-left .stats dd { font-size: max(10px, .9cqw); }
+.scroll-hint { margin-top: 1cqw; font-weight: 700; color: var(--navy-soft); animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(6px); } }
+.art-right .chibi-wrap { position: absolute; left: 30%; bottom: 8%; width: 46%; animation: float 4s ease-in-out infinite; }
+.art-right .chibi-wrap img { width: 100%; }
+
+/* last page */
+.base-right { display: flex; flex-direction: column; justify-content: center; }
+.base-right .contact-mail { font-size: 3.4cqw; margin-bottom: 1.6cqw; }
+.base-right .mini-chibi { position: absolute; right: 6%; bottom: 6%; width: 16%; rotate: 6deg; }
+
+/* phones and narrow windows: no turning, the pages simply stack */
+@media (max-width: 899px) {
+  html:has(.flipbook) { scroll-snap-type: none; }
+  .flipbook .snap { display: none; }
+  .flipbook .stage { position: static; height: auto; margin: 0; padding: 12px 10px 40px; display: block; }
+  .fbook { width: auto; aspect-ratio: auto; perspective: none; container-type: normal; display: flex; flex-direction: column; gap: 14px; }
+  .fbook-art { display: none; }
+  .fpage, .leaf { position: static; width: auto; height: auto; }
+  .leaf { display: contents; }
+  .face { position: relative; inset: auto; transform: none !important; backface-visibility: visible; }
+  .base-right { order: 99; }
+  .fpage, .face { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); border-radius: 14px; padding: 22px 18px; font-size: 14px; box-shadow: 0 4px 12px rgba(45, 28, 15, .25); }
+  .paper::before { display: none; }
+  .art-right { min-height: 320px; }
+  .fp-title { font-size: 30px; gap: 8px; margin-bottom: 14px; }
+  .fp-title .sec-no { font-size: 11px; padding: 5px 8px; }
+  .fp-h { font-size: 18px; margin: 14px 0 8px; } .fp-about .stamp { width: 64px; height: 64px; } .fp-about h3 { font-size: 17px; }
+  .fp-jobs h4 { font-size: 16px; } .fp-jobs li::before { left: -24px; width: 10px; height: 10px; }
+  .fcard-t { font-size: 14px; } .fcard.big .fcard-t { font-size: 18px; } .fgrid.three { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .fgames img { width: 52px; height: 52px; border-radius: 13px; }
+  .base-left .hero-name { font-size: 60px; } .base-left .hero-lead { font-size: 16px; }
+  .base-left .stats > div { width: auto; flex: 1; height: 64px; padding: 10px; } .base-left .stats dt { font-size: 22px; } .base-left .stats dd { font-size: 11px; }
+  .base-right .contact-mail { font-size: 26px; }
+  .scroll-hint { display: none; }
+}
