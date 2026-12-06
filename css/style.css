@@ -60,9 +60,20 @@ em { opacity: .85; }
 .topbar {
   position: sticky; top: 0; z-index: 30;
   display: flex; align-items: center; gap: var(--s2);
-  /* full-width red polka-dot band that runs into the book's border; content stays in the 1200 column */
-  padding: 16px max(32px, calc((100vw - var(--wrap)) / 2 + 32px));
-  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+  padding: 18px max(44px, calc((100vw - var(--wrap)) / 2 + 44px));
+  isolation: isolate;
+  background: linear-gradient(var(--bg) 75%, color-mix(in srgb, var(--bg) 0%, transparent));
+}
+/* the header sits on a strip of washi tape: pastel stripes with tiny dots, zigzag-torn ends, slightly askew */
+.topbar::before {
+  content: ""; position: absolute; z-index: -1; top: 10px; bottom: 8px;
+  left: max(12px, calc((100vw - var(--wrap)) / 2 + 12px)); right: max(12px, calc((100vw - var(--wrap)) / 2 + 12px));
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, .75) 1.6px, transparent 2px) 0 0 / 14px 14px,
+    repeating-linear-gradient(-45deg, #FBE2B8 0 12px, #FDEDD2 12px 24px, #F7D4D0 24px 36px, #FDEDD2 36px 48px);
+  opacity: .95; rotate: -.4deg; filter: drop-shadow(0 2px 2px rgba(120, 80, 40, .12));
+  clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 12.5%, 100% 25%, calc(100% - 8px) 37.5%, 100% 50%, calc(100% - 8px) 62.5%, 100% 75%, calc(100% - 8px) 87.5%, 100% 100%,
+    0 100%, 8px 87.5%, 0 75%, 8px 62.5%, 0 50%, 8px 37.5%, 0 25%, 8px 12.5%);
 }
 .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 24px/1 var(--display); color: var(--navy); }
 .gem { width: 14px; height: 14px; border-radius: 50%; background: var(--red); box-shadow: inset 0 0 0 3px var(--yellow); }
