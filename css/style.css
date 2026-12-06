@@ -7,7 +7,7 @@
 */
 :root {
   --cream: #FFF7EB;
-  --paper: #FFFDF8;
+  --paper: #FFFFFF;
   --yellow: #FFBD2A;
   --amber: #FF9F29;
   --yellow-soft: #FFE6A8;
@@ -49,7 +49,7 @@ em { color: var(--navy-soft); }
 .nav a { display: flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 600; font-size: 15px; padding: 8px 14px; border-radius: 10px; color: var(--navy-soft); transition: color .2s, background .2s; }
 .nav a:hover { color: var(--navy); background: var(--yellow-soft); }
 .nav-ico { font-size: 10px; color: var(--yellow); }
-.lang { display: flex; padding: 4px; border-radius: 10px; background: var(--paper); border: 2px solid var(--yellow-line); }
+.lang { display: flex; padding: 4px; border-radius: 10px; background: var(--paper); }
 .lang button { border: 0; background: none; cursor: pointer; font: 700 13px/1 var(--body); color: var(--navy-soft); padding: 7px 10px; border-radius: 7px; }
 .lang button[aria-pressed="true"] { background: var(--navy); color: var(--paper); }
 
@@ -116,17 +116,8 @@ em { color: var(--navy-soft); }
 .section-head .banner { margin-bottom: 0; }
 .banner::before, .banner::after { content: "◆"; font-size: 16px; color: var(--yellow); }
 
-/* game panel: skeleton (padding) -> skin (paper, yellow rim) -> outfit (two corner gems) */
-.frame {
-  position: relative; background: var(--paper); border: 3px solid var(--yellow-line);
-  border-radius: 20px; padding: var(--s2);
-  box-shadow: inset 0 0 0 5px var(--paper), inset 0 0 0 6px var(--yellow-soft);
-}
-.frame::before, .frame::after {
-  content: ""; position: absolute; top: -8px; width: 13px; height: 13px;
-  background: var(--yellow); border: 2px solid var(--paper); transform: rotate(45deg); border-radius: 3px;
-}
-.frame::before { left: 22px; } .frame::after { right: 22px; }
+/* flat panel: solid fill, no rim, no ornaments */
+.frame { position: relative; background: var(--paper); border-radius: 20px; padding: var(--s2); }
 .frame-title { font: 800 var(--t2)/1.1 var(--display); margin-bottom: 16px; }
 .frame-note { color: var(--navy-soft); font-size: 15px; margin-bottom: 16px; max-width: 60ch; }
 
@@ -156,7 +147,7 @@ em { color: var(--navy-soft); }
 .label { font-weight: 700; min-width: 110px; }
 
 /* work: bento */
-.tabs { display: flex; gap: 6px; padding: 5px; border-radius: 13px; background: var(--paper); border: 2px solid var(--yellow-line); }
+.tabs { display: flex; gap: 6px; padding: 5px; border-radius: 13px; background: var(--paper); }
 .tab { height: 40px; padding: 0 16px; border: 0; border-radius: 10px; background: none; cursor: pointer; font: 700 14px/1 var(--body); color: var(--navy-soft); transition: background .2s, color .2s; }
 .tab:hover { color: var(--navy); }
 .tab[aria-selected="true"] { background: var(--yellow); color: var(--navy); }
@@ -186,7 +177,7 @@ em { color: var(--navy-soft); }
 /* shipped games */
 .credits { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--s3); }
 .credit { break-inside: avoid; display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 2px dashed var(--yellow-soft); }
-.credit-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 0 2px var(--yellow-soft); transition: transform .3s var(--pop); }
+.credit-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; transition: transform .3s var(--pop); }
 .credit:hover .credit-icon { transform: rotate(-6deg) scale(1.06); }
 .credit-text { flex: 1; }
 .credit h3 { font-size: var(--t1); font-weight: 700; }
@@ -205,10 +196,10 @@ em { color: var(--navy-soft); }
 
 /* project page */
 .project { max-width: 1040px; margin: 0 auto; padding: var(--s2) 32px 96px; }
-.back { display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 10px; background: var(--paper); border: 2px solid var(--yellow-line); font-weight: 700; font-size: 14px; text-decoration: none; margin-bottom: var(--s2); }
-.back:hover { border-color: var(--yellow); }
-.project-cover { margin: 0 0 var(--s3); border: 3px solid var(--yellow-line); border-radius: 22px; padding: var(--s1); background: var(--paper); }
-.project-cover img { width: 100%; border-radius: 15px; aspect-ratio: 202 / 158; object-fit: cover; max-height: 68vh; }
+.back { display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 10px; background: var(--paper); font-weight: 700; font-size: 14px; text-decoration: none; margin-bottom: var(--s2); }
+.back:hover { background: var(--yellow-soft); }
+.project-cover { margin: 0 0 var(--s3); }
+.project-cover img { width: 100%; border-radius: 20px; aspect-ratio: 202 / 158; object-fit: cover; max-height: 68vh; }
 .project-meta { font-size: 14px; font-weight: 700; color: var(--amber); margin-bottom: 6px; }
 .project-title { font: 800 clamp(40px, 6vw, var(--t4))/1 var(--display); margin-bottom: 16px; }
 .project-blurb { max-width: 60ch; font-size: 17px; color: var(--navy-soft); margin-bottom: var(--s3); }
