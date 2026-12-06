@@ -553,6 +553,14 @@ body.staged .lang button[aria-pressed="true"] { color: #5A3A2E; }
 .jump-btn:active { transform: translateY(3px); }
 .jump.at-end .down { opacity: .35; pointer-events: none; }
 
+/* portrait phone screens: one centred row of equal-height phones */
+.phones { display: flex; justify-content: center; gap: 18px; padding: 6px 0 10px; }
+.phones .shot { flex: 0 0 auto; }
+.phones .shot img, .phones .shot video { height: min(620px, 70vh); width: auto; max-width: 100%; border-radius: 18px !important; box-shadow: 0 10px 24px rgba(0, 0, 0, .18); }
+.logo-shot { justify-self: center; padding: 10px 0; }
+.logo-shot img { width: min(260px, 60vw); border-radius: 0; cursor: default; }
+@media (max-width: 640px) { .phones { gap: 10px; } .phones .shot img, .phones .shot video { height: auto; width: 100%; } .phones .shot { flex: 1 1 0; } }
+
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */

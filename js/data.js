@@ -1409,17 +1409,31 @@ window.PROJECTS = [
     "t": "img",
     "src": "assets/work/fruitpop-animationvfx/01.webp",
     "w": 508,
-    "h": 416
+    "h": 416,
+    "logo": true
    },
    {
-    "t": "video",
-    "src": "assets/work/fruitpop-animationvfx/02.mp4",
-    "poster": "assets/work/fruitpop-animationvfx/02.webp",
-    "w": 432,
-    "h": 768
+    "t": "h",
+    "text": "Loading screen"
    },
    {
-    "t": "row",
+    "t": "phones",
+    "items": [
+     {
+      "t": "video",
+      "src": "assets/work/fruitpop-animationvfx/02.mp4",
+      "poster": "assets/work/fruitpop-animationvfx/02.webp",
+      "w": 432,
+      "h": 768
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Level stage"
+   },
+   {
+    "t": "phones",
     "items": [
      {
       "t": "video",
@@ -1439,20 +1453,25 @@ window.PROJECTS = [
    },
    {
     "t": "h",
-    "text": "Level stage"
+    "text": "Gameplay"
    },
    {
-    "t": "video",
-    "src": "assets/work/fruitpop-animationvfx/05.mp4",
-    "poster": "assets/work/fruitpop-animationvfx/05.webp",
-    "w": 430,
-    "h": 768
-   },
-   {
-    "t": "img",
-    "src": "assets/work/fruitpop-animationvfx/06.webp",
-    "w": 1080,
-    "h": 1920
+    "t": "phones",
+    "items": [
+     {
+      "t": "video",
+      "src": "assets/work/fruitpop-animationvfx/05.mp4",
+      "poster": "assets/work/fruitpop-animationvfx/05.webp",
+      "w": 430,
+      "h": 768
+     },
+     {
+      "t": "img",
+      "src": "assets/work/fruitpop-animationvfx/06.webp",
+      "w": 1080,
+      "h": 1920
+     }
+    ]
    }
   ],
   "thumbs": [

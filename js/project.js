@@ -44,6 +44,8 @@ function render() {
     <div class="blocks">${p.blocks.map(b =>
       b.t === 'h' ? `<h2>${b.text}</h2>`
       : b.t === 'row' ? `<div class="row">${b.items.map(m => media(m, true)).join('')}</div>`
+      : b.t === 'phones' ? `<div class="phones">${b.items.map(m => media(m, true)).join('')}</div>`
+      : b.logo ? `<figure class="shot logo-shot"><img src="${b.src}" alt=""></figure>`
       : media(b, false)).join('')}
     </div>
     <div class="next">
