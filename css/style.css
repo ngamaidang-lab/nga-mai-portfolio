@@ -414,8 +414,34 @@ em { opacity: .85; }
   .chapter-art { transition: transform 300ms var(--pop); }
 }
 
+/* ---------- the rest of the site continues the book ---------- */
+/* the page sits on the same red polka-dot cloth as the book cover */
+body { background: url("../assets/img/polka-red.webp") 0 0 / 240px 144px, var(--red); }
+.book-hero { background: transparent; }
+/* below the hero: one long stack of book pages (cream paper, pencil grain, page edges on the sides) */
+.pages {
+  position: relative; max-width: 1360px; margin: -6px auto 0; padding: 24px 0 40px;
+  background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg);
+  border-radius: 10px 10px 22px 22px;
+  box-shadow:
+    inset 22px 0 26px -20px rgba(160, 110, 70, .28), inset -22px 0 26px -20px rgba(160, 110, 70, .28),
+    6px 0 0 -1px #F3E1C2, -6px 0 0 -1px #F3E1C2, 11px 0 0 -2px #E9D2AE, -11px 0 0 -2px #E9D2AE,
+    0 18px 30px rgba(120, 30, 30, .3);
+}
+/* hand-drawn stitched margin lines down both sides of the page */
+.pages::before, .pages::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 0; border-left: 2px dashed rgba(232, 80, 80, .35); }
+.pages::before { left: 26px; } .pages::after { right: 26px; }
+/* each section ends with a pencil divider like a page break */
+.pages > .section + .section::before {
+  content: ""; position: absolute; top: 0; left: 8%; right: 8%; height: 14px;
+  background: radial-gradient(circle, var(--red) 3px, transparent 3.5px) 0 50% / 22px 14px repeat-x; opacity: .5;
+}
+.footer { color: #FFF6EA; font-weight: 600; text-shadow: 0 1px 0 rgba(120, 30, 30, .4); }
+
 @media (max-width: 960px) {
-  .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; }
+  .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
+  .pages { margin: 0 8px; }
+  .pages::before, .pages::after { display: none; }
   .twinkle { display: none; }
   .profile { grid-template-columns: 1fr; }
   .bento { grid-template-columns: repeat(2, 1fr); }
