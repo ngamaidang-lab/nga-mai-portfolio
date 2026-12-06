@@ -14,9 +14,9 @@
   --cream: #2E2D30;
   --paper: #FCF4DD;
   --paper-2: #EFE5C9;
-  --panel: #FCF4DD;
-  --panel-hover: #F3E8CA;
-  --panel-pressed: #E9DCBA;
+  --panel: #39363F;
+  --panel-hover: #413E48;
+  --panel-pressed: #4A4652;
   --tab-hover: #47444F;
   --yellow: #F2C46D;
   --yellow-hover: #F7D188;
@@ -146,6 +146,8 @@ em { opacity: .85; }
 
 /* flat panel: solid fill, no rim, no ornaments */
 .frame { position: relative; background: var(--panel); color: var(--navy); border-radius: 20px; padding: var(--s2); }
+/* panels and cards are dark slate on the dark page: flip the ink tokens inside them */
+.frame, .card a { --navy: var(--on-dark); --navy-soft: var(--on-dark-soft); --paper: #4A4652; --paper-2: #45424D; }
 .frame-title { font: 800 var(--t2)/1.1 var(--display); margin-bottom: 16px; }
 .frame-note { color: var(--navy-soft); font-size: 15px; margin-bottom: 16px; max-width: 60ch; }
 
@@ -158,7 +160,7 @@ em { opacity: .85; }
 .profile { display: grid; grid-template-columns: 1fr 2fr; gap: var(--s2); align-items: start; }
 .profile-side { display: grid; gap: var(--s2); }
 .frame-head { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
-.badge { flex: none; width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: var(--navy); color: var(--yellow); font: 800 22px/1 var(--display); }
+.badge { flex: none; width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: var(--bg); color: var(--yellow); font: 800 22px/1 var(--display); }
 .frame-head h3 { font: 700 19px/1.2 var(--body); }
 .frame-head p, .about > p { font-size: 15px; color: var(--navy-soft); }
 /* skills and tools as inventory slots: skills big, tools small */
@@ -281,11 +283,11 @@ em { opacity: .85; }
   .topbar { padding: 12px 16px; backdrop-filter: none; background: var(--bg); }
   .nav {
     position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; justify-content: space-around;
-    background: var(--paper); border-radius: 18px; padding: 6px; box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+    background: var(--panel); border-radius: 18px; padding: 6px; box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
   }
-  .nav a { flex-direction: column; gap: 2px; font-size: 11px; color: var(--navy-soft); padding: 6px 8px; }
-  .nav a:hover { background: none; color: var(--navy); }
-  .nav-ico { color: var(--navy-soft); }
+  .nav a { flex-direction: column; gap: 2px; font-size: 11px; color: var(--on-dark-soft); padding: 6px 8px; }
+  .nav a:hover { background: none; color: var(--on-dark); }
+  .nav-ico { color: var(--yellow); }
   .nav-ico { font-size: 12px; }
   .hero, .section, .project { padding-left: 16px; padding-right: 16px; }
   .hero-name { font-size: 64px; }
