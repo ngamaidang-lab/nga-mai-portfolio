@@ -355,6 +355,43 @@ em { opacity: .85; }
 .snap:nth-child(2)::before { background: repeating-linear-gradient(45deg, rgba(207, 230, 247, .9) 0 6px, rgba(255, 250, 240, .9) 6px 12px); }
 .snap:hover { transform: translateY(-6px) rotate(2deg) scale(1.06); z-index: 2; }
 
+/* ---------- guide: the chibi walks through the chapters ---------- */
+.guide { position: absolute; z-index: 5; pointer-events: none; }
+.guide img { display: block; width: 100%; filter: drop-shadow(0 6px 6px rgba(80, 50, 30, .18)); }
+.bubble {
+  position: absolute; white-space: nowrap; font: 800 15px/1 var(--display); color: var(--navy);
+  background: #FFFDF7; padding: 10px 14px 8px; border-radius: 16px; box-shadow: 0 3px 0 rgba(90, 55, 30, .18);
+}
+.bubble::after { content: ""; position: absolute; width: 14px; height: 14px; background: #FFFDF7; rotate: 45deg; }
+/* Profile: peeks in from the right edge of the page */
+/* the page edge drawn in the art lines up with the right edge of the paper stack */
+.guide-peek { right: calc((min(1200px, 100vw) - min(1360px, 100vw)) / 2 - 4px); top: 18px; width: 170px; }
+.guide-peek .bubble { right: 172px; top: 34px; }
+.guide-peek .bubble::after { right: -5px; top: 12px; }
+/* Work: sits on the title line reading a picture book */
+.guide-read { right: 7%; top: 6px; width: 118px; }
+.guide-read .bubble { right: 120px; top: 8px; }
+.guide-read .bubble::after { right: -5px; top: 12px; }
+/* Shipped games: holds up a controller beside the list */
+.guide-game { right: 2%; top: -6px; width: 128px; }
+.guide-game .bubble { right: 126px; top: 18px; }
+.guide-game .bubble::after { right: -5px; top: 12px; }
+/* Contact: hands over a letter next to the card */
+.guide-letter { right: 5%; top: 30px; width: 140px; }
+.guide-letter .bubble { right: 140px; top: 20px; }
+.guide-letter .bubble::after { right: -5px; top: 12px; }
+
+/* entrance when the chapter scrolls in, then a gentle idle */
+.reveal .guide { opacity: 0; transform: translateY(30px) scale(.8); transition: opacity .5s var(--ease) .25s, transform .7s var(--pop) .25s; }
+.reveal .guide-peek { transform: translateX(80px) rotate(8deg); }
+.reveal.in .guide { opacity: 1; transform: none; }
+.reveal .bubble { opacity: 0; transform: scale(.4); transform-origin: 100% 50%; transition: opacity .3s ease .8s, transform .45s var(--pop) .8s; }
+.reveal.in .bubble { opacity: 1; transform: none; }
+.reveal.in .guide img { animation: guide-bob 3.6s ease-in-out 1.2s infinite; }
+.reveal.in .guide-peek img { animation: guide-peek 4s ease-in-out 1.2s infinite; transform-origin: 100% 60%; }
+@keyframes guide-bob { 50% { translate: 0 -6px; } }
+@keyframes guide-peek { 0%, 70%, 100% { rotate: 0deg; } 78% { rotate: -6deg; } 86% { rotate: 3deg; } }
+
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */
@@ -474,6 +511,8 @@ body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(
   .snaps { gap: 14px; } .snap { width: 28%; padding: 5px 5px 0; } .snap span { font-size: 11px; padding: 5px 0 6px; } .snap::before { top: -8px; width: 46px; height: 14px; }
   .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
   .pages { margin: 0 8px; }
+  .guide { width: 84px !important; } .guide .bubble { display: none; }
+  .guide-peek { right: -6px; top: 10px; } .guide-read { right: 4%; top: 0; } .guide-game { right: 2%; top: -4px; } .guide-letter { left: auto; right: 4%; bottom: auto; top: 10px; }
   .pages::before, .pages::after { display: none; }
   .twinkle { display: none; }
   .profile { grid-template-columns: 1fr; }
@@ -516,4 +555,5 @@ body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
   .closed, .cover, .leaf { display: none; }
+  .guide img { animation: none !important; }
 }
