@@ -15,7 +15,7 @@ function renderGrid() {
     const big = BIG.includes(p.slug) ? ' big' : '';
     return `
   <li class="card${big}" data-cat="${p.cat}"${filter !== 'all' && p.cat !== filter ? ' hidden' : ''}>
-    <a href="project.html?p=${p.slug}" style="--tint: ${p.cover.tint || '#FFE6A8'}">
+    <a href="project.html?p=${p.slug}">
       <span class="card-tag">${catLabel(p.cat)}</span>
       <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}"></div>
       <div class="card-body">
