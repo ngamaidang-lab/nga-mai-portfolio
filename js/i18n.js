@@ -125,3 +125,20 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
   localStorage.setItem('lang', LANG);
   applyLang();
 }));
+
+// Header tabs: the tab of the chapter in view pops up (project pages keep "Work" up).
+(() => {
+  const links = [...document.querySelectorAll('.nav a')];
+  const byId = id => links.find(a => (a.getAttribute('href') || '').endsWith('#' + id));
+  const setActive = a => links.forEach(l => l.classList.toggle('active', l === a));
+  const ids = ['profile', 'work', 'shipped', 'contact'].filter(id => document.getElementById(id));
+  if (!ids.length) { setActive(byId('work')); return; }
+  const tick = () => {
+    const line = innerHeight * 0.35;
+    let cur = null;
+    for (const id of ids) if (document.getElementById(id).getBoundingClientRect().top <= line) cur = id;
+    setActive(cur ? byId(cur) : null);
+  };
+  addEventListener('scroll', tick, { passive: true });
+  tick();
+})();

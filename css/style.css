@@ -312,10 +312,12 @@ em { opacity: .85; }
 .nav a { border-radius: 12px 12px 4px 4px; padding: 9px 16px 8px; color: var(--navy); font-weight: 700;
   box-shadow: 0 0 0 2.5px #FFFDF7, 0 3px 6px rgba(90, 55, 30, .2); }
 .nav a::before { content: "#"; opacity: .7; margin-right: 1px; }
-.nav a:nth-child(1) { background: #FFE27A; } .nav a:nth-child(2) { background: #A9D3F2; }
-.nav a:nth-child(3) { background: #F6B3C0; } .nav a:nth-child(4) { background: #B5DC8E; }
-.nav a:hover { color: var(--navy); filter: brightness(1.04); transform: translateY(-2px); }
-.nav a { transition: transform 150ms var(--ease); }
+/* all tabs share one colour; the tab of the chapter you are on pops up and turns yellow */
+.nav a { background: #FFF4E0; transition: transform 220ms var(--pop), background-color 200ms ease !important; }
+.nav a.active { background: #FFD45C; transform: translateY(-7px); }
+.nav a:hover { color: var(--navy); transform: translateY(-4px); }
+.nav a.active:hover { transform: translateY(-7px); }
+
 
 /* section titles: number pill + big rounded title + a kraft tag sticker */
 .banner { position: relative; gap: 12px; font-size: clamp(40px, 5vw, 64px); }
