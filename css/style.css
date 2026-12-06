@@ -62,7 +62,7 @@ em { opacity: .85; }
   display: flex; align-items: center; gap: var(--s2);
   /* full-width red polka-dot band that runs into the book's border; content stays in the 1200 column */
   padding: 16px max(32px, calc((100vw - var(--wrap)) / 2 + 32px));
-  background: url("../assets/img/polka-cloth.webp") 0 50% / auto 100% repeat-x, var(--red);
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
 }
 .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 22px/1 var(--display); color: var(--navy); background: #FFF6EA; padding: 8px 16px 6px 12px; border-radius: 999px; box-shadow: 0 3px 0 rgba(90, 55, 30, .3); }
 .gem { width: 14px; height: 14px; border-radius: 50%; background: var(--red); box-shadow: inset 0 0 0 3px var(--yellow); }
@@ -441,6 +441,25 @@ em { opacity: .85; }
 .reveal.in .scene-title > * { opacity: 1; transform: none; }
 .reveal.in .scene-title > :nth-child(1) { transition-delay: .4s; } .reveal.in .scene-title > :nth-child(2) { transition-delay: .55s; } .reveal.in .scene-title > :nth-child(3) { transition-delay: .7s; }
 
+/* ---------- hero: one wide illustrated scene ---------- */
+.scene-hero { position: relative; overflow: hidden; width: 100%; aspect-ratio: 2.65; min-height: 480px; }
+/* art sits to the right so the title has the calm paper on the left; its edges melt into the page */
+.hero-scene-art { position: absolute; right: 0; top: 0; width: 88%; height: auto; max-width: none;
+  -webkit-mask: linear-gradient(90deg, transparent 0, #000 12%), linear-gradient(0deg, transparent 0, #000 14%); -webkit-mask-composite: source-in;
+          mask: linear-gradient(90deg, transparent 0, #000 12%) intersect, linear-gradient(0deg, transparent 0, #000 14%);
+  animation: scene-in 1.2s var(--ease) both; }
+@keyframes scene-in { from { opacity: 0; transform: scale(1.05); } }
+.scene-hero .hero-text { position: absolute; left: max(32px, calc((100% - var(--wrap)) / 2 + 32px)); top: 50%; translate: 0 -50%; width: min(34%, 500px); z-index: 2; }
+.scene-hero .hero-name { font-size: clamp(56px, 6.4vw, 120px); }
+.scene-hero .hero-lead { font-size: clamp(15px, 1.3vw, 20px); max-width: 26ch; }
+.scene-hero .twinkle { position: absolute; z-index: 1; }
+.scene-hero .t1 { left: 52%; top: 14%; } .scene-hero .t2 { left: 93%; top: 60%; } .scene-hero .t4 { left: 41%; top: 70%; }
+.scene-hero .drift { top: auto; }
+.scene-hero .c1 { left: 6%; top: 12%; width: 8%; } .scene-hero .c2 { left: 46%; top: 8%; width: 6%; }
+.hero-text > * { animation-delay: calc(.35s + var(--k, 0) * 90ms) !important; }
+.hero-name .ch { animation-delay: calc(.45s + var(--i) * 55ms) !important; }
+.ribbon { animation-delay: .35s !important; }
+
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */
@@ -533,21 +552,10 @@ em { opacity: .85; }
 
 /* ---------- the rest of the site continues the book ---------- */
 /* the page sits on the same red polka-dot cloth as the book cover */
-body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(--red); }
+body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
 .book-hero { background: transparent; }
 /* below the hero: one long stack of book pages (cream paper, pencil grain, page edges on the sides) */
-.pages {
-  position: relative; max-width: 1360px; margin: -6px auto 0; padding: 24px 0 40px;
-  background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg);
-  border-radius: 10px 10px 22px 22px;
-  box-shadow:
-    inset 22px 0 26px -20px rgba(160, 110, 70, .28), inset -22px 0 26px -20px rgba(160, 110, 70, .28),
-    6px 0 0 -1px #F3E1C2, -6px 0 0 -1px #F3E1C2, 11px 0 0 -2px #E9D2AE, -11px 0 0 -2px #E9D2AE,
-    0 18px 30px rgba(80, 50, 30, .3);
-}
-/* hand-drawn stitched margin lines down both sides of the page */
-.pages::before, .pages::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 0; border-left: 2px dashed rgba(139, 94, 60, .35); }
-.pages::before { left: 26px; } .pages::after { right: 26px; }
+.pages { position: relative; }
 /* each section ends with a pencil divider like a page break */
 .pages > .section + .section::before {
   content: ""; position: absolute; top: 0; left: 8%; right: 8%; height: 14px;
@@ -555,11 +563,16 @@ body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(
 }
 .footer { color: #FFF6EA; font-weight: 600; text-shadow: 0 1px 0 rgba(80, 50, 30, .45); }
 
+/* wide screens: the title column sits further in, so the art starts further right */
+@media (min-width: 1500px) { .hero-scene-art { width: 80%; } }
 @media (max-width: 960px) {
   .book-hero { padding: 12px 8px 0; }
   .snaps { gap: 14px; } .snap { width: 28%; padding: 5px 5px 0; } .snap span { font-size: 11px; padding: 5px 0 6px; } .snap::before { top: -8px; width: 46px; height: 14px; }
   .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
-  .pages { margin: 0 8px; }
+  .scene-hero { aspect-ratio: auto; min-height: 0; max-height: none; display: flex; flex-direction: column; }
+  .hero-scene-art { position: static; width: 100%; -webkit-mask: none; mask: none; }
+  .scene-hero .hero-text { position: static; translate: none; width: auto; padding: 20px 16px 8px; }
+  .scene-hero .twinkle, .scene-hero .drift { display: none; }
   .scene-opener { aspect-ratio: auto; margin: 0 -16px 24px; display: flex; flex-direction: column; }
   .scene-art { position: static; height: auto; aspect-ratio: 1672 / 941; }
   .scene-title { position: static; width: auto; padding: 0 16px; }
