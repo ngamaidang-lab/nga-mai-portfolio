@@ -63,7 +63,7 @@ em { opacity: .85; }
   /* content hugs the tape: tape edge + 18px */
   padding: 22px max(30px, calc((100vw - var(--wrap)) / 2 + 30px)) 0;
   isolation: isolate;
-  background: linear-gradient(var(--bg) 75%, color-mix(in srgb, var(--bg) 0%, transparent));
+  background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg);
 }
 /* the header sits on a strip of washi tape: pastel stripes with tiny dots, zigzag-torn ends, slightly askew */
 .topbar::before {
@@ -462,8 +462,8 @@ em { opacity: .85; }
 .scene-hero { position: relative; overflow: hidden; width: 100%; aspect-ratio: 2.65; min-height: 480px; }
 /* art sits to the right so the title has the calm paper on the left; its edges melt into the page */
 .hero-scene-art { position: absolute; right: 0; top: 0; width: 88%; height: auto; max-width: none;
-  -webkit-mask: linear-gradient(90deg, transparent 0, #000 12%), linear-gradient(0deg, transparent 0, #000 14%); -webkit-mask-composite: source-in;
-          mask: linear-gradient(90deg, transparent 0, #000 12%) intersect, linear-gradient(0deg, transparent 0, #000 14%);
+  -webkit-mask: linear-gradient(90deg, transparent 0, #000 12%), linear-gradient(0deg, transparent 0, #000 14%, #000 88%, transparent); -webkit-mask-composite: source-in;
+          mask: linear-gradient(90deg, transparent 0, #000 12%) intersect, linear-gradient(0deg, transparent 0, #000 14%, #000 88%, transparent);
   animation: scene-in 1.2s var(--ease) both; }
 @keyframes scene-in { from { opacity: 0; transform: scale(1.05); } }
 .scene-hero .hero-text { position: absolute; left: max(32px, calc((100% - var(--wrap)) / 2 + 32px)); top: 50%; translate: 0 -50%; width: min(34%, 500px); z-index: 2; }
@@ -484,8 +484,8 @@ em { opacity: .85; }
 .ribbon { animation-delay: .35s !important; }
 
 /* ---------- project pages take their mood from the project's art (theme in data.js) ---------- */
-body.themed { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); background-blend-mode: multiply; transition: background-color .4s; }
-body.themed .topbar { background: linear-gradient(var(--bg) 75%, transparent); }
+body.themed { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg); background-blend-mode: multiply; transition: background-color .4s; }
+body.themed .topbar { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg); background-blend-mode: multiply; }
 body.themed .topbar::before {
   background:
     radial-gradient(circle, rgba(255, 255, 255, .7) 1.6px, transparent 2px) 0 0 / 14px 14px,
@@ -603,7 +603,7 @@ body.themed .btn-soft { background: var(--panel); color: var(--navy); }
 
 /* ---------- the rest of the site continues the book ---------- */
 /* the page sits on the same red polka-dot cloth as the book cover */
-body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }
+body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(--bg); }
 .book-hero { background: transparent; }
 /* below the hero: one long stack of book pages (cream paper, pencil grain, page edges on the sides) */
 .pages { position: relative; }
