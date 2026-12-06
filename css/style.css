@@ -187,8 +187,9 @@ em { color: var(--navy-soft); }
 /* shipped games */
 .credits { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--s3); }
 .credit { break-inside: avoid; display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 2px dashed var(--yellow-soft); }
-.credit-text { flex: 1; padding-left: 20px; position: relative; }
-.credit-text::before { content: "◆"; position: absolute; left: 0; color: var(--yellow); font-size: 11px; line-height: 2.2; }
+.credit-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 0 2px var(--yellow-soft); transition: transform .3s var(--pop); }
+.credit:hover .credit-icon { transform: rotate(-6deg) scale(1.06); }
+.credit-text { flex: 1; }
 .credit h3 { font-size: var(--t1); font-weight: 700; }
 .credit p { font-size: 13px; color: var(--navy-soft); }
 .stores { display: flex; gap: 6px; flex: none; }

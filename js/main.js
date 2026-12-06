@@ -40,6 +40,7 @@ function renderShipped() {
     const role = LANG === 'vi' ? g.role_vi || g.role : g.role;
     return `
   <li class="credit">
+    <img class="credit-icon" src="assets/games/${g.play}.webp" width="128" height="128" alt="" loading="lazy">
     <div class="credit-text"><h3>${g.name}</h3>${role ? `<p>${role}</p>` : ''}</div>
     <div class="stores">
       <a href="https://play.google.com/store/apps/details?id=${g.play}" target="_blank" rel="noopener">Google Play</a>
