@@ -4,7 +4,7 @@
 
 html:has(.flipbook) { scroll-snap-type: y mandatory; }
 .flipbook .flip-scroll { position: relative; }
-.flipbook .snap { height: 100vh; scroll-snap-align: start; }
+.flipbook .fsnap { height: 100vh; scroll-snap-align: start; }
 .flipbook .stage {
   position: sticky; top: 0; height: 100vh; margin-bottom: -100vh; z-index: 1;
   display: grid; place-items: center; padding-top: 70px;
@@ -22,7 +22,7 @@ html:has(.flipbook) { scroll-snap-type: y mandatory; }
 .fpage.base-right, .leaf { left: 50%; }
 .leaf { transform-origin: 0 50%; transform-style: preserve-3d; will-change: transform; }
 .face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; border-radius: 3px 8px 8px 3px; }
-.face.back { transform: rotateY(180deg); border-radius: 8px 3px 3px 8px; }
+.face.f-back { transform: rotateY(180deg); border-radius: 8px 3px 3px 8px; }
 .leaf.turning .face { box-shadow: 0 10px 30px rgba(60, 35, 15, .25); }
 
 /* paper: the book's own (quiet) left page art as texture; mirrored on right-hand pages so the
@@ -32,12 +32,12 @@ html:has(.flipbook) { scroll-snap-type: y mandatory; }
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: url("../assets/img/hero-book-cut.webp") -4.5cqw -3.38cqw / 100cqw auto no-repeat;
 }
-.front.paper::before, .base-right.paper::before { transform: scaleX(-1); }
+.f-front.paper::before, .base-right.paper::before { transform: scaleX(-1); }
 .art-right { background: url("../assets/img/hero-book-cut.webp") -50cqw -3.38cqw / 100cqw auto no-repeat; }
 
 /* page content */
 .fpage, .face { padding: 3.6cqw 3.6cqw 3cqw 4cqw; color: var(--navy); font-size: max(12px, 1.05cqw); line-height: 1.55; }
-.face.back, .fpage.base-left { padding: 3.6cqw 4cqw 3cqw 3.6cqw; }
+.face.f-back, .fpage.base-left { padding: 3.6cqw 4cqw 3cqw 3.6cqw; }
 .fp-title { display: flex; align-items: center; gap: .8cqw; font: 800 3.4cqw/1 var(--display); margin-bottom: 1.6cqw; }
 .fp-title .sec-no { font-size: max(10px, .9cqw); padding: .45cqw .7cqw; }
 .fp-title .sec-no:empty { display: none; }
@@ -99,7 +99,7 @@ html:has(.flipbook) { scroll-snap-type: y mandatory; }
 /* phones and narrow windows: no turning, the pages simply stack */
 @media (max-width: 899px) {
   html:has(.flipbook) { scroll-snap-type: none; }
-  .flipbook .snap { display: none; }
+  .flipbook .fsnap { display: none; }
   .flipbook .stage { position: static; height: auto; margin: 0; padding: 12px 10px 40px; display: block; }
   .fbook { width: auto; aspect-ratio: auto; perspective: none; container-type: normal; display: flex; flex-direction: column; gap: 14px; }
   .fbook-art { display: none; }
