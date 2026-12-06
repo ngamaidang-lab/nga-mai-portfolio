@@ -60,13 +60,14 @@ em { opacity: .85; }
 .topbar {
   position: sticky; top: 0; z-index: 30;
   display: flex; align-items: center; gap: var(--s2);
-  padding: 18px max(44px, calc((100vw - var(--wrap)) / 2 + 44px));
+  /* content hugs the tape: tape edge + 18px */
+  padding: 16px max(30px, calc((100vw - var(--wrap)) / 2 + 30px));
   isolation: isolate;
   background: linear-gradient(var(--bg) 75%, color-mix(in srgb, var(--bg) 0%, transparent));
 }
 /* the header sits on a strip of washi tape: pastel stripes with tiny dots, zigzag-torn ends, slightly askew */
 .topbar::before {
-  content: ""; position: absolute; z-index: -1; top: 10px; bottom: 8px;
+  content: ""; position: absolute; z-index: -1; top: 9px; bottom: 9px;
   left: max(12px, calc((100vw - var(--wrap)) / 2 + 12px)); right: max(12px, calc((100vw - var(--wrap)) / 2 + 12px));
   background:
     radial-gradient(circle, rgba(255, 255, 255, .8) 1.4px, transparent 1.9px) 0 0 / 14px 14px,
@@ -304,7 +305,7 @@ em { opacity: .85; }
 /* nav as coloured index tabs */
 .year-pill { font: 700 12px/1 var(--body); color: #FFF6EA; background: var(--navy); padding: 6px 10px; border-radius: 6px; margin: 0 auto 0 -10px; }
 .topbar .brand { margin-right: auto; }
-.nav { gap: 6px; align-self: flex-end; }
+.nav { gap: 6px; align-self: center; }
 .nav a { border-radius: 12px 12px 4px 4px; padding: 9px 16px 8px; color: var(--navy); font-weight: 700;
   box-shadow: 0 0 0 2.5px #FFFDF7, 0 3px 6px rgba(90, 55, 30, .2); }
 .nav a::before { content: "#"; opacity: .7; margin-right: 1px; }
