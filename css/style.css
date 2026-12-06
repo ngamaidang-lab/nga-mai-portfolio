@@ -451,7 +451,8 @@ em { opacity: .85; }
 @keyframes scene-in { from { opacity: 0; transform: scale(1.05); } }
 .scene-hero .hero-text { position: absolute; left: max(32px, calc((100% - var(--wrap)) / 2 + 32px)); top: 50%; translate: 0 -50%; width: min(34%, 500px); z-index: 2; }
 .scene-hero .hero-name { font-size: clamp(56px, 6.4vw, 120px); }
-.scene-hero .hero-lead { font-size: clamp(15px, 1.3vw, 20px); max-width: 26ch; }
+.scene-hero .hero-lead { font-size: clamp(15px, 1.3vw, 20px); max-width: 26ch; margin-bottom: 8px; }
+.hero-facts { font-weight: 700; font-size: 14px; color: var(--navy-soft); margin-bottom: 26px; }
 .scene-hero .twinkle { position: absolute; z-index: 1; }
 .scene-hero .t1 { left: 52%; top: 14%; } .scene-hero .t2 { left: 93%; top: 60%; } .scene-hero .t4 { left: 41%; top: 70%; }
 .scene-hero .drift { top: auto; }
