@@ -1503,8 +1503,8 @@ window.PROJECTS = [
   "slug": "freelance-ui-pixel-2023",
   "title": "Pixel freelance",
   "cat": "ui",
-  "meta": "UI & assets · 2023",
-  "blurb": "Pixel-art UI and assets from freelance work in 2023.",
+  "meta": "UI & assets · First demo · 2023",
+  "blurb": "",
   "cover": {
    "t": "img",
    "src": "assets/covers/freelance-ui-pixel-2023.webp",
@@ -1514,77 +1514,105 @@ window.PROJECTS = [
   "blocks": [
    {
     "t": "h",
-    "text": "Some of the work I do in 2023 \nI do UI and asset"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/freelance-ui-pixel-2023/01.webp",
-    "w": 576,
-    "h": 324
-   },
-   {
-    "t": "img",
-    "src": "assets/work/freelance-ui-pixel-2023/02.webp",
-    "w": 576,
-    "h": 324
+    "text": "Main scene & inventory"
    },
    {
     "t": "row",
     "items": [
      {
       "t": "img",
-      "src": "assets/work/freelance-ui-pixel-2023/03.webp",
-      "w": 575,
+      "src": "assets/work/freelance-ui-pixel-2023/01.webp",
+      "w": 576,
       "h": 324
      },
      {
       "t": "img",
-      "src": "assets/work/freelance-ui-pixel-2023/04.webp",
+      "src": "assets/work/freelance-ui-pixel-2023/02.webp",
       "w": 576,
       "h": 324
      }
     ]
    },
    {
+    "t": "h",
+    "text": "Hero information"
+   },
+   {
     "t": "row",
     "items": [
      {
       "t": "img",
-      "src": "assets/work/freelance-ui-pixel-2023/05.webp",
-      "w": 640,
-      "h": 360
+      "src": "assets/work/freelance-ui-pixel-2023/04.webp",
+      "w": 1600,
+      "h": 900
      },
      {
       "t": "img",
-      "src": "assets/work/freelance-ui-pixel-2023/06.webp",
-      "w": 640,
-      "h": 360
+      "src": "assets/work/freelance-ui-pixel-2023/03.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "t": "img",
+      "src": "assets/work/freelance-ui-pixel-2023/05.webp",
+      "w": 1600,
+      "h": 900
      }
     ]
    },
    {
-    "t": "img",
-    "src": "assets/work/freelance-ui-pixel-2023/07.webp",
-    "w": 1800,
-    "h": 858
+    "t": "h",
+    "text": "In-game HUD"
    },
    {
-    "t": "img",
-    "src": "assets/work/freelance-ui-pixel-2023/08.webp",
-    "w": 1800,
-    "h": 537
+    "t": "row",
+    "items": [
+     {
+      "t": "img",
+      "src": "assets/work/freelance-ui-pixel-2023/10.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "t": "img",
+      "src": "assets/work/freelance-ui-pixel-2023/07.webp",
+      "w": 576,
+      "h": 324
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Popups"
+   },
+   {
+    "t": "row",
+    "items": [
+     {
+      "t": "img",
+      "src": "assets/work/freelance-ui-pixel-2023/08.webp",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "t": "img",
+      "src": "assets/work/freelance-ui-pixel-2023/09.webp",
+      "w": 576,
+      "h": 324
+     }
+    ]
    }
   ],
   "thumbs": [
    {
     "src": "assets/thumbs/freelance-ui-pixel-2023-1.webp",
-    "w": 640,
-    "h": 360
+    "w": 576,
+    "h": 324
    },
    {
     "src": "assets/thumbs/freelance-ui-pixel-2023-2.webp",
     "w": 640,
-    "h": 361
+    "h": 360
    },
    {
     "src": "assets/thumbs/freelance-ui-pixel-2023-3.webp",
@@ -1601,7 +1629,7 @@ window.PROJECTS = [
    "alt": "#D6EFC8"
   },
   "stage": {
-   "bg": "#000000",
+   "bg": "#34402F",
    "dark": true
   }
  },

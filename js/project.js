@@ -40,7 +40,7 @@ function render() {
     <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
     <p class="project-meta">${x.meta}</p>
     <h1 class="project-title">${x.title}</h1>
-    <p class="project-blurb">${x.blurb}</p>
+    ${x.blurb ? `<p class="project-blurb">${x.blurb}</p>` : ''}
     <div class="blocks">${p.blocks.map(b =>
       b.t === 'h' ? `<h2>${b.text}</h2>`
       : b.t === 'row' ? `<div class="row">${b.items.map(m => media(m, true)).join('')}</div>`

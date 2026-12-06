@@ -25,7 +25,7 @@ function renderChapters() {
     <div class="chapter-info">
       <p class="chapter-no">0${n + 1}</p>
       <h3>${x.title}</h3>
-      <p class="chapter-blurb">${x.blurb}</p>
+      ${x.blurb ? `<p class="chapter-blurb">${x.blurb}</p>` : ''}
       <dl class="chapter-facts">
         <dt>${t('feat.role')}</dt><dd>${vi(f, 'role')}</dd>
         <dt>${t('feat.genre')}</dt><dd>${vi(f, 'genre')}</dd>

@@ -95,7 +95,7 @@ const PROJECTS_VI = {
   'empire-warrior-battle-pass-ui-outsource': ['', 'UI event · Zitga Studio', 'Các màn battle pass cho Empire Warrior.'],
   'tangle-rope': ['', 'Thiết kế UI · Outsource', 'Thiết kế UI cho một game giải đố gỡ dây casual.'],
   'fruitpop-animationvfx': ['', 'Art & animation', 'Art màn loading, màn chọn level và gameplay cho một game mobile casual.'],
-  'freelance-ui-pixel-2023': ['', 'UI & asset · 2023', 'UI và asset pixel art từ các job freelance năm 2023.'],
+  'freelance-ui-pixel-2023': ['', 'UI & asset · Demo đầu · 2023', ''],
   'personal-project-2024': ['', 'Dự án cá nhân · 2024', 'Concept game cá nhân: nhân vật và UI.'],
   'personal-project-1': ['Dự án cá nhân 1', 'Dự án cá nhân', 'Concept game nông trại và phiêu lưu: nhân vật, menu chính, túi đồ và background.'],
   'character-design-1': ['Thiết kế nhân vật', 'Thiết kế nhân vật', 'Concept nhân vật.'],
