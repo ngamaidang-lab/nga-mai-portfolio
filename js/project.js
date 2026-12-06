@@ -28,10 +28,15 @@ function render() {
     r.setProperty('--tape-a', c.panel); r.setProperty('--tape-b', c.alt);
     document.body.classList.add('themed');
   }
+  // the page takes the project's own background colour, so the art runs straight into the page
+  if (p.stage) {
+    const r = document.documentElement.style;
+    r.setProperty('--stage', p.stage.bg);
+    document.body.classList.add('staged', p.stage.dark ? 'stage-dark' : 'stage-light');
+  }
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
-    <div class="project-mood" aria-hidden="true" style="background-image: url('${p.cover.src}')"></div>
     <a class="back" href="index.html#work">${t('project.back')}</a>
     <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
     <p class="project-meta">${x.meta}</p>

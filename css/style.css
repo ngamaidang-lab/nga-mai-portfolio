@@ -494,9 +494,6 @@ body.themed .topbar::before {
     repeating-linear-gradient(-45deg, var(--tape-a) 0 12px, #FFFFFF99 12px 24px, var(--tape-b) 24px 36px, #FFFFFF99 36px 48px);
 }
 body.themed .project { position: relative; }
-.project-mood { position: absolute; z-index: -1; left: 50%; top: -80px; width: 100vw; height: 760px; translate: -50% 0;
-  background-size: cover; background-position: center; filter: blur(80px) saturate(1.5) brightness(1.35); opacity: .3;
-  -webkit-mask: linear-gradient(#000 40%, transparent); mask: linear-gradient(#000 40%, transparent); pointer-events: none; }
 body.themed .project-meta { color: var(--red); }
 body.themed .blocks h2::before { color: var(--red); }
 body.themed .back { background: var(--panel); color: var(--navy); }
@@ -512,6 +509,23 @@ body.themed .btn-soft { background: var(--panel); color: var(--navy); }
 .tlogo { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(80, 50, 30, .18); transition: transform 150ms var(--pop); }
 .tlogo svg { width: 60%; height: 60%; }
 .tool-logos li:hover .tlogo { transform: translateY(-3px) rotate(-4deg); }
+
+/* ---------- project page = the project's own stage colour, art stacked with no gaps ---------- */
+body.staged, body.staged .topbar { background: var(--stage); }
+body.staged .blocks { gap: 0; }
+body.staged .row { gap: 0; }
+body.staged .shot img, body.staged .shot video { border-radius: 0; }
+body.staged .project-cover img { border-radius: 0; }
+body.staged .blocks h2 { margin: 0; padding: 40px 0 18px; }
+body.staged .shot figcaption { margin: 0; padding: 8px 0 14px; }
+body.stage-dark { --navy: #F4ECE0; --navy-soft: #CBBFAE; --on-dark: #F4ECE0; --on-dark-soft: #CBBFAE; color: #F4ECE0; }
+body.stage-dark .back, body.stage-dark .btn-soft { background: rgba(255, 255, 255, .1); color: #F4ECE0; }
+body.stage-dark .project-meta { color: #FFD45C; }
+body.stage-dark .footer { color: #CBBFAE; }
+body.stage-light { color: var(--navy); }
+/* the sticker tabs keep their own dark ink on any stage */
+body.staged .nav a, body.staged .lang button, body.staged .topbar .brand { color: #5A3A2E; }
+body.staged .lang button[aria-pressed="true"] { color: #5A3A2E; }
 
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open

@@ -375,6 +375,10 @@ window.PROJECTS = [
    "deep": "#511F32",
    "soft": "#7C5060",
    "alt": "#C8E0EF"
+  },
+  "stage": {
+   "bg": "#101010",
+   "dark": true
   }
  },
  {
@@ -475,6 +479,10 @@ window.PROJECTS = [
    "deep": "#513E1F",
    "soft": "#7C6C50",
    "alt": "#C8EAEF"
+  },
+  "stage": {
+   "bg": "#353535",
+   "dark": true
   }
  },
  {
@@ -586,6 +594,10 @@ window.PROJECTS = [
    "deep": "#513E1F",
    "soft": "#7C6C50",
    "alt": "#C8E0EF"
+  },
+  "stage": {
+   "bg": "#C9AD6E",
+   "dark": false
   }
  },
  {
@@ -850,6 +862,10 @@ window.PROJECTS = [
    "deep": "#26511F",
    "soft": "#567C50",
    "alt": "#EFE1C8"
+  },
+  "stage": {
+   "bg": "#060809",
+   "dark": true
   }
  },
  {
@@ -995,6 +1011,10 @@ window.PROJECTS = [
    "deep": "#1F514B",
    "soft": "#507C76",
    "alt": "#E1EFC8"
+  },
+  "stage": {
+   "bg": "#121D1D",
+   "dark": true
   }
  },
  {
@@ -1099,6 +1119,10 @@ window.PROJECTS = [
    "deep": "#51251F",
    "soft": "#7C5550",
    "alt": "#E0C8EF"
+  },
+  "stage": {
+   "bg": "#151B1D",
+   "dark": true
   }
  },
  {
@@ -1175,6 +1199,10 @@ window.PROJECTS = [
    "deep": "#1F2551",
    "soft": "#50557C",
    "alt": "#C8EFEA"
+  },
+  "stage": {
+   "bg": "#0F1836",
+   "dark": true
   }
  },
  {
@@ -1255,6 +1283,10 @@ window.PROJECTS = [
    "deep": "#3E1F51",
    "soft": "#6C507C",
    "alt": "#EFCDC8"
+  },
+  "stage": {
+   "bg": "#1C1127",
+   "dark": true
   }
  },
  {
@@ -1313,6 +1345,10 @@ window.PROJECTS = [
    "deep": "#51251F",
    "soft": "#7C5550",
    "alt": "#C8E0EF"
+  },
+  "stage": {
+   "bg": "#8A1D10",
+   "dark": true
   }
  },
  {
@@ -1349,6 +1385,10 @@ window.PROJECTS = [
    "deep": "#51321F",
    "soft": "#7C6050",
    "alt": "#C8E0EF"
+  },
+  "stage": {
+   "bg": "#6F3F26",
+   "dark": true
   }
  },
  {
@@ -1434,6 +1474,10 @@ window.PROJECTS = [
    "deep": "#511F3E",
    "soft": "#7C506C",
    "alt": "#EFD6C8"
+  },
+  "stage": {
+   "bg": "#4FBBAB",
+   "dark": false
   }
  },
  {
@@ -1536,6 +1580,10 @@ window.PROJECTS = [
    "deep": "#51321F",
    "soft": "#7C6050",
    "alt": "#D6EFC8"
+  },
+  "stage": {
+   "bg": "#000000",
+   "dark": true
   }
  },
  {
@@ -1612,6 +1660,10 @@ window.PROJECTS = [
    "deep": "#51321F",
    "soft": "#7C6050",
    "alt": "#EFCDC8"
+  },
+  "stage": {
+   "bg": "#B0B0B0",
+   "dark": false
   }
  },
  {
@@ -1670,6 +1722,10 @@ window.PROJECTS = [
    "deep": "#51321F",
    "soft": "#7C6050",
    "alt": "#C8E0EF"
+  },
+  "stage": {
+   "bg": "#D5D4D4",
+   "dark": false
   }
  },
  {
@@ -1752,6 +1808,10 @@ window.PROJECTS = [
    "deep": "#1F3E51",
    "soft": "#506C7C",
    "alt": "#EFE0C8"
+  },
+  "stage": {
+   "bg": "#4D575B",
+   "dark": true
   }
  }
 ];
