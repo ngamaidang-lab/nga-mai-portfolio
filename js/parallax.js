@@ -1,13 +1,13 @@
-// Hero paper scene: each layer drifts away from the pointer by its data-depth (px).
+// Hero storybook: each layer drifts away from the pointer by its data-depth (px).
 // Desktop pointers only; off when the user prefers reduced motion.
 (() => {
-  const stage = document.querySelector('.scene');
+  const stage = document.querySelector('.book');
   if (!stage) return;
   if (!matchMedia('(pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const hero0 = stage.closest('.hero-scene') || stage;
+  const hero0 = stage.closest('.book-hero') || stage;
   const layers = [...hero0.querySelectorAll('[data-depth]')].map(el => ({ el, d: +el.dataset.depth }));
-  const hero = stage.closest('.hero-scene') || stage;
+  const hero = stage.closest('.book-hero') || stage;
   let tx = 0, ty = 0, x = 0, y = 0, raf = 0;
 
   function tick() {
