@@ -524,33 +524,30 @@ body.staged .gem { background: #8B5E3C; }
 body.staged .nav a, body.staged .lang button, body.staged .topbar .brand { color: #5A3A2E; }
 body.staged .lang button[aria-pressed="true"] { color: #5A3A2E; }
 
-/* back: a game-style sticker button with an arrow badge, pinned under the header while you scroll */
+/* back: same paper index tab as the header nav, pinned under the header while you scroll */
 .back {
-  position: sticky; top: 92px; z-index: 20; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px 0 6px;
-  border-radius: 999px; background: #FFF4E0 !important; color: #5A3A2E !important; font: 800 17px/1 var(--display); text-decoration: none;
-  box-shadow: 0 0 0 3px #FFFDF7, 0 4px 0 3px #E8D2B4, 0 8px 14px rgba(60, 35, 15, .25); margin-bottom: var(--s2);
-  transition: transform 160ms var(--pop), box-shadow 160ms;
+  position: sticky; top: 92px; z-index: 20; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px 8px 14px;
+  border-radius: 12px; background: #FFF4E0 !important; color: #5A3A2E !important; font-weight: 700; font-size: 15px; text-decoration: none;
+  box-shadow: 0 0 0 2.5px #FFFDF7, 0 3px 6px rgba(90, 55, 30, .2); margin-bottom: var(--s2);
+  transition: transform 220ms var(--pop), background-color 200ms ease;
 }
-.back-arrow { width: 34px; height: 34px; border-radius: 50%; background: #FFD45C; position: relative; box-shadow: inset 0 -3px 0 #E5B53A; }
-.back-arrow::before { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border: solid #5A3A2E; border-width: 0 0 3.5px 3.5px;
-  border-radius: 2px; translate: -30% -50%; rotate: 45deg; }
-.back:hover { transform: translateY(-2px); }
-.back:hover .back-arrow::before { animation: back-nudge .6s ease-in-out infinite; }
-@keyframes back-nudge { 50% { translate: -60% -50%; } }
-.back:active { transform: translateY(3px); box-shadow: 0 0 0 3px #FFFDF7, 0 1px 0 3px #E8D2B4, 0 3px 6px rgba(60, 35, 15, .2); }
+.back-arrow { display: none; }
+.back::before { content: ""; width: 20px; height: 20px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 14 3.5 9l5-5'/%3E%3Cpath d='M3.5 9h10a6 6 0 0 1 0 12H11'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 14 3.5 9l5-5'/%3E%3Cpath d='M3.5 9h10a6 6 0 0 1 0 12H11'/%3E%3C/svg%3E") center / contain no-repeat; }
+.back:hover { transform: translateY(-4px); background: #FFD45C !important; }
+.back:active { transform: translateY(0); }
 
-/* floating jump buttons (top / bottom), same sticker style as the Back button */
-.jump { position: fixed; right: 22px; bottom: 26px; z-index: 40; display: grid; gap: 12px;
+/* floating jump buttons (top / bottom), same paper index tab as the Back button */
+.jump { position: fixed; right: 22px; bottom: 26px; z-index: 40; display: grid; gap: 10px;
   opacity: 0; translate: 0 20px; pointer-events: none; transition: opacity .3s ease, translate .4s var(--pop); }
 .jump.show { opacity: 1; translate: 0 0; pointer-events: auto; }
-.jump-btn { width: 50px; height: 50px; border: 0; border-radius: 50%; cursor: pointer; background: #FFF4E0; position: relative;
-  box-shadow: 0 0 0 3px #FFFDF7, 0 4px 0 3px #E8D2B4, 0 8px 14px rgba(60, 35, 15, .25); transition: transform 160ms var(--pop), opacity .2s; }
-.jump-btn.up { background: #FFD45C; box-shadow: 0 0 0 3px #FFFDF7, 0 4px 0 3px #E5B53A, 0 8px 14px rgba(60, 35, 15, .25); }
-.jump-btn span { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; border: solid #5A3A2E; border-width: 3.5px 3.5px 0 0; border-radius: 2px; }
-.jump-btn.up span { translate: -50% -25%; rotate: -45deg; }
-.jump-btn.down span { translate: -50% -75%; rotate: 135deg; }
-.jump-btn:hover { transform: translateY(-3px); }
-.jump-btn:active { transform: translateY(3px); }
+.jump-btn { width: 44px; height: 44px; border: 0; border-radius: 12px; cursor: pointer; background: #FFF4E0; color: #5A3A2E;
+  font: 800 18px/1 var(--body); display: grid; place-items: center;
+  box-shadow: 0 0 0 2.5px #FFFDF7, 0 3px 6px rgba(90, 55, 30, .2); transition: transform 220ms var(--pop), background-color 200ms ease, opacity .2s; }
+.jump-btn span { width: 22px; height: 22px; background: currentColor; }
+.jump-btn.up span { -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5V11'/%3E%3Cpath d='M6.5 15.5 12 10l5.5 5.5'/%3E%3Cpath d='M5.5 3.5h13'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5V11'/%3E%3Cpath d='M6.5 15.5 12 10l5.5 5.5'/%3E%3Cpath d='M5.5 3.5h13'/%3E%3C/svg%3E") center / contain no-repeat; }
+.jump-btn.down span { -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5V13'/%3E%3Cpath d='M6.5 8.5 12 14l5.5-5.5'/%3E%3Cpath d='M5.5 20.5h13'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5V13'/%3E%3Cpath d='M6.5 8.5 12 14l5.5-5.5'/%3E%3Cpath d='M5.5 20.5h13'/%3E%3C/svg%3E") center / contain no-repeat; }
+.jump-btn:hover { transform: translateY(-4px); background: #FFD45C; }
+.jump-btn:active { transform: translateY(0); }
 .jump.at-end .down { opacity: .35; pointer-events: none; }
 
 /* portrait phone screens: one centred row of equal-height phones */
