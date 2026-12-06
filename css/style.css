@@ -405,25 +405,8 @@ em { opacity: .85; }
 .pencil-link.done .pencil-end { opacity: 1; transform: none; }
 .pages > .pencil-link:first-child { margin-top: -10px; }
 
-/* Chapter 3 is the one night scene: the toy chest glows in a dark room */
-.section.night {
-  max-width: none; margin: 0; padding: 72px max(32px, calc((100% - var(--wrap)) / 2 + 32px)) 80px;
-  background:
-    radial-gradient(ellipse 50% 40% at 50% 22%, rgba(255, 200, 110, .22), transparent 70%),
-    radial-gradient(circle, rgba(255, 255, 255, .05) 1.5px, transparent 2px) 0 0 / 26px 26px,
-    #2C2738;
-  color: #F6EAD6;
-}
-.night .banner, .night .chapter-kicker, .night .sec-no { color: #F6EAD6; }
-.night .chapter-kicker { color: #CDBFA8; }
-.night .sec-no { background: #F6EAD6; color: #2C2738; }
-.night::after { display: none; }
-.night .frame { background: #3A3448; outline-color: rgba(246, 234, 214, .25); --navy: #F6EAD6; --navy-soft: #CDBFA8; }
-.night .credit { border-bottom-color: rgba(246, 234, 214, .14); }
-.night .stores a { background: #4A4358; color: #F6EAD6; }
-.night .stores a:hover { background: var(--yellow); color: #2C2738; }
-.night .frame-note { color: #CDBFA8; }
-.night .bubble { background: #F6EAD6; } .night .bubble::after { background: #F6EAD6; }
+/* Chapter 3: the toy chest glows on the same cream paper (the dark night version looked out of place) */
+.section.night { background: radial-gradient(ellipse 40% 26% at 50% 20%, rgba(255, 207, 120, .28), transparent 70%); }
 .toybox { width: 220px; margin: -10px auto 18px; position: relative; }
 .toybox img { width: 100%; filter: drop-shadow(0 0 40px rgba(255, 190, 90, .45)); }
 .reveal .toybox { opacity: 0; transform: translateY(30px) scale(.85); transition: opacity .5s ease .1s, transform .7s var(--pop) .1s; }
