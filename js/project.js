@@ -13,7 +13,7 @@ function media(b, inRow) {
 
 function render() {
   if (i < 0) {
-    root.innerHTML = `<a class="back" href="index.html#work">${t('project.back')}</a><h1 class="project-title">${t('project.missing')}</h1>`;
+    root.innerHTML = `<a class="back" href="index.html#work"><span class="back-arrow" aria-hidden="true"></span>${t('project.back')}</a><h1 class="project-title">${t('project.missing')}</h1>`;
     return;
   }
   const p = PROJECTS[i];
@@ -36,7 +36,7 @@ function render() {
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
-    <a class="back" href="index.html#work">${t('project.back')}</a>
+    <a class="back" href="index.html#work"><span class="back-arrow" aria-hidden="true"></span>${t('project.back')}</a>
     <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
     <p class="project-meta">${x.meta}</p>
     <h1 class="project-title">${x.title}</h1>

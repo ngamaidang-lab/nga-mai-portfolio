@@ -491,7 +491,6 @@ body.themed .topbar { background: url("../assets/img/paper.webp") 0 0 / 320px 32
 body.themed .project { position: relative; }
 body.themed .project-meta { color: var(--red); }
 body.themed .blocks h2::before { color: var(--red); }
-body.themed .back { background: var(--panel); color: var(--navy); }
 body.themed .btn-soft { background: var(--panel); color: var(--navy); }
 
 /* skills as a simple list, tools as real app logos */
@@ -514,7 +513,7 @@ body.staged .project-cover img { border-radius: 0; }
 body.staged .blocks h2 { margin: 0; padding: 40px 0 18px; }
 body.staged .shot figcaption { margin: 0; padding: 8px 0 14px; }
 body.stage-dark { --navy: #F4ECE0; --navy-soft: #CBBFAE; --on-dark: #F4ECE0; --on-dark-soft: #CBBFAE; color: #F4ECE0; }
-body.stage-dark .back, body.stage-dark .btn-soft { background: rgba(255, 255, 255, .1); color: #F4ECE0; }
+body.stage-dark .btn-soft { background: rgba(255, 255, 255, .1); color: #F4ECE0; }
 body.stage-dark .project-meta { color: #FFD45C; }
 body.stage-dark .footer { color: #CBBFAE; }
 body.stage-light { color: var(--navy); }
@@ -524,6 +523,21 @@ body.staged .gem { background: #8B5E3C; }
 /* the sticker tabs keep their own dark ink on any stage */
 body.staged .nav a, body.staged .lang button, body.staged .topbar .brand { color: #5A3A2E; }
 body.staged .lang button[aria-pressed="true"] { color: #5A3A2E; }
+
+/* back: a game-style sticker button with an arrow badge, pinned under the header while you scroll */
+.back {
+  position: sticky; top: 92px; z-index: 20; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px 0 6px;
+  border-radius: 999px; background: #FFF4E0 !important; color: #5A3A2E !important; font: 800 17px/1 var(--display); text-decoration: none;
+  box-shadow: 0 0 0 3px #FFFDF7, 0 4px 0 3px #E8D2B4, 0 8px 14px rgba(60, 35, 15, .25); margin-bottom: var(--s2);
+  transition: transform 160ms var(--pop), box-shadow 160ms;
+}
+.back-arrow { width: 34px; height: 34px; border-radius: 50%; background: #FFD45C; position: relative; box-shadow: inset 0 -3px 0 #E5B53A; }
+.back-arrow::before { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border: solid #5A3A2E; border-width: 0 0 3.5px 3.5px;
+  border-radius: 2px; translate: -30% -50%; rotate: 45deg; }
+.back:hover { transform: translateY(-2px); }
+.back:hover .back-arrow::before { animation: back-nudge .6s ease-in-out infinite; }
+@keyframes back-nudge { 50% { translate: -60% -50%; } }
+.back:active { transform: translateY(3px); box-shadow: 0 0 0 3px #FFFDF7, 0 1px 0 3px #E8D2B4, 0 3px 6px rgba(60, 35, 15, .2); }
 
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
