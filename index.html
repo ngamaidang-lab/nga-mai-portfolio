@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nga Mai, 2D game artist</title>
+<meta name="description" content="Nga Mai (Đặng Thị Mai Nga), 2D game artist in Ha Noi: game UI, icons and character design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top">Nga Mai</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#profile">Profile</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="title-logo">Nga Mai</h1>
+      <p class="hero-role">2D game artist</p>
+      <p class="hero-lead">I design game UI, icons and characters for mobile and PC games. Event UI for Summoners Era and Empire Warrior, the first UI concepts for The Sheep, and full screen sets for Tennis Saga.</p>
+      <div class="hero-actions">
+        <a class="btn btn-pink" href="#work">See my work</a>
+        <a class="btn btn-light" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="hero-stack" aria-hidden="true">
+      <img src="assets/covers/the-sheep-project-uiasset-outsource.webp" alt="">
+      <img src="assets/covers/summoner-era-ariyuu-heros-event-ui-outsource.webp" alt="">
+      <img src="assets/covers/tennis-saga-ui-design.webp" alt="">
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="section-head">
+      <h2 class="section-title">Work</h2>
+      <div class="tabs" role="tablist" aria-label="Filter work">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="ui">Game UI</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="character">Characters</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="art">Art</button>
+      </div>
+    </div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <section class="section" id="profile">
+    <h2 class="section-title">Profile</h2>
+    <div class="profile">
+      <aside class="sheet">
+        <div class="sheet-top">
+          <div class="badge" aria-hidden="true">NM</div>
+          <div>
+            <p class="sheet-name">Đặng Thị Mai Nga</p>
+            <p class="sheet-class">2D game artist, Ha Noi</p>
+          </div>
+        </div>
+        <p class="sheet-about">2D game artist since 2021, working on characters and game interfaces. I focus on designs that balance good looks with a smooth player experience.</p>
+        <h3 class="sheet-h">Skills</h3>
+        <ul class="chips">
+          <li>Game UI design</li><li>Icons &amp; assets</li><li>Concept art</li><li>Character design</li>
+        </ul>
+        <h3 class="sheet-h">Tools</h3>
+        <ul class="slots">
+          <li><span class="slot ps">Ps</span>Photoshop</li>
+          <li><span class="slot ai">Ai</span>Illustrator</li>
+          <li><span class="slot fg">Fg</span>Figma</li>
+          <li><span class="slot sp">Sp</span>Spine</li>
+          <li><span class="slot bl">Bl</span>Blender</li>
+        </ul>
+      </aside>
+
+      <div class="log">
+        <h3 class="log-title">Experience</h3>
+        <ol class="timeline">
+          <li>
+            <p class="when">2022 – now</p>
+            <h4>Freelance UI artist</h4>
+            <ul>
+              <li>Event UI for Zitga Studio's Summoners Era and Empire Warrior.</li>
+              <li>First UI concepts for The Sheep (Zitga Studio), then outsourced UI resources: assets, skill and game icons.</li>
+              <li>UI concepts and designs for Tennis Saga, Tangle Rope and other PC and mobile games.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="when">Oct 2023 – Jun 2024</p>
+            <h4>Marketing graphic designer</h4>
+            <ul><li>Designed and edited media publications.</li></ul>
+          </li>
+          <li>
+            <p class="when">Jul 2021 – Jan 2023</p>
+            <h4>Junior 2D artist, SaiGon Dragon Studios</h4>
+            <ul><li>Game assets, outfits, environment concepts and character designs.</li></ul>
+          </li>
+        </ol>
+        <h3 class="log-title">Education</h3>
+        <div class="edu">
+          <h4>Graphic design</h4>
+          <p>University of Industrial Fine Arts, Ha Noi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p class="contact-lead">Have a game that needs UI or 2D art? Send me an email.</p>
+    <a class="contact-mail" href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
+    <div class="hero-actions">
+      <a class="btn btn-pink" href="mailto:ngamaidang@gmail.com">Send an email</a>
+      <a class="btn btn-light" href="https://www.behance.net/ngamai2000" target="_blank" rel="noopener">Behance</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© Nga Mai</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
