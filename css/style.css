@@ -179,9 +179,10 @@ em { opacity: .85; }
 .tool-slots li:hover .tslot { transform: scale(1.05); }
 
 .quests { list-style: none; margin: 0 0 var(--s2); padding: 0; position: relative; }
-.quests::before { content: ""; position: absolute; left: 6px; top: 12px; bottom: 12px; border-left: 2px dashed var(--yellow-line); }
+/* line and markers share one centre line at x = 10px */
+.quests::before { content: ""; position: absolute; left: 10px; top: 12px; bottom: 12px; width: 0; border-left: 2px dashed var(--yellow-line); translate: -1px 0; }
 .quests > li { position: relative; padding: 0 0 var(--s2) 34px; }
-.quests > li::before { content: ""; position: absolute; left: 0; top: 6px; width: 14px; height: 14px; background: var(--paper); border: 3px solid var(--navy-soft); transform: rotate(45deg); border-radius: 3px; }
+.quests > li::before { content: ""; position: absolute; left: 10px; top: 13px; width: 14px; height: 14px; background: var(--paper); border: 3px solid var(--navy-soft); transform: translate(-50%, -50%) rotate(45deg); border-radius: 3px; }
 .quests > li:first-child::before { background: var(--navy-soft); }
 .when { font-size: 14px; font-weight: 700; color: var(--navy-soft); }
 .quests h4 { font: 700 19px/1.3 var(--body); margin: 2px 0 8px; }
@@ -493,6 +494,17 @@ body.themed .project-meta { color: var(--red); }
 body.themed .blocks h2::before { color: var(--red); }
 body.themed .back { background: var(--panel); color: var(--navy); }
 body.themed .btn-soft { background: var(--panel); color: var(--navy); }
+
+/* skills as a simple list, tools as real app logos */
+.skill-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.skill-list li { position: relative; padding: 7px 0 7px 22px; border-bottom: 1px dashed #E2CBB2; font-weight: 600; }
+.skill-list li:last-child { border-bottom: 0; }
+.skill-list li::before { content: ""; position: absolute; left: 4px; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: var(--red); translate: 0 -50%; }
+.tool-logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.tool-logos li { display: grid; justify-items: center; gap: 6px; font-size: 11px; font-weight: 600; text-align: center; color: var(--navy-soft); }
+.tlogo { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(80, 50, 30, .18); transition: transform 150ms var(--pop); }
+.tlogo svg { width: 60%; height: 60%; }
+.tool-logos li:hover .tlogo { transform: translateY(-3px) rotate(-4deg); }
 
 /* ---------- storybook motion ---------- */
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
