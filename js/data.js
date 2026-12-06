@@ -354,6 +354,169 @@ window.PROJECTS = [
   ]
  },
  {
+  "slug": "personal-project-2024",
+  "title": "Unnamed project",
+  "cat": "ui",
+  "meta": "Personal project · 2024",
+  "blurb": "A personal game concept: characters and UI.",
+  "cover": {
+   "t": "img",
+   "src": "assets/covers/personal-project-2024.webp",
+   "w": 808,
+   "h": 632,
+   "tint": "#F6EBC1"
+  },
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/01.webp",
+    "w": 1400,
+    "h": 908
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/02.webp",
+    "w": 1400,
+    "h": 1717
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/03.webp",
+    "w": 1400,
+    "h": 935
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/04.webp",
+    "w": 1400,
+    "h": 906
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/05.webp",
+    "w": 1400,
+    "h": 977
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/06.webp",
+    "w": 1400,
+    "h": 1025
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/07.webp",
+    "w": 1400,
+    "h": 849
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/08.webp",
+    "w": 1400,
+    "h": 678
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/09.webp",
+    "w": 1400,
+    "h": 1540
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-2024/10.webp",
+    "w": 1400,
+    "h": 416
+   }
+  ]
+ },
+ {
+  "slug": "personal-project-1",
+  "title": "Personal project 1",
+  "cat": "ui",
+  "meta": "Personal project",
+  "blurb": "Farm and adventure game concept: characters, main menu, inventory and backgrounds.",
+  "cover": {
+   "t": "img",
+   "src": "assets/covers/personal-project-1.webp",
+   "w": 808,
+   "h": 632,
+   "tint": "#F6DCC1"
+  },
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/01.webp",
+    "w": 1800,
+    "h": 637
+   },
+   {
+    "t": "h",
+    "text": "Character"
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/02.webp",
+    "w": 1800,
+    "h": 1012
+   },
+   {
+    "t": "row",
+    "items": [
+     {
+      "t": "img",
+      "src": "assets/work/personal-project-1/03.webp",
+      "w": 1200,
+      "h": 675
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Main menu farm mode"
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/04.webp",
+    "w": 1800,
+    "h": 1012
+   },
+   {
+    "t": "h",
+    "text": "Inventory"
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/05.webp",
+    "w": 1800,
+    "h": 1012
+   },
+   {
+    "t": "h",
+    "text": "Adventure mode"
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/06.webp",
+    "w": 1800,
+    "h": 506
+   },
+   {
+    "t": "h",
+    "text": "Background adventure mode"
+   },
+   {
+    "t": "img",
+    "src": "assets/work/personal-project-1/07.webp",
+    "w": 1800,
+    "h": 1064
+   },
+   {
+    "t": "h",
+    "text": "Concept farm mode"
+   }
+  ]
+ },
+ {
   "slug": "the-sheep-project-uiasset-outsource",
   "title": "The Sheep",
   "cat": "ui",
@@ -1099,169 +1262,6 @@ window.PROJECTS = [
     "src": "assets/work/freelance-ui-pixel-2023/08.webp",
     "w": 1800,
     "h": 537
-   }
-  ]
- },
- {
-  "slug": "personal-project-2024",
-  "title": "Unnamed project",
-  "cat": "ui",
-  "meta": "Personal project · 2024",
-  "blurb": "A personal game concept: characters and UI.",
-  "cover": {
-   "t": "img",
-   "src": "assets/covers/personal-project-2024.webp",
-   "w": 808,
-   "h": 632,
-   "tint": "#F6EBC1"
-  },
-  "blocks": [
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/01.webp",
-    "w": 1400,
-    "h": 908
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/02.webp",
-    "w": 1400,
-    "h": 1717
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/03.webp",
-    "w": 1400,
-    "h": 935
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/04.webp",
-    "w": 1400,
-    "h": 906
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/05.webp",
-    "w": 1400,
-    "h": 977
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/06.webp",
-    "w": 1400,
-    "h": 1025
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/07.webp",
-    "w": 1400,
-    "h": 849
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/08.webp",
-    "w": 1400,
-    "h": 678
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/09.webp",
-    "w": 1400,
-    "h": 1540
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-2024/10.webp",
-    "w": 1400,
-    "h": 416
-   }
-  ]
- },
- {
-  "slug": "personal-project-1",
-  "title": "Personal project 1",
-  "cat": "ui",
-  "meta": "Personal project",
-  "blurb": "Farm and adventure game concept: characters, main menu, inventory and backgrounds.",
-  "cover": {
-   "t": "img",
-   "src": "assets/covers/personal-project-1.webp",
-   "w": 808,
-   "h": 632,
-   "tint": "#F6DCC1"
-  },
-  "blocks": [
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/01.webp",
-    "w": 1800,
-    "h": 637
-   },
-   {
-    "t": "h",
-    "text": "Character"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/02.webp",
-    "w": 1800,
-    "h": 1012
-   },
-   {
-    "t": "row",
-    "items": [
-     {
-      "t": "img",
-      "src": "assets/work/personal-project-1/03.webp",
-      "w": 1200,
-      "h": 675
-     }
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Main menu farm mode"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/04.webp",
-    "w": 1800,
-    "h": 1012
-   },
-   {
-    "t": "h",
-    "text": "Inventory"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/05.webp",
-    "w": 1800,
-    "h": 1012
-   },
-   {
-    "t": "h",
-    "text": "Adventure mode"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/06.webp",
-    "w": 1800,
-    "h": 506
-   },
-   {
-    "t": "h",
-    "text": "Background adventure mode"
-   },
-   {
-    "t": "img",
-    "src": "assets/work/personal-project-1/07.webp",
-    "w": 1800,
-    "h": 1064
-   },
-   {
-    "t": "h",
-    "text": "Concept farm mode"
    }
   ]
  },
