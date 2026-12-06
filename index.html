@@ -7,8 +7,8 @@
 <meta name="description" content="Nga Mai (Đặng Thị Mai Nga), 2D game artist in Ha Noi: game UI, icons and character design.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lilita+One&family=Paytone+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <header class="topbar">
@@ -16,7 +16,6 @@
   <nav class="nav" aria-label="Main">
     <a href="#profile" data-i18n="nav.profile">Profile</a>
     <a href="#work" data-i18n="nav.work">Work</a>
-    <a href="#shipped" data-i18n="nav.shipped">Games</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
@@ -28,78 +27,90 @@
 <main id="top">
   <section class="hero">
     <div class="hero-text">
-      <h1 class="hero-name">Nga Mai</h1>
+      <h1 class="title-logo">Nga Mai</h1>
       <p class="hero-role" data-i18n="hero.role">2D game artist</p>
-      <ul class="hero-facts">
-        <li data-i18n="hero.years">4–5 years in games</li>
-        <li data-i18n="hero.shipped">13 shipped games</li>
-        <li data-i18n="hero.city">Ha Noi</li>
-      </ul>
       <div class="hero-actions">
-        <a class="btn" href="#work" data-i18n="hero.work">See my work</a>
-        <a class="link" href="#contact" data-i18n="hero.contact">Contact me</a>
+        <a class="btn btn-main" href="#work" data-i18n="hero.work">See my work</a>
+        <a class="btn btn-light" href="#contact" data-i18n="hero.contact">Contact me</a>
       </div>
     </div>
-    <figure class="hero-art">
-      <!-- Placeholder art until Nga draws the hero illustration -->
-      <img src="assets/covers/fruitpop-animationvfx.webp" width="900" height="704" alt="Fruitpop key art by Nga Mai">
-    </figure>
+    <div class="hero-stack" aria-hidden="true">
+      <img src="assets/covers/the-sheep-project-uiasset-outsource.webp" alt="">
+      <img src="assets/covers/summoner-era-ariyuu-heros-event-ui-outsource.webp" alt="">
+      <img src="assets/covers/tennis-saga-ui-design.webp" alt="">
+    </div>
   </section>
 
   <section class="section" id="profile">
     <h2 class="section-title" data-i18n="profile.title">Profile</h2>
     <div class="profile">
-      <div class="about">
-        <p class="about-text" data-i18n="about.text">As a passionate 2D game artist with 4–5 years of experience, I specialize in creating characters and game interfaces. I focus on delivering high-quality designs that balance aesthetics with player experience.</p>
-        <dl class="facts">
-          <dt data-i18n="skills.title">Skills</dt>
-          <dd data-i18n="skills.list">Game UI design, icons and assets, concept art, character design, AI tools for workflow</dd>
-          <dt data-i18n="tools.title">Tools</dt>
-          <dd>Photoshop, Illustrator, Figma, Unity, Spine, Blender</dd>
-          <dt data-i18n="edu.title">Education</dt>
-          <dd><span data-i18n="edu.major">Graphic design</span>, <span data-i18n="edu.school">University of Industrial Fine Arts, Ha Noi</span></dd>
-        </dl>
-      </div>
-
-      <ol class="timeline">
-        <li>
-          <p class="when" data-i18n="exp.ezg.when">2025 – now</p>
+      <aside class="sheet">
+        <div class="sheet-top">
+          <div class="badge" aria-hidden="true">NM</div>
           <div>
-            <h3>UI artist, EZG Studios</h3>
+            <p class="sheet-name">Đặng Thị Mai Nga</p>
+            <p class="sheet-class" data-i18n="sheet.class">2D game artist, Ha Noi</p>
+          </div>
+        </div>
+        <p class="sheet-about" data-i18n="about.text">As a passionate 2D game artist with 4–5 years of experience, I specialize in creating characters and game interfaces. I focus on delivering high-quality designs that balance aesthetics with player experience.</p>
+        <h3 class="sheet-h" data-i18n="skills.title">Skills</h3>
+        <ul class="chips">
+          <li data-i18n="skills.ui">Game UI design</li>
+          <li data-i18n="skills.icons">Icons &amp; assets</li>
+          <li data-i18n="skills.concept">Concept art</li>
+          <li data-i18n="skills.character">Character design</li>
+          <li data-i18n="skills.ai">AI tools for workflow</li>
+        </ul>
+        <h3 class="sheet-h" data-i18n="tools.title">Tools</h3>
+        <ul class="slots">
+          <li><span class="slot ps">Ps</span>Photoshop</li>
+          <li><span class="slot ai">Ai</span>Illustrator</li>
+          <li><span class="slot fg">Fg</span>Figma</li>
+          <li><span class="slot un">U</span>Unity</li>
+          <li><span class="slot sp">Sp</span>Spine</li>
+          <li><span class="slot bl">Bl</span>Blender</li>
+        </ul>
+      </aside>
+
+      <div class="log">
+        <h3 class="log-title" data-i18n="exp.title">Experience</h3>
+        <ol class="timeline">
+          <li>
+            <p class="when" data-i18n="exp.ezg.when">Feb 2025 – now</p>
+            <h4>UI artist, EZG Studios</h4>
             <ul>
               <li data-i18n="exp.ezg1">Core game UI, art events and new features for several projects, including Night Fall, Keep the Crown <em>(tower defense game)</em> and a supermarket simulation game.</li>
               <li data-i18n="exp.ezg2">Generated game assets, reskinned animations in Unity and created simple VFX.</li>
               <li data-i18n="exp.ezg3">Worked as a technical UI artist in Unity.</li>
             </ul>
-          </div>
-        </li>
-        <li>
-          <p class="when">2022 – 2025</p>
-          <div>
-            <h3 data-i18n="exp.fl">Freelance UI artist</h3>
+          </li>
+          <li>
+            <p class="when">2022 – 2025</p>
+            <h4 data-i18n="exp.fl">Freelance UI artist</h4>
             <ul>
               <li data-i18n="exp.fl1">Created event UI for Zitga Studio <em>(Summoners Era, Empire Warrior games)</em>.</li>
               <li data-i18n="exp.fl2">Designed the first UI concepts for The Sheep project <em>(Zitga Studio)</em>.</li>
               <li data-i18n="exp.fl3">Produced UI resources <em>(assets, skill icons and game icons)</em> for outsourced projects.</li>
               <li data-i18n="exp.fl4">Developed creative UI concepts and designs for various PC and mobile games.</li>
             </ul>
-          </div>
-        </li>
-        <li>
-          <p class="when">2023 – 2024</p>
-          <div>
-            <h3 data-i18n="exp.mk">Marketing graphic designer</h3>
+          </li>
+          <li>
+            <p class="when" data-i18n="exp.mk.when">Oct 2023 – Jun 2024</p>
+            <h4 data-i18n="exp.mk">Marketing graphic designer</h4>
             <ul><li data-i18n="exp.mk1">Designed and edited media publications.</li></ul>
-          </div>
-        </li>
-        <li>
-          <p class="when">2021 – 2023</p>
-          <div>
-            <h3>Junior 2D artist, SaiGon Dragon Studios</h3>
+          </li>
+          <li>
+            <p class="when" data-i18n="exp.jr.when">Jul 2021 – Jan 2023</p>
+            <h4>Junior 2D artist, SaiGon Dragon Studios</h4>
             <ul><li data-i18n="exp.jr1">Created game assets, outfits, environment concepts and character designs.</li></ul>
-          </div>
-        </li>
-      </ol>
+          </li>
+        </ol>
+        <h3 class="log-title" data-i18n="edu.title">Education</h3>
+        <div class="edu">
+          <h4 data-i18n="edu.major">Graphic design</h4>
+          <p data-i18n="edu.school">University of Industrial Fine Arts, Ha Noi</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -117,25 +128,27 @@
   </section>
 
   <section class="section" id="shipped">
-    <div class="section-head">
-      <h2 class="section-title" data-i18n="shipped.title">Shipped games</h2>
-      <p class="section-note" data-i18n="shipped.lead">EZG Studios, 2025 – now. Art from these games can't be shown, so here are the store links.</p>
-    </div>
-    <ul class="credits" id="shipped-list"></ul>
+    <h2 class="section-title" data-i18n="shipped.title">Shipped games</h2>
+    <p class="shipped-lead" data-i18n="shipped.lead">Games I worked on at EZG Studios. Their art can't be shown here, but they are live on the stores.</p>
+    <ul class="shipped" id="shipped-list"></ul>
   </section>
 
   <section class="section contact" id="contact">
     <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+    <p class="contact-lead" data-i18n="contact.lead">Have a game that needs UI or 2D art? Send me an email.</p>
     <a class="contact-mail" href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
-    <p class="contact-links"><a class="link" href="https://www.behance.net/ngamai2000" target="_blank" rel="noopener">Behance</a></p>
+    <div class="hero-actions">
+      <a class="btn btn-main" href="mailto:ngamaidang@gmail.com" data-i18n="contact.send">Send an email</a>
+      <a class="btn btn-light" href="https://www.behance.net/ngamai2000" target="_blank" rel="noopener">Behance</a>
+    </div>
   </section>
 </main>
 
 <footer class="footer">© Nga Mai</footer>
 
-<script src="js/data.js?v=7"></script>
-<script src="js/shipped.js?v=7"></script>
-<script src="js/i18n.js?v=7"></script>
-<script src="js/main.js?v=7"></script>
+<script src="js/data.js?v=5"></script>
+<script src="js/shipped.js?v=6"></script>
+<script src="js/i18n.js?v=5"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
