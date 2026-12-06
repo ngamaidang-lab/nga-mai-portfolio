@@ -142,3 +142,19 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
   addEventListener('scroll', tick, { passive: true });
   tick();
 })();
+
+// Floating top / bottom buttons: show once the reader has scrolled a bit.
+(() => {
+  const box = document.querySelector('.jump');
+  if (!box) return;
+  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+  box.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () =>
+    scrollTo({ top: b.dataset.jump === 'top' ? 0 : document.documentElement.scrollHeight, behavior: smooth })));
+  const tick = () => {
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    box.classList.toggle('show', y > innerHeight * 0.6);
+    box.classList.toggle('at-end', y > max - 40);
+  };
+  addEventListener('scroll', tick, { passive: true });
+  tick();
+})();
