@@ -17,13 +17,13 @@ html:has(.flipbook) { scroll-snap-type: y mandatory; }
 .fbook-art { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; filter: drop-shadow(0 16px 18px rgba(45, 28, 15, .4)); }
 
 /* page boxes */
-.fpage, .leaf { position: absolute; top: 6%; height: 82%; width: 45.5%; }
+.fpage, .fleaf { position: absolute; top: 6%; height: 82%; width: 45.5%; }
 .fpage.base-left { left: 4.5%; }
-.fpage.base-right, .leaf { left: 50%; }
-.leaf { transform-origin: 0 50%; transform-style: preserve-3d; will-change: transform; }
+.fpage.base-right, .fleaf { left: 50%; }
+.fleaf { transform-origin: 0 50%; transform-style: preserve-3d; will-change: transform; }
 .face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; border-radius: 3px 8px 8px 3px; }
 .face.f-back { transform: rotateY(180deg); border-radius: 8px 3px 3px 8px; }
-.leaf.turning .face { box-shadow: 0 10px 30px rgba(60, 35, 15, .25); }
+.fleaf.turning .face { box-shadow: 0 10px 30px rgba(60, 35, 15, .25); }
 
 /* paper: the book's own (quiet) left page art as texture; mirrored on right-hand pages so the
    spine shading sits at the spine */
@@ -103,8 +103,8 @@ html:has(.flipbook) { scroll-snap-type: y mandatory; }
   .flipbook .stage { position: static; height: auto; margin: 0; padding: 12px 10px 40px; display: block; }
   .fbook { width: auto; aspect-ratio: auto; perspective: none; container-type: normal; display: flex; flex-direction: column; gap: 14px; }
   .fbook-art { display: none; }
-  .fpage, .leaf { position: static; width: auto; height: auto; }
-  .leaf { display: contents; }
+  .fpage, .fleaf { position: static; width: auto; height: auto; }
+  .fleaf { display: contents; }
   .face { position: relative; inset: auto; transform: none !important; backface-visibility: visible; }
   .base-right { order: 99; }
   .fpage, .face { background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); border-radius: 14px; padding: 22px 18px; font-size: 14px; box-shadow: 0 4px 12px rgba(45, 28, 15, .25); }

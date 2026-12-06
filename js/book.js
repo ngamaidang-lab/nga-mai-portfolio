@@ -58,7 +58,7 @@
   applyLang();
 
   // ---- page turning ----
-  const leaves = [...document.querySelectorAll('.leaf')];
+  const leaves = [...document.querySelectorAll('.fleaf')];
   const desktop = matchMedia('(min-width: 900px)');
   let raf = 0;
   function turn() {
