@@ -18,8 +18,9 @@
   --panel-hover: #FFF0D8;
   --panel-pressed: #FBE6C8;
   --tab-hover: #FBE0C0;
-  --red: #E85050;
-  --red-depth: #B9393A;
+  /* --red is the main accent; now a cocoa brown to match the book's cloth (name kept) */
+  --red: #8B5E3C;
+  --red-depth: #5E3D26;
   --pink: #F6B9B5;
   --sky: #A9CFEA;
   --yellow: #FFCF5C;
@@ -61,9 +62,9 @@ em { opacity: .85; }
   display: flex; align-items: center; gap: var(--s2);
   /* full-width red polka-dot band that runs into the book's border; content stays in the 1200 column */
   padding: 16px max(32px, calc((100vw - var(--wrap)) / 2 + 32px));
-  background: url("../assets/img/polka-red.webp") 0 50% / auto 100% repeat-x, var(--red);
+  background: url("../assets/img/polka-cloth.webp") 0 50% / auto 100% repeat-x, var(--red);
 }
-.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 22px/1 var(--display); color: var(--navy); background: #FFF6EA; padding: 8px 16px 6px 12px; border-radius: 999px; box-shadow: 0 3px 0 rgba(150, 40, 40, .3); }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 800 22px/1 var(--display); color: var(--navy); background: #FFF6EA; padding: 8px 16px 6px 12px; border-radius: 999px; box-shadow: 0 3px 0 rgba(90, 55, 30, .3); }
 .gem { width: 14px; height: 14px; border-radius: 50%; background: var(--red); box-shadow: inset 0 0 0 3px var(--yellow); }
 .nav { display: flex; gap: 4px; }
 .nav a { display: flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 600; font-size: 15px; padding: 8px 14px; border-radius: 10px; color: var(--on-dark-soft); transition: color .2s, background .2s; }
@@ -80,8 +81,8 @@ em { opacity: .85; }
   transition: transform 120ms ease-out, box-shadow 120ms ease-out, background-color 150ms ease;
 }
 .btn-main { background: var(--red); color: #FFF6EA; box-shadow: 0 4px 0 var(--red-depth); }
-.btn-main:hover { background: #EE6262; transform: translateY(-1px); box-shadow: 0 5px 0 var(--red-depth); }
-.btn-main:active { background: #DC4646; transform: translateY(3px); box-shadow: 0 1px 0 var(--red-depth); }
+.btn-main:hover { background: #9C6B46; transform: translateY(-1px); box-shadow: 0 5px 0 var(--red-depth); }
+.btn-main:active { background: #7A5034; transform: translateY(3px); box-shadow: 0 1px 0 var(--red-depth); }
 .btn-soft { background: var(--bg-2); color: var(--on-dark); font-weight: 700; }
 .btn-soft:hover { background: var(--tab-hover); }
 .btn-soft:active { transform: scale(.96); }
@@ -314,7 +315,7 @@ em { opacity: .85; }
 .section::after { content: "+"; position: absolute; top: 34px; right: 32px; font: 300 28px/1 var(--body); color: #CDB79C; }
 
 /* panels: paper with a stitched dashed inner line */
-.frame, .card a { outline: 1.5px dashed #EBC3B5; outline-offset: -10px; }
+.frame, .card a { outline: 1.5px dashed #E2CBB2; outline-offset: -10px; }
 /* experience = notebook page: punched holes down the left edge */
 .notebook { padding-left: 64px; background:
   radial-gradient(circle at 26px 50%, #F1DFC6 7px, #E2C6A4 7.5px, #E2C6A4 8.5px, transparent 9px) 0 0 / 52px 64px repeat-y,
@@ -336,7 +337,7 @@ em { opacity: .85; }
 .chapter-no { display: inline-block; font: 800 15px/1 var(--display); color: var(--navy); background: transparent;
   border: 1.5px dashed var(--navy-soft); border-radius: 999px; padding: 6px 14px; }
 .chapter-facts dt::after { content: ""; }
-.chapter-facts dd { padding-bottom: 8px; border-bottom: 1px dashed #EBC3B5; }
+.chapter-facts dd { padding-bottom: 8px; border-bottom: 1px dashed #E2CBB2; }
 .card-tag { background: #CFE6F7; }
 .card[data-cat="character"] .card-tag { background: #F9D1D8; }
 .card[data-cat="art"] .card-tag { background: #CFE8B0; }
@@ -345,18 +346,18 @@ em { opacity: .85; }
 /* intro: the book starts closed (cover on the right, cloth on the left), the cover swings open
    around the spine, three pages riffle after it, then the text and the chibi arrive */
 .book-art { perspective: 2400px; }
-.closed { position: absolute; z-index: 3; inset: 0 50% 0 0; background: url("../assets/img/polka-red.webp") 0 0 / 240px 144px, var(--red);
+.closed { position: absolute; z-index: 3; inset: 0 50% 0 0; background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(--red);
   animation: closed-out 1ms linear .78s both; pointer-events: none; }
 @keyframes closed-out { to { visibility: hidden; } }
 .cover, .leaf { position: absolute; z-index: 4; left: 50%; top: 5%; width: 46.5%; height: 88%; transform-origin: 0 50%; pointer-events: none; }
 .cover {
-  background: url("../assets/img/polka-red.webp") 0 0 / 200px 120px, var(--red);
-  border-radius: 4px 14px 14px 4px; box-shadow: inset 14px 0 18px -10px rgba(90, 20, 20, .45), 0 10px 30px rgba(90, 20, 20, .3);
+  background: url("../assets/img/polka-cloth.webp") 0 0 / 200px 120px, var(--red);
+  border-radius: 4px 14px 14px 4px; box-shadow: inset 14px 0 18px -10px rgba(60, 35, 20, .45), 0 10px 30px rgba(60, 35, 20, .3);
   display: grid; place-items: center; backface-visibility: hidden;
   animation: cover-open 1.05s cubic-bezier(.55, .05, .3, 1) .25s both;
 }
 .cover-label { display: grid; gap: 6px; text-align: center; background: #FFF6EA; color: var(--navy); padding: 22px 38px; border-radius: 14px;
-  font: 800 clamp(28px, 3.4vw, 60px)/1 var(--display); box-shadow: 0 4px 0 rgba(150, 40, 40, .3); rotate: -3deg; }
+  font: 800 clamp(28px, 3.4vw, 60px)/1 var(--display); box-shadow: 0 4px 0 rgba(90, 55, 30, .3); rotate: -3deg; }
 .cover-label small { font: 700 clamp(12px, 1vw, 16px)/1 var(--body); color: var(--navy-soft); }
 @keyframes cover-open { from { transform: rotateY(0); } to { transform: rotateY(-180deg); } }
 .leaf {
@@ -433,7 +434,7 @@ em { opacity: .85; }
 
 /* ---------- the rest of the site continues the book ---------- */
 /* the page sits on the same red polka-dot cloth as the book cover */
-body { background: url("../assets/img/polka-red.webp") 0 0 / 240px 144px, var(--red); }
+body { background: url("../assets/img/polka-cloth.webp") 0 0 / 240px 144px, var(--red); }
 .book-hero { background: transparent; }
 /* below the hero: one long stack of book pages (cream paper, pencil grain, page edges on the sides) */
 .pages {
@@ -443,17 +444,17 @@ body { background: url("../assets/img/polka-red.webp") 0 0 / 240px 144px, var(--
   box-shadow:
     inset 22px 0 26px -20px rgba(160, 110, 70, .28), inset -22px 0 26px -20px rgba(160, 110, 70, .28),
     6px 0 0 -1px #F3E1C2, -6px 0 0 -1px #F3E1C2, 11px 0 0 -2px #E9D2AE, -11px 0 0 -2px #E9D2AE,
-    0 18px 30px rgba(120, 30, 30, .3);
+    0 18px 30px rgba(80, 50, 30, .3);
 }
 /* hand-drawn stitched margin lines down both sides of the page */
-.pages::before, .pages::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 0; border-left: 2px dashed rgba(232, 80, 80, .35); }
+.pages::before, .pages::after { content: ""; position: absolute; top: 18px; bottom: 18px; width: 0; border-left: 2px dashed rgba(139, 94, 60, .35); }
 .pages::before { left: 26px; } .pages::after { right: 26px; }
 /* each section ends with a pencil divider like a page break */
 .pages > .section + .section::before {
   content: ""; position: absolute; top: 0; left: 8%; right: 8%; height: 14px;
   background: radial-gradient(circle, var(--red) 3px, transparent 3.5px) 0 50% / 22px 14px repeat-x; opacity: .5;
 }
-.footer { color: #FFF6EA; font-weight: 600; text-shadow: 0 1px 0 rgba(120, 30, 30, .4); }
+.footer { color: #FFF6EA; font-weight: 600; text-shadow: 0 1px 0 rgba(80, 50, 30, .45); }
 
 @media (max-width: 960px) {
   .book-page { position: static; width: auto; height: auto; padding: 28px 12px 8px; background: url("../assets/img/paper.webp") 0 0 / 320px 320px, var(--bg); }

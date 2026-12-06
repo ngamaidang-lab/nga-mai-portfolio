@@ -12,7 +12,7 @@
 
   // Chibi: click or tap = a jump plus a burst of sparkles.
   const chibi = document.querySelector('.chibi-wrap');
-  const colors = ['#FFCF5C', '#F6B9B5', '#A9CFEA', '#E85050'];
+  const colors = ['#FFCF5C', '#F6B9B5', '#A9CFEA', '#C8915F'];
   function burst() {
     if (still) return;
     chibi.classList.remove('jump'); void chibi.offsetWidth; chibi.classList.add('jump');
