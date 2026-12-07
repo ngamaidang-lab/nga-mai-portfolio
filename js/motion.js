@@ -96,19 +96,26 @@
   function place() {
     if (innerWidth <= 640) { img.removeAttribute('style'); if (backing) backing.removeAttribute('style'); return; }
     const hero = img.parentElement.getBoundingClientRect();
-    // right edge of everything in the text block (each line of the name, the lead, the buttons)
-    let textRight = 0;
-    text.querySelectorAll('h1, p, .btn').forEach(el => {
-      const range = document.createRange(); range.selectNodeContents(el);
-      for (const q of range.getClientRects()) textRight = Math.max(textRight, q.right - hero.left);
-    });
+    // right edge of the text: the lead and buttons size the painting, the name (longer in Vietnamese) only nudges it right,
+    // so the painting is the same size in both languages
+    const rightOf = sel => {
+      let r = 0;
+      text.querySelectorAll(sel).forEach(el => {
+        const range = document.createRange(); range.selectNodeContents(el);
+        for (const q of range.getClientRects()) r = Math.max(r, q.right - hero.left);
+      });
+      return r;
+    };
+    const baseRight = rightOf('p, .btn'), nameRight = rightOf('h1');
     const b = btn.getBoundingClientRect();
     const bx = b.left + b.width / 2 - hero.left, by = b.top + b.height / 2 - hero.top;
-    const tx = textRight + 36;                              // fingertip just past the text
-    const ty = by - SLOPE * (tx - bx);                       // on the line of her arm through the button
-    let w = Math.min(1400, (hero.width - 16 - tx) / (1 - TIP_X));
+    const tx0 = baseRight + 36;                              // fingertip just past the lead and buttons
+    const ty = by - SLOPE * (tx0 - bx);                      // on the line of her arm through the button
+    let w = Math.min(1400, (hero.width - 16 - tx0) / (1 - TIP_X));
     w = Math.min(w, (ty - 20) / (TIP_Y * RATIO), (hero.height + 120 - ty) / ((1 - TIP_Y) * RATIO));
     w *= 0.95;
+    // keep the girl's face clear of a long name: slide right (the tail may run off the edge a little)
+    const tx = Math.max(tx0, nameRight + 24 - (0.204 - TIP_X) * w);
     img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
     if (backing) backing.style.cssText = img.style.cssText;   // the cream backing follows the painting exactly
     lift();
