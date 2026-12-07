@@ -941,3 +941,7 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 @media (min-width: 641px) { .scene-hero:has(.hero-duck) { height: clamp(580px, 46vw, 720px); } .scene-hero:has(.hero-duck) .hero-text { top: 42%; } }
 /* the scroll hint sits higher, not on the very bottom of the tall hero */
 @media (min-width: 641px) { .scene-hero:has(.hero-duck) .scroll-more { bottom: 16%; } }
+/* project pages: a little air between screens (they used to touch) */
+body.staged .blocks { gap: 16px; }
+body.staged .row { gap: 16px; }
+@media (max-width: 640px) { body.staged .blocks, body.staged .row { gap: 10px; } }
