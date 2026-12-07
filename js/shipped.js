@@ -13,5 +13,5 @@ window.SHIPPED = [
   // { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: phối hợp cùng một artist khác thiết kế và dựng UI cho game' },
   { name: 'Supermarket Manager', play: 'com.deviloper.supermarket.simulator.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: phối hợp cùng một artist khác thiết kế và dựng UI cho game' },
-  { name: 'My Car Empire', play: 'com.deviloper.car.empire.idle.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
+  { name: 'My Car Empire', play: 'com.deviloper.car.empire.idle.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: phối hợp cùng một artist khác thiết kế và dựng UI cho game' },
 ];
