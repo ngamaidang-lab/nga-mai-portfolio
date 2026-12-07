@@ -895,3 +895,5 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .scene-hero:has(.hero-duck) .hero-text, .scene-hero:has(.hero-duck) .scroll-more { z-index: 32; }
 /* no props left in the contact block: the letter takes the full width */
 .letter-scene { grid-template-columns: 1fr; }
+/* heading line drawn with the same pencil as the curved links between sections (#6D6157 at 70%, 2.2px) */
+.banner::after { background: linear-gradient(rgba(109, 97, 87, .7), rgba(109, 97, 87, .7)) left center / calc(100% - 36px) 2.2px no-repeat; }
