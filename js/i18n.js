@@ -71,6 +71,8 @@ const VI = {
   'project.all': 'Tất cả dự án',
   'project.next': 'Tiếp theo',
   'project.missing': 'Không tìm thấy dự án',
+  'look.clean': 'Bản gọn',
+  'look.story': 'Bản sổ vẽ',
 };
 const EN = {
   'feat.role': 'Role',
@@ -103,6 +105,10 @@ const PROJECTS_VI = {
   'studyfanart': ['', 'Study', 'Bài study và fanart.'],
 };
 
+// the clean version swaps the storybook greeting for the plain name
+const CLEAN = document.documentElement.classList.contains('clean');
+const CLEAN_TEXT = { 'hero.hi': 'Nga&nbsp;Mai' };
+
 let LANG = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang')) === 'vi' ? 'vi' : 'en';
 const t = key => (LANG === 'vi' && VI[key]) || EN[key] || key;
 function projectText(p) {
@@ -115,7 +121,8 @@ function applyLang() {
   document.documentElement.lang = LANG;
   document.querySelectorAll('[data-i18n]').forEach(el => {
     if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
-    el.innerHTML = LANG === 'vi' && VI[el.dataset.i18n] ? VI[el.dataset.i18n] : el.dataset.en;
+    const key = el.dataset.i18n;
+    el.innerHTML = CLEAN && CLEAN_TEXT[key] ? CLEAN_TEXT[key] : LANG === 'vi' && VI[key] ? VI[key] : el.dataset.en;
   });
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === LANG));
   onLang.forEach(fn => fn());
@@ -158,3 +165,10 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
   addEventListener('scroll', tick, { passive: true });
   tick();
 })();
+
+// Footer switch between the storybook and the clean version, keeping the current page (?p=...).
+document.querySelectorAll('.look-switch').forEach(a => {
+  const u = new URLSearchParams(location.search);
+  u.set('look', a.dataset.look);
+  a.href = `?${u}${location.hash}`;
+});

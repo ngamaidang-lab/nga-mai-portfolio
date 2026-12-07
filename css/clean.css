@@ -1,0 +1,74 @@
+/*
+  Clean version (html.clean, opened with ?look=clean or /clean/): same content as the storybook,
+  without the story layer: no chibi guide, chapter lines, pencil links, tape, paper texture or props.
+  Flat warm off-white, one sans-serif family, brown ink, yellow only as a small accent.
+*/
+.clean { --display: "Be Vietnam Pro", system-ui, sans-serif; --bg: #FAF6EF; --panel: #FFFFFF; --line: #ECE3D6; }
+/* project pages keep their own stage colour */
+.clean body:not(.staged), .clean body:not(.staged) .topbar { background: var(--bg); }
+.clean h1, .clean h2, .clean h3, .clean .brand, .clean .frame-title, .clean .more-title { letter-spacing: -.02em; }
+
+/* story layer off */
+.clean .pencil-link, .clean .guide, .clean .chapter-kicker, .clean .toybox, .clean .envelope, .clean .signoff,
+.clean .to-be-continued, .clean .scene-art, .clean .scene-line, .clean .hero-scene-art, .clean .twinkle,
+.clean .drift, .clean .scroll-more, .clean .gem { display: none !important; }
+.clean .banner[data-tag]::after, .clean .chapter-art::before, .clean .about::before, .clean .section::after,
+.clean .pages > .section + .section::before { content: none !important; }
+.clean .section.night { background: none; }
+
+/* header: plain bar with a hairline, text tabs with an underline for the active one */
+.clean .topbar { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.clean .topbar::before { content: none; }
+.clean .brand { font-weight: 700; font-size: 20px; }
+.clean .nav a { background: none !important; box-shadow: none !important; transform: none !important; border-radius: 0 !important;
+  color: var(--navy-soft); font-weight: 600; padding: 6px 2px !important; margin: 0 10px; border-bottom: 2px solid transparent; }
+.clean .nav a::before { content: none; }
+.clean .nav a:hover { color: var(--navy); }
+.clean .nav a.active { color: var(--navy); border-bottom-color: var(--red); }
+
+/* dark project pages: light header text */
+.clean .stage-dark .topbar .brand, .clean .stage-dark .nav a.active, .clean .stage-dark .nav a:hover { color: #FFF6EA; }
+.clean .stage-dark .nav a { color: rgba(255, 246, 234, .65); }
+.clean .stage-dark .nav a.active { border-bottom-color: #FFD45C; }
+.clean .stage-dark .topbar { border-bottom-color: rgba(255, 255, 255, .12); }
+
+/* hero: just the name, the role and the two buttons */
+.clean .scene-hero { aspect-ratio: auto; min-height: 0; overflow: visible; max-width: var(--wrap); margin: 0 auto; padding: 96px 32px 40px; }
+.clean .scene-hero .hero-text { position: static; translate: none; width: auto; }
+.clean .logo { padding-top: 0; margin-bottom: 18px; }
+.clean .ribbon { position: static; height: auto; padding: 0; background: none; transform: none; clip-path: none;
+  font: 600 15px/1 var(--body); color: var(--navy-soft); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 18px; }
+.clean .scene-hero .hero-name { font-size: clamp(44px, 6vw, 84px); font-weight: 700; line-height: 1.05; padding: 0; }
+.clean .hero-name .ch { animation: none !important; opacity: 1 !important; transform: none !important; }
+.clean .scene-hero .hero-lead { max-width: 40ch; font-size: clamp(16px, 1.5vw, 20px); }
+
+/* sections: plain titles, white cards with a hairline */
+.clean .section { padding-top: 56px; }
+.clean .banner, .clean .scene-title .banner { font-size: clamp(30px, 3.6vw, 44px); font-weight: 700; }
+.clean .sec-no { background: none; color: var(--navy-soft); padding: 0; font-size: 15px; }
+.clean .scene-opener { aspect-ratio: auto; margin: 0 0 24px; }
+.clean .scene-title { position: static; width: auto; }
+.clean .frame, .clean .card a { background: var(--panel); outline: none; border: 1px solid var(--line); }
+.clean .card a:hover { background: var(--panel); }
+.clean .stamp { transform: none; background: none; filter: none; }
+.clean .stamp img { inset: 0; width: 100%; height: 100%; border-radius: 50%; }
+.clean .chapter-art img { border-radius: 16px; }
+.clean .letter-scene { display: block; }
+.clean .letter-paper { background: var(--panel) !important; }
+
+/* small parts: solid hairlines instead of dashed, a calmer email size */
+.clean .chapter-no { border: 1px solid var(--line); font-family: var(--body); }
+.clean .credit { border-bottom: 1px solid var(--line); }
+.clean .contact-mail { font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; }
+
+/* footer switch between the two versions */
+.look-switch { display: block; margin-top: 6px; font-weight: 600; }
+.look-switch.to-story, .clean .look-switch.to-clean { display: none; }
+.clean .look-switch.to-story { display: block; }
+.clean .footer { color: var(--navy-soft); text-shadow: none; }
+
+@media (max-width: 640px) {
+  .clean .scene-hero { padding: 48px 20px 24px; }
+  .clean .nav a { margin: 0; padding: 9px 4px !important; border-bottom: 0; border-radius: 10px !important; }
+  .clean .nav a.active { background: #FFF1C9 !important; }
+}
