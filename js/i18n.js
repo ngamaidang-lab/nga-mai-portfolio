@@ -36,7 +36,7 @@ const VI = {
   'tools.title': 'Công cụ',
   'exp.title': 'Kinh nghiệm',
   'exp.ezg.when': '2025 – nay',
-  'exp.ezg1': 'Làm UI chính, art cho các event và phát triển tính năng cho nhiều dự án: Night Fall, Keep the Crown <em>(game thủ thành)</em> và một game mô phỏng siêu thị.',
+  'exp.ezg1': 'Làm UI chính, art cho các event và phát triển tính năng cho các game của studio: Nightfall, Keep the Crown <em>(thủ thành)</em>, Decks &amp; Dungeons, Shadow Dungeon, Froggii’s Shop, Froggii Defense, Fury Striker, My Supermarket 3D, Supermarket Manager và My Car Empire.',
   'exp.ezg2': 'Tạo asset game, reskin animation trong Unity và làm VFX đơn giản.',
   'exp.ezg3': 'Làm technical UI artist trong Unity.',
   'exp.fl': 'UI artist tự do',
