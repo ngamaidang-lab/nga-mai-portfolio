@@ -861,3 +861,4 @@ html, body { overflow-x: clip; }
   font: 400 16px/1 var(--body); color: #CDB48C;
   background: linear-gradient(#E8DCC8, #E8DCC8) left center / calc(100% - 24px) 1px no-repeat; }
 .section::after { content: none; }
+.banner::after { font-size: 26px; color: #C9A86E; background-size: calc(100% - 36px) 1px; }
