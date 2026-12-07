@@ -932,3 +932,6 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 @media (max-width: 640px) { .hero-duck-backing { display: none; } }
 /* experience timeline markers: plain yellow diamonds, no brown outline */
 .notebook .quests > li::before, .notebook .quests > li:first-child::before { border-color: #FFD45C; }
+/* secondary buttons (Contact me, Behance, All work): a slightly deeper cream so they read as buttons */
+.btn-soft, .contact-card .btn-soft { background: #EBD8B8; color: #4A3226; }
+.btn-soft:hover, .contact-card .btn-soft:hover { background: #E3CCA6; }
