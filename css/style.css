@@ -875,3 +875,7 @@ html, body { overflow-x: clip; }
   .jump { right: 12px; bottom: calc(78px + env(safe-area-inset-bottom, 0px)); gap: 8px; }
   .jump-btn { width: 40px; height: 40px; }
 }
+/* Samsung Internet's dark mode repaints flat colours but leaves real photos alone; the page sits on an almost
+   invisible cream grain image (8% of the old paper) so it stays light. Looks the same as flat #FFF7EB. */
+body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/paper-flat.webp") 0 0 / 320px 320px, var(--bg); }
+.clean body:not(.staged), .clean body:not(.staged) .topbar { background: var(--bg); }
