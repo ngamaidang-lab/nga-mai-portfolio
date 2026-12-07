@@ -8,7 +8,7 @@ window.SHIPPED = [
   { name: 'Shadow Dungeon', play: 'com.deviloper.shadow.dungeon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: "Froggii's Shop", play: 'com.deviloper.backyard.empire', ios: 'https://apps.apple.com/us/app/froggiis-shop-idle-bug-catch/id6796639599', role: '2D and UI artist: designed the first UI demo, then most of the game’s art and UI, tycoon decor included', role_vi: 'Họa sĩ 2D kiêm UI: làm demo UI ban đầu, rồi gần hết art và UI của game, có cả decor tycoon' },
   { name: 'Froggii Defense', play: 'com.deviloper.froggii.defense.rpg', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: 'Fury Striker', play: 'com.deviloper.brawl.fury', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
+  { name: 'Fury Striker', play: 'com.deviloper.brawl.fury', role: 'UI artist: built the first UI system, the style demo and the base features', role_vi: 'UI artist: dựng hệ thống UI ban đầu, demo style và các tính năng nền' },
   // hidden for now (ngamai, 2026-12-07)
   // { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
