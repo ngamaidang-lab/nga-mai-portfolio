@@ -774,3 +774,40 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   /* project pages: a single portrait screen should not fill the whole phone */
   .phones .shot:only-child { flex: 0 1 72%; }
 }
+
+/* ---------- editorial pass (ChatGPT review via ngamai, 2026-12-07) ----------
+   the story stays in the hero and the epilogue; the middle chapters put the work first */
+/* chapter heading = small eyebrow + title, no number box */
+.chapter-kicker { font: 700 13px/1 var(--body); text-transform: uppercase; letter-spacing: .14em; color: var(--navy-soft); margin-bottom: 12px; }
+.banner > .sec-no { display: none; }
+/* calmer ink: darker body text, a lighter paper grain */
+:root { --navy: #493326; --navy-soft: #6F6155; --on-dark: #493326; --on-dark-soft: #6F6155; }
+body, .topbar { background-color: #FFF7EB; }
+/* her photo: a plain round portrait, no paperclip or stamp edge */
+.stamp { transform: none; background: none; filter: none; }
+.stamp img { inset: 0; width: 100%; height: 100%; border-radius: 50%; box-shadow: 0 0 0 3px #fff, 0 0 0 5px #F4C653; }
+.about::before { content: none; }
+/* work opener: a short band, title left, the small illustration right; the first project follows right away */
+.scene-opener { aspect-ratio: auto; margin: 0 0 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px; min-height: 0; }
+.scene-opener .scene-title { position: static; width: auto; flex: 1; }
+.scene-opener .scene-art { position: static; width: min(440px, 42%); height: auto; aspect-ratio: 1672 / 941; flex: none; border-radius: 20px; }
+.scene-title .banner { font-size: clamp(40px, 5vw, 64px); }
+/* shipped games: the chest sits small beside the title */
+.banner-chest { width: 72px; height: auto; margin-left: 4px; filter: drop-shadow(0 0 14px rgba(255, 190, 90, .5)); }
+/* contact: the letter on the left, the girl with her letter on the right */
+.letter-scene { grid-template-columns: 1fr 200px; }
+.contact-chibi { width: 100%; filter: drop-shadow(0 6px 6px rgba(80, 50, 30, .18)); }
+/* motion: short, small, and nothing stays hidden for long */
+.reveal { transform: translateY(10px); transition: opacity .3s var(--ease), transform .3s var(--ease); }
+.chapter.reveal, .chapter.flip.reveal { transform: translateY(10px); }
+.reveal .bento .card, .reveal .credits .credit { transition-duration: .3s !important; }
+@media (max-width: 640px) {
+  .scene-opener { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .scene-opener .scene-art { width: 100%; }
+  .letter-scene { grid-template-columns: 1fr; }
+  .contact-chibi { width: 120px; justify-self: center; }
+  .banner-chest { width: 48px; }
+}
+/* footer readable on the paper; light only on dark project pages */
+.footer { color: var(--navy-soft); text-shadow: none; }
+body.stage-dark .footer { color: rgba(255, 246, 234, .7); }

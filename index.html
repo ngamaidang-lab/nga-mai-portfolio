@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=89">
-<link rel="stylesheet" href="css/clean.css?v=89">
+<link rel="stylesheet" href="css/style.css?v=91">
+<link rel="stylesheet" href="css/clean.css?v=91">
 <script>
   // clean version: ?look=clean switches it on for this visit, ?look=story switches back
   const look = new URLSearchParams(location.search).get('look');
@@ -64,14 +64,12 @@
   <!-- pencil line: the chibi's pencil stroke leads into the next chapter (drawn on scroll, js/motion.js) -->
   <div class="pencil-link" aria-hidden="true"><svg viewBox="0 0 1000 170" preserveAspectRatio="none"><path d="M 900 0 C 905 40, 860 70, 700 80 S 260 90, 170 150"/></svg><span class="pencil-end end-left">✦</span></div>
   <section class="section" id="profile">
-    <!-- guide: the chibi from the book leads the reader through the chapters -->
-    <div class="guide guide-peek" aria-hidden="true"><img src="assets/img/chibi-peek.webp?v=89" alt=""><p class="bubble" data-i18n="guide.profile">Hi! This is me</p></div>
-    <p class="chapter-kicker" data-i18n="story.c1">Chapter 1 · How I became an artist</p>
-    <h2 class="banner" data-tag="About me!"><span class="sec-no">01</span><span data-i18n="profile.title">Profile</span></h2>
+    <p class="chapter-kicker" data-i18n="story.c1">Chapter 01</p>
+    <h2 class="banner"><span class="sec-no">01</span><span data-i18n="profile.title">Profile</span></h2>
     <div class="profile">
       <div class="profile-side">
         <article class="frame about">
-          <div class="frame-head"><span class="stamp"><img src="assets/img/avatar.webp" data-clean-src="assets/img/photo.webp" width="300" height="300" alt="Nga Mai"></span><div><h3>Đặng Thị Mai Nga</h3><p data-i18n="sheet.class">2D game artist, Ha Noi</p></div></div>
+          <div class="frame-head"><span class="stamp"><img src="assets/img/photo.webp" width="240" height="240" alt="Nga Mai"></span><div><h3>Đặng Thị Mai Nga</h3><p data-i18n="sheet.class">2D game artist, Ha Noi</p></div></div>
           <p data-i18n="about.text">As a passionate 2D game artist with 4–5 years of experience, I specialize in creating characters and game interfaces. I focus on delivering high-quality designs that balance aesthetics with player experience.</p>
         </article>
         <article class="frame">
@@ -147,9 +145,9 @@
     <div class="scene-opener">
       <img class="scene-art" src="assets/img/scene-work.webp" width="1672" height="941" alt="The little artist pinning her works into a giant sketchbook">
       <div class="scene-title">
-        <p class="chapter-kicker" data-i18n="story.c2">Chapter 2 · Worlds I've created</p>
-        <h2 class="banner" data-tag="My portfolio!"><span class="sec-no">02</span><span data-i18n="work.title">Work</span></h2>
-        <p class="scene-line" data-i18n="scene.work">Every project is a little world I pinned into my sketchbook.</p>
+        <p class="chapter-kicker" data-i18n="story.c2">Chapter 02</p>
+        <h2 class="banner"><span class="sec-no">02</span><span data-i18n="work.title">Work</span></h2>
+        <p class="scene-line" data-i18n="scene.work">Game UI, characters &amp; 2D art.</p>
       </div>
     </div>
     <!-- Featured projects as chapters, then the rest as a grid -->
@@ -169,12 +167,8 @@
   <!-- pencil line: the chibi's pencil stroke leads into the next chapter (drawn on scroll, js/motion.js) -->
   <div class="pencil-link" aria-hidden="true"><svg viewBox="0 0 1000 170" preserveAspectRatio="none"><path d="M 860 0 C 880 45, 760 80, 560 85 S 210 100, 160 150"/></svg><span class="pencil-end end-left">✦</span></div>
   <section class="section night" id="shipped">
-    <!-- guide: the chibi from the book leads the reader through the chapters -->
-    <div class="guide guide-game" aria-hidden="true"><img src="assets/img/chibi-game.webp?v=89" alt=""><p class="bubble" data-i18n="guide.shipped">These are live!</p></div>
-    <p class="chapter-kicker" data-i18n="story.c3">Chapter 3 · From paper to play</p>
-    <h2 class="banner" data-tag="Shipped!"><span class="sec-no">03</span><span data-i18n="shipped.title">Shipped games</span></h2>
-    <!-- the toy chest: what was drawn on paper is now something people can play -->
-    <div class="toybox" aria-hidden="true"><img src="assets/img/toybox.webp" width="498" height="520" alt=""></div>
+    <p class="chapter-kicker" data-i18n="story.c3">Chapter 03</p>
+    <h2 class="banner"><span class="sec-no">03</span><span data-i18n="shipped.title">Shipped games</span><img class="banner-chest" src="assets/img/toybox.webp" width="498" height="520" alt="" aria-hidden="true"></h2>
     <article class="frame frame-main shipped-frame">
       <p class="frame-note" data-i18n="shipped.lead">EZG Studios, 2025 – now. Art from these games can't be shown here, so here are the store links.</p>
       <ul class="credits" id="shipped-list"></ul>
@@ -184,14 +178,11 @@
   <!-- pencil line: the chibi's pencil stroke leads into the next chapter (drawn on scroll, js/motion.js) -->
   <div class="pencil-link" aria-hidden="true"><svg viewBox="0 0 1000 170" preserveAspectRatio="none"><path d="M 150 0 C 140 50, 330 75, 520 80 S 830 100, 850 150"/></svg><span class="pencil-end end-right">✦</span></div>
   <section class="section contact" id="contact">
-    <!-- guide: the chibi from the book leads the reader through the chapters -->
-    <div class="guide guide-letter" aria-hidden="true"><img src="assets/img/chibi-letter.webp?v=89" alt=""><p class="bubble" data-i18n="guide.contact">Write to me!</p></div>
-    <p class="chapter-kicker" data-i18n="story.c4">Epilogue · Let's write the next chapter</p>
-    <h2 class="banner" data-tag="Say hi!"><span class="sec-no">04</span><span data-i18n="contact.title">Contact</span></h2>
+    <p class="chapter-kicker" data-i18n="story.c4">Epilogue</p>
+    <h2 class="banner"><span class="sec-no">04</span><span data-i18n="contact.title">Contact</span></h2>
     <div class="letter-scene">
-    <img class="envelope" src="assets/img/letter.webp" width="480" height="520" alt="" aria-hidden="true">
     <article class="frame contact-card letter-paper">
-      <p class="contact-lead" data-i18n="contact.lead">Have a game that needs UI or 2D art? Send me an email.</p>
+      <p class="contact-lead" data-i18n="contact.lead">Let's create something together. Have a game that needs UI or 2D art? Send me an email.</p>
       <a class="contact-mail" href="mailto:ngamaidang@gmail.com">ngamaidang@gmail.com</a>
       <div class="hero-actions">
         <a class="btn btn-main" href="mailto:ngamaidang@gmail.com" data-i18n="contact.send">Send an email</a>
@@ -199,6 +190,7 @@
       </div>
       <p class="signoff">— Mai Nga</p>
     </article>
+    <img class="contact-chibi" src="assets/img/chibi-letter.webp?v=91" width="310" height="420" alt="" aria-hidden="true">
     </div>
     <p class="to-be-continued" data-i18n="story.tbc">To be continued…</p>
   </section>
@@ -212,11 +204,11 @@
 </div>
 <footer class="footer">© Nga Mai<a class="look-switch to-clean" href="?look=clean" data-look="clean" data-i18n="look.clean">Clean version</a><a class="look-switch to-story" href="?look=story" data-look="story" data-i18n="look.story">Storybook version</a></footer>
 
-<script src="js/data.js?v=89"></script>
-<script src="js/shipped.js?v=89"></script>
-<script src="js/featured.js?v=89"></script>
-<script src="js/i18n.js?v=89"></script>
-<script src="js/main.js?v=89"></script>
-<script src="js/motion.js?v=89"></script>
+<script src="js/data.js?v=91"></script>
+<script src="js/shipped.js?v=91"></script>
+<script src="js/featured.js?v=91"></script>
+<script src="js/i18n.js?v=91"></script>
+<script src="js/main.js?v=91"></script>
+<script src="js/motion.js?v=91"></script>
 </body>
 </html>

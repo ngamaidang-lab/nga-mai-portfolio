@@ -5,14 +5,14 @@ const VI = {
   'nav.contact': 'Liên hệ',
   'hero.role': 'Họa sĩ 2D game',
   'nav.shipped': 'Game',
-  'story.c1': 'Chương 1 · Mình đã thành artist thế nào',
-  'story.c2': 'Chương 2 · Những thế giới mình đã vẽ',
-  'story.c3': 'Chương 3 · Từ trang giấy thành game',
-  'story.c4': 'Phần kết · Cùng viết chương tiếp theo',
+  'story.c1': 'Chương 01',
+  'story.c2': 'Chương 02',
+  'story.c3': 'Chương 03',
+  'story.c4': 'Phần kết',
   'story.tbc': 'Còn tiếp…',
   'hero.hi': 'Chào, mình là Nga&nbsp;Mai!',
   'hero.scroll': 'Cuộn xuống để xem thêm',
-  'scene.work': 'Mỗi dự án là một thế giới nhỏ mình ghim vào cuốn sổ vẽ.',
+  'scene.work': 'UI game, nhân vật và 2D art.',
   'guide.profile': 'Chào! Mình nè',
   'guide.work': 'Truyện mình thích nhất!',
   'guide.shipped': 'Mấy game này đang chạy đó!',
@@ -65,7 +65,7 @@ const VI = {
   'shipped.title': 'Game đã phát hành',
   'shipped.lead': 'EZG Studios, 2025 – nay. Art của các game này không được đăng, nên đây là link store.',
   'contact.title': 'Liên hệ',
-  'contact.lead': 'Cần UI hay 2D art cho game? Gửi email cho tôi nhé.',
+  'contact.lead': 'Cùng làm gì đó thật hay nhé. Cần UI hay 2D art cho game? Gửi email cho tôi.',
   'contact.send': 'Gửi email',
   'project.back': 'Quay lại',
   'project.all': 'Tất cả dự án',
@@ -107,8 +107,6 @@ const PROJECTS_VI = {
 
 // the clean version swaps the storybook greeting for the plain name
 const CLEAN = document.documentElement.classList.contains('clean');
-// ...and shows her photo instead of the chibi avatar
-if (CLEAN) document.querySelectorAll('[data-clean-src]').forEach(img => { img.src = img.dataset.cleanSrc; });
 const CLEAN_TEXT = { 'hero.hi': '<span class="hn-top">Dang Thi</span><span class="hn-script">Mai Nga</span>' };
 
 let LANG = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang')) === 'vi' ? 'vi' : 'en';
