@@ -4,7 +4,7 @@ const chapters = document.getElementById('chapters');
 let filter = 'all';
 const CAT_LABEL = { ui: 'Game UI', character: 'work.character', art: 'work.art' };
 const FEATURED_SLUGS = FEATURED.map(f => f.slug);
-const MORE_FIRST = ['tangle-rope'];
+const MORE_FIRST = ['tangle-rope', 'summoner-era-battle-pass-ui-outsource'];
 
 function catLabel(cat) {
   const key = CAT_LABEL[cat];
