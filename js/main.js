@@ -4,6 +4,7 @@ const chapters = document.getElementById('chapters');
 let filter = 'all';
 const CAT_LABEL = { ui: 'Game UI', character: 'work.character', art: 'work.art' };
 const FEATURED_SLUGS = FEATURED.map(f => f.slug);
+const MORE_FIRST = ['tangle-rope'];
 
 function catLabel(cat) {
   const key = CAT_LABEL[cat];
@@ -54,7 +55,10 @@ function cardThumbs(p) {
 }
 
 function renderGrid() {
-  grid.innerHTML = PROJECTS.filter(p => !FEATURED_SLUGS.includes(p.slug)).map(p => {
+  const rest = PROJECTS.filter(p => !FEATURED_SLUGS.includes(p.slug));
+  // projects ngamai wants first in "More projects", the rest keep the data.js order
+  const first = MORE_FIRST.map(slug => rest.find(p => p.slug === slug)).filter(Boolean);
+  grid.innerHTML = [...first, ...rest.filter(p => !MORE_FIRST.includes(p.slug))].map(p => {
     const x = projectText(p);
     // stacked peek images cross-fade over the cover on hover
     const peek = (p.thumbs || []).slice(0, 2).map((th, i) =>
