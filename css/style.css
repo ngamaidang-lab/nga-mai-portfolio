@@ -913,3 +913,6 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .chibi .chibi-only { display: block !important; }
 .chibi .letter-scene { grid-template-columns: 1fr 200px; }
 @media (max-width: 640px) { .chibi .letter-scene { grid-template-columns: 1fr; } }
+/* the painting now floats on painted clouds, so its own lower edge needs only a light fade */
+.hero-duck { -webkit-mask: radial-gradient(ellipse 85% 85% at 45% 42%, #000 55%, rgba(0,0,0,.7) 75%, transparent 100%) !important;
+  mask: radial-gradient(ellipse 85% 85% at 45% 42%, #000 55%, rgba(0,0,0,.7) 75%, transparent 100%) !important; }
