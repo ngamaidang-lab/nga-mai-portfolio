@@ -923,10 +923,6 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 /* the painting's paleness is baked into the image (55% toward the page cream), so it stays solid and hides the clouds behind it */
 .hero-duck { opacity: 1; }
 .hero-clouds { -webkit-mask: linear-gradient(to bottom, #000 70%, transparent 100%); mask: linear-gradient(to bottom, #000 70%, transparent 100%); }
-/* clouds in two layers: the back row behind the duck, the front row in front of it so the duck sits in the clouds.
-   The duck itself is solid now (no fade), so no cloud outline shows through its body. */
+/* the duck sits on a few solid clouds painted into its own image; the cloud bank stays behind it.
+   The duck is solid (no fade), so no cloud outline shows through its body. */
 .hero-duck { -webkit-mask: none !important; mask: none !important; }
-.hero-clouds-front { z-index: 32; }
-/* the front row rises over the duck's lower body so it sits in the clouds */
-.hero-clouds-front { translate: 0 -14%; }
-.hero-clouds-front { translate: 0 -24%; opacity: .95; }
