@@ -79,7 +79,7 @@
     const ty = r.top - hero.top + 4;
     let w = Math.min(1400, (hero.width - 8 - tx) / (1 - TIP_X));
     // the duck's head may rise over the header tabs (up to 110px above the hero)
-    w = Math.min(w, (ty + 110) / (TIP_Y * RATIO), (hero.height + 60 - ty) / ((1 - TIP_Y) * RATIO));
+    w = Math.min(w, (ty + 110) / (TIP_Y * RATIO), (hero.height + 200 - ty) / ((1 - TIP_Y) * RATIO));   // a bigger painting puts the girl's face clear of the name
     img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
     lift();
   }
