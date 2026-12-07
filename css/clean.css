@@ -141,3 +141,4 @@
   .clean .scene-hero { background-size: 300px auto; background-position: right -120px top 10px; }
   .clean #profile::before, .clean #shipped::before, .clean #contact::before { width: 340px; }
 }
+.clean .chapter-info::before { background: #FFFFFF; }

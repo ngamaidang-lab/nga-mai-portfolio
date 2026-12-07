@@ -841,3 +841,15 @@ body.staged, body.staged .topbar { background: var(--stage); }
 @media (max-width: 960px) { .chapter-info .chapter-thumbs { margin-top: 8px; } .chapter-art { aspect-ratio: 202 / 158; min-height: 0; } }
 /* no running number on the featured projects */
 .chapter-no { display: none !important; }
+/* featured projects: a flat holder band behind the text, from under the cover to the edge of the screen,
+   exactly as tall as the cover */
+html, body { overflow-x: clip; }
+.chapter { position: relative; isolation: isolate; }
+.chapter-info { position: relative; padding: 32px 0 32px 0; }
+.chapter-info::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: -80px; width: 100vw; background: var(--bg-2); }
+.chapter.flip .chapter-info::before { left: auto; right: -80px; }
+.chapter:not(.flip) .chapter-info { padding-right: 8px; }
+@media (max-width: 960px) {
+  .chapter-info { padding: 24px 0; }
+  .chapter-info::before, .chapter.flip .chapter-info::before { left: -50vw; right: -50vw; width: auto; top: -40px; }
+}
