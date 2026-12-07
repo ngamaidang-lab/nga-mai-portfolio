@@ -2,7 +2,7 @@
 // role / role_vi: what Nga did on the game, shown under the name.
 // PLACEHOLDER roles for layout only; ngamai will fill in the real ones.
 window.SHIPPED = [
-  { name: 'Nightfall', play: 'com.fansipan.nightfall.tower.simulation.strategy.td.game', role: 'UI artist: new features (daily challenge, guild, building selection) and events (Easter egg, birthday, Mid-Autumn, Halloween)', role_vi: 'UI artist: tính năng mới (daily challenge, guild, chọn công trình) và event (Easter egg, sinh nhật, Trung thu, Halloween)' },
+  { name: 'Nightfall', play: 'com.fansipan.nightfall.tower.simulation.strategy.td.game', role: 'UI artist and technical UI: new features (daily challenge, guild, building selection) and events (Easter egg, birthday, Mid-Autumn, Halloween)', role_vi: 'UI artist kiêm technical UI: tính năng mới (daily challenge, guild, chọn công trình) và event (Easter egg, sinh nhật, Trung thu, Halloween)' },
   { name: 'Keep the Crown', play: 'com.deviloper.capybara.tower.defense.kingdom.td.rpg.strategy', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Decks & Dungeons', play: 'com.deviloper.dungeon.adventure.card.battle.survival', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Shadow Dungeon', play: 'com.deviloper.shadow.dungeon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
