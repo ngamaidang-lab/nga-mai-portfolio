@@ -65,20 +65,18 @@
   draw();
 })();
 
-// Hero painting: the girl's outstretched fingertip touches the end of the name.
+// Hero painting: the girl's outstretched fingertip points at the "See my work" button.
 (() => {
   const img = document.querySelector('.hero-duck');
-  const name = document.querySelector('.hero-name');
-  if (!img || !name) return;
+  const btn = document.querySelector('.scene-hero .hero-actions .btn-main');
+  if (!img || !btn) return;
   const TIP_X = 0.109, TIP_Y = 0.674, RATIO = 853 / 1400;   // fingertip as a fraction of the image; its height / width
   function place() {
     if (innerWidth <= 640) { img.removeAttribute('style'); return; }
     const hero = img.parentElement.getBoundingClientRect();
-    // the end of the text itself (the heading box is wider than its words)
-    const range = document.createRange(); range.selectNodeContents(name);
-    const rects = range.getClientRects(); const r = rects[rects.length - 1];
-    const tx = r.right - hero.left + 4;                      // just past the "!"
-    const ty = r.bottom - hero.top - r.height * 0.22;        // on the last line of the name
+    const r = btn.getBoundingClientRect();
+    const tx = r.right - hero.left - 14;                     // the button's top-right corner
+    const ty = r.top - hero.top + 4;
     let w = Math.min(1250, (hero.width - 8 - tx) / (1 - TIP_X));
     // may tuck 40px under the header at the top
     w = Math.min(w, (ty + 40) / (TIP_Y * RATIO), (hero.height - ty) / ((1 - TIP_Y) * RATIO));
