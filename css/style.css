@@ -853,3 +853,5 @@ html, body { overflow-x: clip; }
   .chapter-info { padding: 24px 0; }
   .chapter-info::before, .chapter.flip .chapter-info::before { left: -50vw; right: -50vw; width: auto; top: -40px; }
 }
+/* header tape: plain pastel stripes, no dots */
+.topbar::before { background: repeating-linear-gradient(-45deg, #FBE2B8 0 12px, #FDEDD2 12px 24px, #F7D4D0 24px 36px, #FDEDD2 36px 48px); }
