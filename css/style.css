@@ -7,7 +7,7 @@
   ◆ instead of "-" and ":".
 */
 :root {
-  color-scheme: only light;
+  color-scheme: light dark;
   /* palette: colored-pencil storybook (cream paper, polka-dot red, butter yellow, pencil brown ink) */
   --bg: #FEF3DC;
   --bg-2: #FBE6C8;
@@ -863,3 +863,10 @@ html, body { overflow-x: clip; }
   background: linear-gradient(#E8DCC8, #E8DCC8) left center / calc(100% - 24px) 1px no-repeat; }
 .section::after { content: none; }
 .banner::after { font-size: 26px; color: #C9A86E; background-size: calc(100% - 36px) 1px; }
+
+/* "dark mode" = the same light page: this tells Samsung Internet the site handles dark itself, so it does not repaint it */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: light; }
+  body { background: var(--bg); color: var(--on-dark); }
+  body.staged { background: var(--stage); }
+}
