@@ -338,21 +338,15 @@ em { opacity: .85; }
 
 /* panels: paper with a stitched dashed inner line */
 .frame, .card a { outline: 1.5px dashed #E2CBB2; outline-offset: -10px; }
-/* experience stands out like in the CV, but in the sketchbook's own language:
-   a butter-yellow page, a washi tape label for the title, highlighter strokes under the job titles */
-.notebook { background: #FFF0C4; outline-color: #EBCB8E; margin-top: 26px; padding-top: 46px; }
-.notebook .frame-title { position: absolute; top: -18px; left: 22px; margin: 0; padding: 9px 26px 11px; rotate: -2deg;
-  background:
-    radial-gradient(circle, rgba(255, 255, 255, .75) 1.6px, transparent 2px) 0 0 / 14px 14px,
-    repeating-linear-gradient(-45deg, #FBE2B8 0 12px, #FDEDD2 12px 24px, #F7D4D0 24px 36px, #FDEDD2 36px 48px);
-  filter: drop-shadow(0 2px 2px rgba(120, 80, 40, .15));
-  clip-path: polygon(0 0, 100% 0, calc(100% - 7px) 25%, 100% 50%, calc(100% - 7px) 75%, 100% 100%, 0 100%, 7px 75%, 0 50%, 7px 25%); }
-.notebook h4 { display: inline; padding: 0 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone;
-  background: linear-gradient(100deg, transparent 0 2%, #FFD45C 3% 97%, transparent 98%) 0 72% / 100% 46% no-repeat; }
-.notebook .quests > li > .gem-list { margin-top: 8px; }
-.notebook .quests::before, .notebook .edu { border-color: #E9C27E; }
-.notebook .quests > li::before { background: #FFF0C4; }
-.notebook .quests > li:first-child::before { background: var(--navy-soft); }
+/* experience stands out like the CV timeline: a yellow file tab for the title (same as the header tabs),
+   yellow year labels and a solid yellow timeline */
+.notebook { margin-top: 56px; padding-top: 30px; }
+.notebook .frame-title { position: absolute; top: -44px; left: 26px; margin: 0; padding: 11px 26px 10px;
+  background: #FFD45C; color: #5A3A2E; border: 3px solid #fff; border-bottom: 0; border-radius: 14px 14px 0 0; }
+.notebook .when { display: inline-block; background: #FFD45C; color: #5A3A2E; padding: 2px 10px; border-radius: 999px; font-size: 13px; }
+.notebook .quests::before { border-left: 3px solid #FFD45C; }
+.notebook .quests > li::before, .notebook .quests > li:first-child::before { background: #FFD45C; border-color: #8B5E3C; }
+.notebook h4 { font-size: 20px; margin-top: 6px; }
 /* avatar as a perforated postage stamp with a paperclip */
 .stamp { position: relative; flex: none; width: 78px; height: 78px; transform: rotate(-4deg);
   background: radial-gradient(circle, var(--panel) 3px, #fff 3.6px) -5px -5px / 10px 10px; filter: drop-shadow(0 2px 2px rgba(120, 70, 40, .15)); }
@@ -741,7 +735,8 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   /* hero: the scroll hint sits under the buttons instead of on top of them */
   .scroll-more { position: static; translate: none; margin: 18px auto 0; }
   /* experience: no punched holes / extra indent on a narrow card */
-  .notebook .frame-title { left: 14px; padding: 7px 20px 9px; }
+  .notebook .frame-title { left: 16px; padding: 9px 20px 8px; top: -40px; }
+  .notebook { margin-top: 50px; }
   .quests > li { padding-left: 28px; }
   /* filter tabs: one scrollable row, never a lone wrapped tab */
   .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-bottom: 4px; }
