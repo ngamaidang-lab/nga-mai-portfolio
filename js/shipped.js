@@ -9,7 +9,8 @@ window.SHIPPED = [
   { name: "Froggii's Shop", play: 'com.deviloper.backyard.empire', ios: 'https://apps.apple.com/us/app/froggiis-shop-idle-bug-catch/id6796639599', role: 'UI artist: in-game UI, icons, events and tycoon decor', role_vi: 'UI artist: UI trong game, icon, event và decor tycoon' },
   { name: 'Froggii Defense', play: 'com.deviloper.froggii.defense.rpg', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Fury Striker', play: 'com.deviloper.brawl.fury', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
+  // hidden for now (ngamai, 2026-12-07)
+  // { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Supermarket Manager', play: 'com.deviloper.supermarket.simulator.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'My Car Empire', play: 'com.deviloper.car.empire.idle.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
