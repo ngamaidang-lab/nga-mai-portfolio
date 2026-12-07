@@ -1393,6 +1393,7 @@ window.PROJECTS = [
  },
  {
   "slug": "fruitpop-animationvfx",
+  "hideCover": true,
   "title": "Fruitpop",
   "cat": "ui",
   "meta": "Art & animation",

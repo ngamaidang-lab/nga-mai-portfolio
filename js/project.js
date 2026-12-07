@@ -37,7 +37,7 @@ function render() {
   document.title = `${x.title}, Nga Mai`;
   root.innerHTML = `
     <a class="back" href="index.html#work"><span class="back-arrow" aria-hidden="true"></span>${t('project.back')}</a>
-    <figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>
+    ${p.hideCover ? '' : `<figure class="project-cover"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" style="view-transition-name: cover-${p.slug}"></figure>`}
     <p class="project-meta">${x.meta}</p>
     <h1 class="project-title">${x.title}</h1>
     ${x.blurb ? `<p class="project-blurb">${x.blurb}</p>` : ''}
