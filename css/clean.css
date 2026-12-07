@@ -64,8 +64,8 @@
 
 /* footer switch between the two versions */
 .look-switch { display: block; margin-top: 6px; font-weight: 600; }
-.look-switch.to-story, .clean .look-switch.to-clean { display: none; }
-.clean .look-switch.to-story { display: block; }
+/* each version links to the other two */
+html:not(.clean):not(.chibi) .look-switch.to-story, .clean .look-switch.to-clean, .chibi .look-switch.to-chibi { display: none; }
 .clean .footer { color: var(--navy-soft); text-shadow: none; }
 
 @media (max-width: 640px) {

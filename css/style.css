@@ -907,3 +907,9 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .btn-main { background: #9C6D42; color: #FFF8EC; box-shadow: 0 4px 0 #754D2F; }
 .btn-main:hover { background: #A9794D; box-shadow: 0 5px 0 #754D2F; }
 .btn-main:active { background: #8E6139; box-shadow: 0 1px 0 #754D2F; }
+
+/* chibi version (?look=chibi or /chibi/): the AI chibi hero, the girl with her letter, the chest by Shipped games */
+.chibi-only { display: none !important; }
+.chibi .chibi-only { display: block !important; }
+.chibi .letter-scene { grid-template-columns: 1fr 200px; }
+@media (max-width: 640px) { .chibi .letter-scene { grid-template-columns: 1fr; } }
