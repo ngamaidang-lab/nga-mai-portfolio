@@ -948,3 +948,5 @@ body.staged .row { gap: 16px; }
 /* store buttons carry the store logo */
 .stores a { display: inline-flex; align-items: center; gap: 6px; }
 .stores a svg { width: 13px; height: 13px; fill: currentColor; flex: none; }
+/* hero lead: lines of even length, no lone word hanging at the end of a line */
+.scene-hero .hero-lead { text-wrap: balance; }
