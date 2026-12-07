@@ -937,3 +937,5 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .btn-soft:hover, .contact-card .btn-soft:hover { background: #E3CCA6; }
 /* the hero text sits higher in the tall hero (the painting follows it) */
 @media (min-width: 641px) { .scene-hero:has(.hero-duck) .hero-text { top: 40%; } }
+/* a shorter hero so the cloud bank (pinned to its bottom) comes up with the text and painting */
+@media (min-width: 641px) { .scene-hero:has(.hero-duck) { height: clamp(580px, 46vw, 720px); } .scene-hero:has(.hero-duck) .hero-text { top: 42%; } }
