@@ -888,4 +888,4 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 @media (max-width: 640px) { .hero-duck { width: 92%; translate: none; margin: 16px auto 0; } }
 
 /* the painting is taller than the old wide scene: give the hero room so nothing is clipped */
-@media (min-width: 641px) { .scene-hero:has(.hero-duck) { aspect-ratio: auto; height: clamp(560px, 46vw, 700px); } }
+@media (min-width: 641px) { .scene-hero:has(.hero-duck) { aspect-ratio: auto; height: clamp(640px, 54vw, 820px); overflow: visible; } }

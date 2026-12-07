@@ -79,8 +79,9 @@
     const rects = range.getClientRects(); const r = rects[rects.length - 1];
     const tx = r.right - hero.left + 4;                      // just past the "!"
     const ty = r.bottom - hero.top - r.height * 0.22;        // on the last line of the name
-    let w = Math.min(1000, (hero.width - 16 - tx) / (1 - TIP_X));
-    w = Math.min(w, ty / (TIP_Y * RATIO), (hero.height - ty) / ((1 - TIP_Y) * RATIO));
+    let w = Math.min(1250, (hero.width - 8 - tx) / (1 - TIP_X));
+    // may tuck 40px under the header at the top
+    w = Math.min(w, (ty + 40) / (TIP_Y * RATIO), (hero.height - ty) / ((1 - TIP_Y) * RATIO));
     img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
   }
   addEventListener('resize', place);
