@@ -7,6 +7,7 @@
   ◆ instead of "-" and ":".
 */
 :root {
+  color-scheme: only light;
   /* palette: colored-pencil storybook (cream paper, polka-dot red, butter yellow, pencil brown ink) */
   --bg: #FEF3DC;
   --bg-2: #FBE6C8;
