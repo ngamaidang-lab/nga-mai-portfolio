@@ -923,4 +923,4 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 /* the painting's paleness is baked into the image (55% toward the page cream), so it stays solid and hides the clouds behind it */
 .hero-duck { opacity: 1; }
 .hero-clouds { -webkit-mask: linear-gradient(to bottom, #000 70%, transparent 100%); mask: linear-gradient(to bottom, #000 70%, transparent 100%); }
-.hero-clouds { opacity: .62; }
+.hero-clouds { opacity: .65; }
