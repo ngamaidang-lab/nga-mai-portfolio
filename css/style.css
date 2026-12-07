@@ -870,3 +870,8 @@ html, body { overflow-x: clip; }
   body { background: var(--bg); color: var(--on-dark); }
   body.staged { background: var(--stage); }
 }
+/* phones: the up/down buttons sit above the bottom tab bar, never on it */
+@media (max-width: 640px) {
+  .jump { right: 12px; bottom: calc(78px + env(safe-area-inset-bottom, 0px)); gap: 8px; }
+  .jump-btn { width: 40px; height: 40px; }
+}
