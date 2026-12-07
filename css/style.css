@@ -855,3 +855,9 @@ html, body { overflow-x: clip; }
 }
 /* header tape: plain pastel stripes, no dots */
 .topbar::before { background: repeating-linear-gradient(-45deg, #FBE2B8 0 12px, #FDEDD2 12px 24px, #F7D4D0 24px 36px, #FDEDD2 36px 48px); }
+/* chapter heading: title, then a hairline to the right edge ending in a small star (ChatGPT mockup) */
+.banner { display: flex; width: 100%; align-items: center; }
+.banner::after { content: "✧"; flex: 1; min-width: 40px; margin-left: 18px; text-align: right;
+  font: 400 16px/1 var(--body); color: #CDB48C;
+  background: linear-gradient(#E8DCC8, #E8DCC8) left center / calc(100% - 24px) 1px no-repeat; }
+.section::after { content: none; }
