@@ -723,3 +723,42 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   .closed, .cover, .leaf { display: none; }
   .guide img { animation: none !important; }
 }
+
+/* ---------- phone fixes (390px review, 2026-12-07) ---------- */
+@media (max-width: 640px) {
+  /* hero: the scroll hint sits under the buttons instead of on top of them */
+  .scroll-more { position: static; translate: none; margin: 18px auto 0; }
+  /* experience: no punched holes / extra indent on a narrow card */
+  .notebook { padding-left: 20px !important; background: var(--panel) !important; }
+  .quests > li { padding-left: 28px; }
+  /* filter tabs: one scrollable row, never a lone wrapped tab */
+  .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-bottom: 4px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: none; min-height: 36px; padding: 0 14px; font-size: 13px; }
+  /* more projects: two small cards per row */
+  .bento { grid-template-columns: 1fr 1fr !important; gap: 12px; }
+  .card a { padding: 8px; border-radius: 16px; }
+  .card-tag { top: 14px; left: 14px; font-size: 10px; padding: 3px 7px; }
+  .card-body { padding: 8px 2px 0; gap: 6px; }
+  .card-body h3 { font-size: 14px; line-height: 1.2; }
+  .card-body p { font-size: 11px; }
+  .card-go { display: none; }
+  /* shipped games: name + role get the full width, store links below */
+  .credit { flex-wrap: wrap; align-items: flex-start; gap: 4px 12px; }
+  .credit-icon { width: 48px; height: 48px; border-radius: 12px; }
+  .credit-text { flex: 1 1 calc(100% - 60px); }
+  .credit p { font-size: 12px; }
+  .stores { flex-basis: 100%; padding-left: 60px; }
+  /* contact: guide does not cover the kicker, email fits on one line */
+  .guide-letter { top: -12px !important; width: 70px !important; }
+  #contact .chapter-kicker { padding-right: 70px; }
+  .contact-mail { font-size: clamp(20px, 6.4vw, 30px); word-break: normal; overflow-wrap: anywhere; }
+  .letter-paper { background: #FFFBF1 !important; padding: 22px 18px; }
+  /* bottom nav: compact one-line pills, no "#", active pill just turns yellow */
+  .nav { left: 10px; right: 10px; bottom: 10px; padding: 6px; gap: 6px; border-radius: 16px; }
+  .nav a { flex: 1; justify-content: center; flex-direction: row; padding: 9px 4px !important; font-size: 12px; border-radius: 10px !important; box-shadow: none !important; transform: none !important; }
+  .nav a::before { content: none; }
+  .footer { padding-bottom: 84px; }   /* last buttons stay clear of the fixed nav */
+  /* project pages: a single portrait screen should not fill the whole phone */
+  .phones .shot:only-child { flex: 0 1 72%; }
+}
