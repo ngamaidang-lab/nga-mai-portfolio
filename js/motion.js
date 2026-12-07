@@ -75,7 +75,7 @@
     if (innerWidth <= 640) { img.removeAttribute('style'); return; }
     const hero = img.parentElement.getBoundingClientRect();
     const r = btn.getBoundingClientRect();
-    const tx = r.right - hero.left - 14;                     // the button's top-right corner
+    const tx = r.right - hero.left + 30;                     // a little past the button's top-right corner, so the face clears the name
     const ty = r.top - hero.top + 4;
     let w = Math.min(1400, (hero.width - 8 - tx) / (1 - TIP_X));
     // the duck's head stays clear of the header (20px gap under it)
