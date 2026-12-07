@@ -64,3 +64,27 @@
   addEventListener('resize', draw);
   draw();
 })();
+
+// Hero painting: the girl's outstretched fingertip touches the end of the name.
+(() => {
+  const img = document.querySelector('.hero-duck');
+  const name = document.querySelector('.hero-name');
+  if (!img || !name) return;
+  const TIP_X = 0.109, TIP_Y = 0.674, RATIO = 853 / 1400;   // fingertip as a fraction of the image; its height / width
+  function place() {
+    if (innerWidth <= 640) { img.removeAttribute('style'); return; }
+    const hero = img.parentElement.getBoundingClientRect();
+    // the end of the text itself (the heading box is wider than its words)
+    const range = document.createRange(); range.selectNodeContents(name);
+    const rects = range.getClientRects(); const r = rects[rects.length - 1];
+    const tx = r.right - hero.left + 4;                      // just past the "!"
+    const ty = r.bottom - hero.top - r.height * 0.22;        // on the last line of the name
+    let w = Math.min(1000, (hero.width - 16 - tx) / (1 - TIP_X));
+    w = Math.min(w, ty / (TIP_Y * RATIO), (hero.height - ty) / ((1 - TIP_Y) * RATIO));
+    img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
+  }
+  addEventListener('resize', place);
+  if (img.complete) place(); else img.addEventListener('load', place);
+  document.fonts && document.fonts.ready.then(place);
+  onLang.push(place);
+})();
