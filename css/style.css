@@ -950,3 +950,6 @@ body.staged .row { gap: 16px; }
 .stores a svg { width: 13px; height: 13px; fill: currentColor; flex: none; }
 /* hero lead: lines of even length, no lone word hanging at the end of a line */
 .scene-hero .hero-lead { text-wrap: balance; }
+/* shipped games: an even split, 5 and 5, filled down each column; rows line up across the two columns */
+.credits { columns: auto; display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; column-gap: var(--s3); }
+@media (max-width: 960px) { .credits { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none !important; } }
