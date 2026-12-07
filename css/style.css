@@ -945,3 +945,6 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 body.staged .blocks { gap: 16px; }
 body.staged .row { gap: 16px; }
 @media (max-width: 640px) { body.staged .blocks, body.staged .row { gap: 10px; } }
+/* store buttons carry the store logo */
+.stores a { display: inline-flex; align-items: center; gap: 6px; }
+.stores a svg { width: 13px; height: 13px; fill: currentColor; flex: none; }
