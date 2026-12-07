@@ -76,12 +76,13 @@
     const hero = img.parentElement.getBoundingClientRect();
     const r = btn.getBoundingClientRect();
     const tx = r.right - hero.left + 30;                     // a little past the button's top-right corner, so the face clears the name
-    const ty = r.top - hero.top + 4;
+    const base = r.top - hero.top + 4;                       // the button's top edge sizes the painting
     let w = Math.min(1400, (hero.width - 8 - tx) / (1 - TIP_X));
-    // the duck's head stays clear of the header (20px gap under it)
-    w = Math.min(w, (ty - 20) / (TIP_Y * RATIO), (hero.height + 200 - ty) / ((1 - TIP_Y) * RATIO));   // a bigger painting puts the girl's face clear of the name
+    w = Math.min(w, (base - 20) / (TIP_Y * RATIO), (hero.height + 200 - base) / ((1 - TIP_Y) * RATIO));
     w *= 0.88;                                               // a touch smaller than the space allows
-    img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
+    // then the whole painting is raised a bit (hand just above the button), keeping a 20px gap under the header
+    const top = Math.max(20, base - TIP_Y * w * RATIO - 50);
+    img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${top}px;right:auto;translate:none`;
     lift();
   }
   // on top of the header only while the page is at the top; once scrolling it slides under the header like the rest
