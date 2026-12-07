@@ -826,3 +826,18 @@ body.staged, body.staged .topbar { background: var(--stage); }
           mask: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%); }
 /* work opener: just the chapter heading, left on the same axis as the other chapters */
 .scene-opener { display: block; margin: 0 0 36px; }
+/* featured projects: the text column runs exactly as tall as the cover
+   (number on the cover's top line, button on its bottom line) */
+.chapter { align-items: stretch; }
+/* the cover keeps its natural height as a minimum (7/12 of the content width at 202:158) and fills the row */
+.chapter-art { align-self: stretch; aspect-ratio: auto; position: relative; min-height: calc((min(100vw, 1200px) - 112px) * 7 / 12 * 158 / 202); }
+.chapter-art img { position: absolute; inset: 0; }
+.chapter-info { display: flex; flex-direction: column; min-width: 0; }
+.chapter-info > * { flex: none; }
+.chapter-info .chapter-no, .chapter-info .btn { align-self: flex-start; }
+.chapter-info .chapter-no { margin-top: 0; }
+.chapter-info .chapter-thumbs { margin-top: auto; align-self: stretch; }
+.chapter-info .btn { margin-top: 0; }
+@media (max-width: 960px) { .chapter-info .chapter-thumbs { margin-top: 8px; } .chapter-art { aspect-ratio: 202 / 158; min-height: 0; } }
+/* no running number on the featured projects */
+.chapter-no { display: none !important; }
