@@ -1473,6 +1473,17 @@ window.PROJECTS = [
       "h": 1920
      }
     ]
+   },
+   {
+    "t": "h",
+    "text": "Booster effects"
+   },
+   {
+    "t": "phones",
+    "items": [
+     {"t": "img", "src": "assets/work/fruitpop-animationvfx/07.webp", "w": 1080, "h": 1920, "cap": ""},
+     {"t": "img", "src": "assets/work/fruitpop-animationvfx/08.webp", "w": 1080, "h": 1920, "cap": ""}
+    ]
    }
   ],
   "thumbs": [
@@ -1485,17 +1496,6 @@ window.PROJECTS = [
     "src": "assets/thumbs/fruitpop-animationvfx-2.webp",
     "w": 360,
     "h": 640
-   },
-   {
-    "t": "h",
-    "text": "Booster effects"
-   },
-   {
-    "t": "phones",
-    "items": [
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/07.webp", "w": 1080, "h": 1920, "cap": ""},
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/08.webp", "w": 1080, "h": 1920, "cap": ""}
-    ]
    }
   ],
   "theme": {
