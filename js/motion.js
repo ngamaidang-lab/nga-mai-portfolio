@@ -42,12 +42,30 @@
 
 // Pencil lines between chapters: each one draws itself as it scrolls through the viewport.
 (() => {
-  const links = [...document.querySelectorAll('.pencil-link')].map(el => {
-    const path = el.querySelector('path');
-    const len = path.getTotalLength();
-    path.style.strokeDasharray = len;
-    return { el, path, len };
-  });
+  const links = [...document.querySelectorAll('.pencil-link')].map(el => ({ el, path: el.querySelector('path'), star: el.querySelector('.pencil-end'), len: 0 }));
+  // The svg is stretched (preserveAspectRatio="none") and the stroke does not scale, so dash lengths are in screen
+  // pixels: measure the path on screen, and pin the star to where the line really ends.
+  function measure() {
+    for (const l of links) {
+      const svg = l.path.ownerSVGElement, box = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+      const sx = box.width / vb.width, sy = box.height / vb.height, total = l.path.getTotalLength();
+      let len = 0, prev = null;
+      for (let i = 0; i <= 80; i++) {
+        const q = l.path.getPointAtLength(total * i / 80), pt = { x: q.x * sx, y: q.y * sy };
+        if (prev) len += Math.hypot(pt.x - prev.x, pt.y - prev.y);
+        prev = pt;
+      }
+      l.len = len;
+      l.path.style.strokeDasharray = len;
+      if (l.star) {
+        const host = l.el.getBoundingClientRect();
+        l.star.style.left = `${box.left - host.left + prev.x - 9}px`;
+        l.star.style.top = `${box.top - host.top + prev.y - 2}px`;
+        l.star.style.bottom = 'auto';
+      }
+    }
+  }
+  measure();
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let raf = 0;
   function draw() {
@@ -61,7 +79,7 @@
     }
   }
   addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(draw); }, { passive: true });
-  addEventListener('resize', draw);
+  addEventListener('resize', () => { measure(); draw(); });
   draw();
 })();
 
@@ -72,7 +90,7 @@
   const btn = document.querySelector('.scene-hero .hero-actions .btn-main');
   const text = document.querySelector('.scene-hero .hero-text');
   if (!img || !btn || !text) return;
-  const TIP_X = 0.109, TIP_Y = 0.586, RATIO = 1700 / 2426;  // fingertip as a fraction of the image (painting + its clouds); its height / width
+  const TIP_X = 0.109, TIP_Y = 0.674, RATIO = 853 / 1400;   // fingertip as a fraction of the image; its height / width
   const SLOPE = 0.48;                                       // her forearm drops 0.48px per px toward the left
   function place() {
     if (innerWidth <= 640) { img.removeAttribute('style'); return; }
