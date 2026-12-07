@@ -902,3 +902,4 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 @media (max-width: 640px) { .hero-duck { -webkit-mask: radial-gradient(ellipse 80% 75% at 40% 40%, #000 60%, transparent 100%); mask: radial-gradient(ellipse 80% 75% at 40% 40%, #000 60%, transparent 100%); } }
 /* soft-brush fade with a long, eased falloff (no hard start) */
 .hero-duck { -webkit-mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; filter: none; }
+.hero-duck { opacity: .55; }
