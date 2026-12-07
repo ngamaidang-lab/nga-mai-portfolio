@@ -89,11 +89,12 @@
   const img = document.querySelector('.hero-duck');
   const btn = document.querySelector('.scene-hero .hero-actions .btn-main');
   const text = document.querySelector('.scene-hero .hero-text');
+  const backing = document.querySelector('.hero-duck-backing');
   if (!img || !btn || !text) return;
   const TIP_X = 0.109, TIP_Y = 0.674, RATIO = 853 / 1400;   // fingertip as a fraction of the image; its height / width
   const SLOPE = 0.48;                                       // her forearm drops 0.48px per px toward the left
   function place() {
-    if (innerWidth <= 640) { img.removeAttribute('style'); return; }
+    if (innerWidth <= 640) { img.removeAttribute('style'); if (backing) backing.removeAttribute('style'); return; }
     const hero = img.parentElement.getBoundingClientRect();
     // right edge of everything in the text block (each line of the name, the lead, the buttons)
     let textRight = 0;
@@ -109,6 +110,7 @@
     w = Math.min(w, (ty - 20) / (TIP_Y * RATIO), (hero.height + 120 - ty) / ((1 - TIP_Y) * RATIO));
     w *= 0.95;
     img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
+    if (backing) backing.style.cssText = img.style.cssText;   // the cream backing follows the painting exactly
     lift();
   }
   // on top of the header only while the page is at the top; once scrolling it slides under the header like the rest

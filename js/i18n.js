@@ -102,7 +102,7 @@ const PROJECTS_VI = {
 // the clean version swaps the storybook greeting for the plain name
 const CLEAN = document.documentElement.classList.contains('clean');
 // the chibi version shows the old AI chibi hero instead of Nga's duck painting
-if (document.documentElement.classList.contains('chibi')) document.querySelectorAll('.hero-duck, .hero-clouds').forEach(el => el.remove());
+if (document.documentElement.classList.contains('chibi')) document.querySelectorAll('.hero-duck, .hero-clouds, .hero-duck-backing').forEach(el => el.remove());
 const CLEAN_TEXT = { 'hero.hi': '<span class="hn-top">Dang Thi</span><span class="hn-script">Mai Nga</span>' };
 
 let LANG = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang')) === 'vi' ? 'vi' : 'en';

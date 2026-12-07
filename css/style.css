@@ -924,3 +924,9 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .hero-duck { opacity: 1; }
 .hero-clouds { -webkit-mask: linear-gradient(to bottom, #000 70%, transparent 100%); mask: linear-gradient(to bottom, #000 70%, transparent 100%); }
 .hero-clouds { opacity: .65; }
+/* a soft cream silhouette of the painting sits between the clouds and the duck, so the clouds' outlines
+   don't show through the duck's faded belly; it fades out only near the very bottom */
+.hero-duck-backing { position: absolute; z-index: 1; pointer-events: none; max-width: none; height: auto;
+  -webkit-mask: radial-gradient(ellipse 85% 85% at 40% 36%, #000 62%, transparent 100%); mask: radial-gradient(ellipse 85% 85% at 40% 36%, #000 62%, transparent 100%); }
+.clean .hero-duck-backing { display: none; }
+@media (max-width: 640px) { .hero-duck-backing { display: none; } }
