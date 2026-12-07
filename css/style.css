@@ -879,3 +879,5 @@ html, body { overflow-x: clip; }
    invisible cream grain image (8% of the old paper) so it stays light. Looks the same as flat #FFF7EB. */
 body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/paper-flat.webp") 0 0 / 320px 320px, var(--bg); }
 .clean body:not(.staged), .clean body:not(.staged) .topbar { background: var(--bg); }
+/* hero art: de-yellowed and softened so the title reads first */
+.hero-scene-art { opacity: .75; }
