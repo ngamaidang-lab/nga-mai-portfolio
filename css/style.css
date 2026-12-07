@@ -900,5 +900,5 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 /* soft-brush fade: the duck's lower body and tail melt into the page; the girl, her hand and the duck's head stay crisp */
 .hero-duck { -webkit-mask: radial-gradient(ellipse 72% 68% at 36% 36%, #000 55%, transparent 100%); mask: radial-gradient(ellipse 72% 68% at 36% 36%, #000 55%, transparent 100%); }
 @media (max-width: 640px) { .hero-duck { -webkit-mask: radial-gradient(ellipse 80% 75% at 40% 40%, #000 60%, transparent 100%); mask: radial-gradient(ellipse 80% 75% at 40% 40%, #000 60%, transparent 100%); } }
-/* the fade is painted into the image now (only the duck's lower body and tail; the girl stays whole): no CSS mask or shadow */
-.hero-duck { -webkit-mask: none !important; mask: none !important; filter: none; }
+/* soft-brush fade with a long, eased falloff (no hard start) */
+.hero-duck { -webkit-mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; filter: none; }
