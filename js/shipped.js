@@ -11,7 +11,7 @@ window.SHIPPED = [
   { name: 'Fury Striker', play: 'com.deviloper.brawl.fury', role: 'UI artist: built the first UI system, the style demo and the base features', role_vi: 'UI artist: dựng hệ thống UI ban đầu, demo style và các tính năng nền' },
   // hidden for now (ngamai, 2026-12-07)
   // { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: cùng thiết kế UI của game và gắn luôn vào game' },
-  { name: 'Supermarket Manager', play: 'com.deviloper.supermarket.simulator.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: cùng thiết kế UI của game và gắn luôn vào game' },
+  { name: 'My Supermarket 3D', play: 'com.deviloper.supermarket.simulation.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: thiết kế UI cùng một artist khác, rồi tự dựng UI vào game' },
+  { name: 'Supermarket Manager', play: 'com.deviloper.supermarket.simulator.tycoon', role: 'UI artist and technical UI: co-designed the game’s UI and set it up in-engine', role_vi: 'UI artist kiêm technical UI: thiết kế UI cùng một artist khác, rồi tự dựng UI vào game' },
   { name: 'My Car Empire', play: 'com.deviloper.car.empire.idle.tycoon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
 ];
