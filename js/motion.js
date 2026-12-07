@@ -5,7 +5,7 @@
 
   // Title: one span per letter so they can pop in one after another.
   const name = document.querySelector('.hero-name');
-  if (name && !still) {
+  if (name && !still && !CLEAN) {
     // letters are wrapped per word so a word never breaks across lines
     let i = 0;
     name.innerHTML = name.textContent.split(' ').map(w =>

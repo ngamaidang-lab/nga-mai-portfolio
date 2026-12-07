@@ -107,7 +107,9 @@ const PROJECTS_VI = {
 
 // the clean version swaps the storybook greeting for the plain name
 const CLEAN = document.documentElement.classList.contains('clean');
-const CLEAN_TEXT = { 'hero.hi': 'Nga&nbsp;Mai' };
+// ...and shows her photo instead of the chibi avatar
+if (CLEAN) document.querySelectorAll('[data-clean-src]').forEach(img => { img.src = img.dataset.cleanSrc; });
+const CLEAN_TEXT = { 'hero.hi': '<span class="hn-top">Dang Thi</span><span class="hn-script">Mai Nga</span>' };
 
 let LANG = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang')) === 'vi' ? 'vi' : 'en';
 const t = key => (LANG === 'vi' && VI[key]) || EN[key] || key;

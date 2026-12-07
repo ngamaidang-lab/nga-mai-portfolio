@@ -72,3 +72,54 @@
   .clean .nav a { margin: 0; padding: 9px 4px !important; border-bottom: 0; border-radius: 10px !important; }
   .clean .nav a.active { background: #FFF1C9 !important; }
 }
+
+/* ---------- CV tone (ngamai, 2026-12-07): the colours and type of her CV on the clean layout ----------
+   cream page, sunflower yellow, sky blue ink, an orange Experience block with a yellow pill title */
+.clean { --bg: #FFF6EA; --line: #F3E1C2; --cv-yellow: #FCC002; --cv-lip: #E0A800; --cv-orange: #E69925; --cv-blue: #188FC1;
+  --navy: #13739C; --navy-soft: #5B8DA6; --on-dark: #13739C; --on-dark-soft: #5B8DA6; --red: #188FC1; --red-depth: #0F6A92;
+  --display: "Paytone One", "Be Vietnam Pro", sans-serif; --body: "Poppins", "Be Vietnam Pro", system-ui, sans-serif; }
+.clean h1, .clean h2, .clean h3, .clean .brand, .clean .frame-title, .clean .more-title, .clean .banner { letter-spacing: 0; font-weight: 400; }
+.clean .brand { font-family: var(--display); color: var(--cv-blue); }
+.clean .nav a.active { border-bottom-color: var(--cv-yellow); }
+.clean .lang button[aria-pressed="true"] { background: var(--cv-yellow); color: #fff; }
+
+/* hero: "DANG THI" in yellow block letters, "Mai Nga" in blue script, like the CV header */
+.clean .ribbon { color: var(--cv-blue); font-weight: 700; }
+.clean .scene-hero .hero-name { font-weight: 400; line-height: .95; }
+.clean .hn-top { display: block; font-family: var(--display); color: var(--cv-yellow); text-transform: uppercase; }
+.clean .hn-script { display: block; font: 400 1.05em/1.1 "Pacifico", cursive; color: var(--cv-blue); margin-left: .5em; }
+.clean .scene-hero .hero-lead { color: var(--navy-soft); }
+
+/* section titles in blue with a yellow rule running to the right, like "About Me" / "Skills" */
+.clean .banner { display: flex; width: 100%; color: var(--cv-blue); font-family: var(--display); }
+.clean .banner[data-tag]::after { content: "" !important; flex: 1; align-self: center; height: 2px; margin-left: 12px; padding: 0;
+  background: var(--cv-yellow) !important; transform: none; clip-path: none; position: static; animation: none !important; display: block !important; }
+.clean .sec-no { color: var(--cv-yellow); font: 400 0.6em/1 var(--display); }
+.clean .frame-title, .clean .more-title, .clean .chapter-info h3 { color: var(--cv-blue); font-family: var(--display); font-weight: 400; }
+
+/* buttons: blue main, yellow-lipped soft */
+.clean .btn-main { background: var(--cv-blue); color: #fff; box-shadow: 0 4px 0 var(--red-depth); }
+.clean .btn-main:hover { background: #1F9BCF; }
+.clean .btn-soft, .clean .contact-card .btn-soft { background: #FFE9A8; color: var(--navy); }
+.clean .tab { background: #FFF0C9; color: var(--navy); }
+.clean .tab[aria-selected="true"] { background: var(--cv-blue); color: #fff; }
+.clean .gem-list li::before, .clean .skill-list li::before { color: var(--cv-yellow); }
+
+/* experience = the CV's orange block with a yellow pill title */
+.clean .notebook { background: var(--cv-orange); border: 0; color: #fff; }
+.clean .notebook .frame-title { background: var(--cv-yellow); color: #fff; border: 3px solid #fff; border-bottom: 3px solid #fff;
+  border-radius: 999px; top: -26px; padding: 8px 30px; box-shadow: 0 4px 0 var(--cv-lip); }
+.clean .notebook { margin-top: 40px; padding-top: 44px; }
+.clean .notebook .when { background: #fff; color: #C47A12; }
+.clean .notebook h4 { color: #fff; font-weight: 700; }
+.clean .notebook .gem-list.small li, .clean .notebook em { color: #FFF6EA; opacity: 1; }
+.clean .notebook .gem-list li::before { color: #fff; }
+.clean .notebook .quests::before { border-left-color: rgba(255, 255, 255, .8); }
+.clean .notebook .quests > li::before, .clean .notebook .quests > li:first-child::before { background: #fff; border-color: #fff; }
+.clean .notebook .quests > li:first-child::before { background: var(--cv-yellow); }
+.clean .notebook .edu { border-top: 2px solid rgba(255, 255, 255, .6); }
+.clean .notebook .label { color: #fff; }
+/* her photo in a yellow ring, like the CV portrait */
+.clean .stamp img { border: 3px solid var(--cv-yellow); }
+.clean .frame-head h3 { font-weight: 600; }
+@media (max-width: 640px) { .clean .notebook .frame-title { top: -24px; left: 16px; } }
