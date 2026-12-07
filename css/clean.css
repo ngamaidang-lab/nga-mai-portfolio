@@ -109,7 +109,9 @@
 .clean .notebook { background: var(--cv-orange); border: 0; color: #fff; }
 .clean .notebook .frame-title { background: var(--cv-yellow); color: #fff; border: 3px solid #fff; border-bottom: 3px solid #fff;
   border-radius: 999px; top: -26px; padding: 8px 30px; box-shadow: 0 4px 0 var(--cv-lip); }
-.clean .notebook { margin-top: 40px; padding-top: 44px; }
+/* the orange block starts on the same line as the left column; its pill title straddles the top edge */
+.clean .notebook { margin-top: 0; padding-top: 44px; }
+.clean #profile .banner { margin-bottom: 44px; }
 .clean .notebook .when { background: #fff; color: #C47A12; }
 .clean .notebook h4 { color: #fff; font-weight: 700; }
 .clean .notebook .gem-list.small li, .clean .notebook em { color: #FFF6EA; opacity: 1; }
@@ -122,7 +124,7 @@
 /* her photo in a yellow ring, like the CV portrait */
 .clean .stamp img { border: 3px solid var(--cv-yellow); }
 .clean .frame-head h3 { font-weight: 600; }
-@media (max-width: 640px) { .clean .notebook .frame-title { top: -24px; left: 16px; } }
+@media (max-width: 640px) { .clean .notebook .frame-title { top: -24px; left: 16px; } .clean .notebook { margin-top: 40px; } }
 
 /* CV pattern: big pale-yellow gamepad doodles behind the page, cropped by the edges */
 .clean body { overflow-x: clip; }

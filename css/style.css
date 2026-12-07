@@ -340,7 +340,9 @@ em { opacity: .85; }
 .frame, .card a { outline: 1.5px dashed #E2CBB2; outline-offset: -10px; }
 /* experience stands out like the CV timeline: a yellow file tab for the title (same as the header tabs),
    yellow year labels and a solid yellow timeline */
-.notebook { margin-top: 56px; padding-top: 30px; }
+/* the card starts on the same line as the left column; its file tab rises into the gap under the title */
+.notebook { margin-top: 0; padding-top: 30px; }
+#profile .banner { margin-bottom: 64px; }
 .notebook .frame-title { position: absolute; top: -44px; left: 26px; margin: 0; padding: 11px 26px 10px;
   background: #FFD45C; color: #5A3A2E; border: 3px solid #fff; border-bottom: 0; border-radius: 14px 14px 0 0; }
 .notebook .when { display: inline-block; background: #FFD45C; color: #5A3A2E; padding: 2px 10px; border-radius: 999px; font-size: 13px; }
@@ -737,6 +739,7 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   /* experience: no punched holes / extra indent on a narrow card */
   .notebook .frame-title { left: 16px; padding: 9px 20px 8px; top: -40px; }
   .notebook { margin-top: 50px; }
+  #profile .banner { margin-bottom: 24px; }
   .quests > li { padding-left: 28px; }
   /* filter tabs: one scrollable row, never a lone wrapped tab */
   .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-bottom: 4px; }
