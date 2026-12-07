@@ -927,3 +927,6 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
    The duck itself is solid now (no fade), so no cloud outline shows through its body. */
 .hero-duck { -webkit-mask: none !important; mask: none !important; }
 .hero-clouds-front { z-index: 32; }
+/* the front row rises over the duck's lower body so it sits in the clouds */
+.hero-clouds-front { translate: 0 -14%; }
+.hero-clouds-front { translate: 0 -24%; opacity: .95; }
