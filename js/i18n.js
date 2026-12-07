@@ -59,7 +59,7 @@ const VI = {
   'work.character': 'Nhân vật',
   'work.art': 'Tranh vẽ',
   'shipped.title': 'Game đã phát hành',
-  'shipped.lead': 'EZG Studios, 2025 – nay. Đây chỉ là những game đã phát hành công khai, mình còn làm nhiều dự án chưa ra mắt. Art của các game này không được đăng, nên đây là link store.',
+  'shipped.lead': 'EZG Studios, 2025 – nay. Đây chỉ là những game đã phát hành công khai, mình còn làm nhiều dự án chưa ra mắt. Art của các game này không thể đăng ở đây, nên đây là link store.',
   'contact.title': 'Liên hệ',
   'contact.lead': 'Cùng làm gì đó thật hay nhé. Cần UI hay 2D art cho game? Gửi email cho tôi.',
   'contact.send': 'Gửi email',
