@@ -889,3 +889,7 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 
 /* the painting is taller than the old wide scene: give the hero room so nothing is clipped */
 @media (min-width: 641px) { .scene-hero:has(.hero-duck) { aspect-ratio: auto; height: clamp(640px, 54vw, 820px); overflow: visible; } }
+/* the duck may sit over the header tape, but the name, buttons and header tabs stay on top */
+.hero-duck { z-index: 1; }
+.hero-duck.over-header { z-index: 31; }
+.scene-hero:has(.hero-duck) .hero-text, .scene-hero:has(.hero-duck) .scroll-more { z-index: 32; }
