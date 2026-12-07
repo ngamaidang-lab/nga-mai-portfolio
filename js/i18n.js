@@ -67,9 +67,6 @@ const VI = {
   'project.all': 'Tất cả dự án',
   'project.next': 'Tiếp theo',
   'project.missing': 'Không tìm thấy dự án',
-  'look.clean': 'Bản gọn',
-  'look.story': 'Bản sổ vẽ',
-  'look.chibi': 'Bản chibi',
 };
 const EN = {
   'feat.role': 'Role',
@@ -165,9 +162,3 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
   tick();
 })();
 
-// Footer switch between the storybook and the clean version, keeping the current page (?p=...).
-document.querySelectorAll('.look-switch').forEach(a => {
-  const u = new URLSearchParams(location.search);
-  u.set('look', a.dataset.look);
-  a.href = `?${u}${location.hash}`;
-});

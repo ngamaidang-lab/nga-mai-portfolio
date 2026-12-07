@@ -62,10 +62,6 @@
 .clean .credit { border-bottom: 1px solid var(--line); }
 .clean .contact-mail { font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; }
 
-/* footer switch between the two versions */
-.look-switch { display: block; margin-top: 6px; font-weight: 600; }
-/* each version links to the other two */
-html:not(.clean):not(.chibi) .look-switch.to-story, .clean .look-switch.to-clean, .chibi .look-switch.to-chibi { display: none; }
 .clean .footer { color: var(--navy-soft); text-shadow: none; }
 
 @media (max-width: 640px) {
