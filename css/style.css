@@ -811,3 +811,16 @@ body, .topbar { background-color: #FFF7EB; }
 /* footer readable on the paper; light only on dark project pages */
 .footer { color: var(--navy-soft); text-shadow: none; }
 body.stage-dark .footer { color: rgba(255, 246, 234, .7); }
+
+/* flat UI around hand-drawn art (ChatGPT review via ngamai, 2026-12-07):
+   no paper texture anywhere in the UI, flat cream surfaces, no stitched outlines; the texture stays only inside the illustrations */
+:root { --bg: #FFF7EB; --panel: #FFFCF6; --panel-hover: #FFF8EE; --bg-2: #F5E8D2; --red: #8B5C3B; --yellow: #F4C653; }
+body, .topbar, body.themed, body.themed .topbar { background: var(--bg); }
+body.staged, body.staged .topbar { background: var(--stage); }
+.frame, .card a { outline: 0; }
+.frame, .card a, .frame { --paper: #FFFCF6; --paper-2: #F5E8D2; }
+.letter-paper { background: var(--panel) !important; }
+/* the small work illustration melts into the page instead of showing its frame */
+.scene-opener .scene-art { border-radius: 0;
+  -webkit-mask: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%);
+          mask: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%); }
