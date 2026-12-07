@@ -824,3 +824,5 @@ body.staged, body.staged .topbar { background: var(--stage); }
 .scene-opener .scene-art { border-radius: 0;
   -webkit-mask: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%);
           mask: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%); }
+/* work opener: just the chapter heading, left on the same axis as the other chapters */
+.scene-opener { display: block; margin: 0 0 36px; }
