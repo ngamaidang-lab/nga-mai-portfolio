@@ -913,6 +913,13 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .chibi .chibi-only { display: block !important; }
 .chibi .letter-scene { grid-template-columns: 1fr 200px; }
 @media (max-width: 640px) { .chibi .letter-scene { grid-template-columns: 1fr; } }
-/* the painting now floats on painted clouds, so its own lower edge needs only a light fade */
-.hero-duck { -webkit-mask: radial-gradient(ellipse 85% 85% at 45% 42%, #000 55%, rgba(0,0,0,.7) 75%, transparent 100%) !important;
-  mask: radial-gradient(ellipse 85% 85% at 45% 42%, #000 55%, rgba(0,0,0,.7) 75%, transparent 100%) !important; }
+/* hero sky, laid out like the chibi scene: a bank of painterly clouds along the bottom, a few drifting up right */
+.hero-clouds { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center bottom;
+  z-index: 0; opacity: .75; pointer-events: none; }
+.clean .hero-clouds { display: none; }
+@media (max-width: 640px) { .hero-clouds { display: none; } }
+/* the duck's own lower edge melts into the cloud bank */
+.hero-duck { -webkit-mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; mask: radial-gradient(ellipse 80% 78% at 36% 36%, #000 30%, rgba(0,0,0,.93) 44%, rgba(0,0,0,.76) 58%, rgba(0,0,0,.5) 72%, rgba(0,0,0,.24) 86%, transparent 100%) !important; }
+/* the painting's paleness is baked into the image (55% toward the page cream), so it stays solid and hides the clouds behind it */
+.hero-duck { opacity: 1; }
+.hero-clouds { -webkit-mask: linear-gradient(to bottom, #000 70%, transparent 100%); mask: linear-gradient(to bottom, #000 70%, transparent 100%); }

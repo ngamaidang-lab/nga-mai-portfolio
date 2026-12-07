@@ -72,7 +72,7 @@
   const btn = document.querySelector('.scene-hero .hero-actions .btn-main');
   const text = document.querySelector('.scene-hero .hero-text');
   if (!img || !btn || !text) return;
-  const TIP_X = 0.1031, TIP_Y = 0.6, RATIO = 1660 / 2560;  // fingertip as a fraction of the image (painting + clouds); its height / width
+  const TIP_X = 0.109, TIP_Y = 0.674, RATIO = 853 / 1400;   // fingertip as a fraction of the image; its height / width
   const SLOPE = 0.48;                                       // her forearm drops 0.48px per px toward the left
   function place() {
     if (innerWidth <= 640) { img.removeAttribute('style'); return; }
