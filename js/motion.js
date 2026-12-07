@@ -80,6 +80,7 @@
     let w = Math.min(1400, (hero.width - 8 - tx) / (1 - TIP_X));
     // the duck's head stays clear of the header (20px gap under it)
     w = Math.min(w, (ty - 20) / (TIP_Y * RATIO), (hero.height + 200 - ty) / ((1 - TIP_Y) * RATIO));   // a bigger painting puts the girl's face clear of the name
+    w *= 0.88;                                               // a touch smaller than the space allows
     img.style.cssText = `width:${w}px;left:${tx - TIP_X * w}px;top:${ty - TIP_Y * w * RATIO}px;right:auto;translate:none`;
     lift();
   }
