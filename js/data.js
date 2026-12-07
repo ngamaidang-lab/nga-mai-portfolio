@@ -1415,7 +1415,7 @@ window.PROJECTS = [
    },
    {
     "t": "h",
-    "text": "Loading screen"
+    "text": "Main screens"
    },
    {
     "t": "phones",
@@ -1425,64 +1425,55 @@ window.PROJECTS = [
       "src": "assets/work/fruitpop-animationvfx/02.mp4",
       "poster": "assets/work/fruitpop-animationvfx/02.webp",
       "w": 432,
-      "h": 768
-     }
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Level stage"
-   },
-   {
-    "t": "phones",
-    "items": [
+      "h": 768,
+      "cap": "Loading screen"
+     },
      {
       "t": "video",
       "src": "assets/work/fruitpop-animationvfx/03.mp4",
       "poster": "assets/work/fruitpop-animationvfx/03.webp",
       "w": 540,
-      "h": 964
+      "h": 964,
+      "cap": "Level map"
      },
-     {
-      "t": "video",
-      "src": "assets/work/fruitpop-animationvfx/04.mp4",
-      "poster": "assets/work/fruitpop-animationvfx/04.webp",
-      "w": 540,
-      "h": 964
-     }
-    ]
-   },
-   {
-    "t": "h",
-    "text": "Gameplay"
-   },
-   {
-    "t": "phones",
-    "items": [
      {
       "t": "video",
       "src": "assets/work/fruitpop-animationvfx/05.mp4",
       "poster": "assets/work/fruitpop-animationvfx/05.webp",
       "w": 430,
-      "h": 768
-     },
-     {
-      "t": "img",
-      "src": "assets/work/fruitpop-animationvfx/06.webp",
-      "w": 1080,
-      "h": 1920
+      "h": 768,
+      "cap": "Gameplay"
      }
     ]
    },
    {
     "t": "h",
-    "text": "Booster effects"
+    "text": "In-game"
    },
    {
     "t": "phones",
     "items": [
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/07.webp?v=2", "w": 1080, "h": 1920, "cap": ""},
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/08.webp?v=2", "w": 1080, "h": 1920, "cap": ""}
+     {
+      "t": "img",
+      "src": "assets/work/fruitpop-animationvfx/07.webp?v=2",
+      "w": 1080,
+      "h": 1920,
+      "cap": "Booster: bomb"
+     },
+     {
+      "t": "img",
+      "src": "assets/work/fruitpop-animationvfx/08.webp?v=2",
+      "w": 1080,
+      "h": 1920,
+      "cap": "Booster: line clear"
+     },
+     {
+      "t": "img",
+      "src": "assets/work/fruitpop-animationvfx/06.webp",
+      "w": 1080,
+      "h": 1920,
+      "cap": "Best score"
+     }
     ]
    }
   ],
