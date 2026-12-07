@@ -6,7 +6,7 @@ window.SHIPPED = [
   { name: 'Keep the Crown', play: 'com.deviloper.capybara.tower.defense.kingdom.td.rpg.strategy', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Decks & Dungeons', play: 'com.deviloper.dungeon.adventure.card.battle.survival', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Shadow Dungeon', play: 'com.deviloper.shadow.dungeon', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
-  { name: "Froggii's Shop", play: 'com.deviloper.backyard.empire', ios: 'https://apps.apple.com/us/app/froggiis-shop-idle-bug-catch/id6796639599', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
+  { name: "Froggii's Shop", play: 'com.deviloper.backyard.empire', ios: 'https://apps.apple.com/us/app/froggiis-shop-idle-bug-catch/id6796639599', role: 'UI artist: in-game UI, icons, events and tycoon decor', role_vi: 'UI artist: UI trong game, icon, event và decor tycoon' },
   { name: 'Froggii Defense', play: 'com.deviloper.froggii.defense.rpg', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Fury Striker', play: 'com.deviloper.brawl.fury', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
   { name: 'Maze Siege', play: 'com.deviloper.mazesiege.td', role: 'UI artist: in-game UI, icons and events', role_vi: 'UI artist: UI trong game, icon và event' },
