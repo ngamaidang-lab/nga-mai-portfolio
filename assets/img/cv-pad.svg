@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 20 420 245" fill="none" stroke="#FFE3A0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+  <!-- gamepad doodle from ngamai's CV background -->
+  <path d="M120 40H280C340 40 370 80 385 150C398 210 380 245 345 245C318 245 300 225 285 200H115C100 225 82 245 55 245C20 245 2 210 15 150C30 80 60 40 120 40Z"/>
+  <path d="M95 85H125V105H145V135H125V155H95V135H75V105H95Z"/>
+  <circle cx="282" cy="102" r="16"/>
+  <circle cx="322" cy="140" r="16"/>
+</svg>

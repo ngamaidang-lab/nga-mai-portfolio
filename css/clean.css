@@ -123,3 +123,17 @@
 .clean .stamp img { border: 3px solid var(--cv-yellow); }
 .clean .frame-head h3 { font-weight: 600; }
 @media (max-width: 640px) { .clean .notebook .frame-title { top: -24px; left: 16px; } }
+
+/* CV pattern: big pale-yellow gamepad doodles behind the page, cropped by the edges */
+.clean body { overflow-x: clip; }
+.clean .scene-hero { background: url("../assets/img/cv-pad.svg") no-repeat right -40px top 30px / min(560px, 48%) auto; }
+.clean #profile, .clean #shipped, .clean #contact { isolation: isolate; }
+.clean #profile::before, .clean #shipped::before, .clean #contact::before { content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: 520px; aspect-ratio: 420 / 245; background: url("../assets/img/cv-pad.svg") no-repeat center / contain; }
+.clean #profile::before { right: -300px; bottom: -40px; rotate: -18deg; }
+.clean #shipped::before { left: -330px; top: 40px; rotate: 14deg; }
+.clean #contact::before { right: -260px; bottom: -60px; rotate: -10deg; }
+@media (max-width: 640px) {
+  .clean .scene-hero { background-size: 300px auto; background-position: right -120px top 10px; }
+  .clean #profile::before, .clean #shipped::before, .clean #contact::before { width: 340px; }
+}
