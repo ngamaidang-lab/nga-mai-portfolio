@@ -241,6 +241,8 @@ em { opacity: .85; }
 .chapter-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 26px; }
 .chapter-thumbs img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 12px; background: var(--panel); transition: transform 200ms var(--ease); }
 .chapter-thumbs img:hover { transform: translateY(-3px); }
+.card-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.card-thumbs img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 10px; background: var(--panel); }
 .more-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: var(--s2); }
 .more-title { font: 800 var(--t2)/1 var(--display); }
 
@@ -336,10 +338,19 @@ em { opacity: .85; }
 
 /* panels: paper with a stitched dashed inner line */
 .frame, .card a { outline: 1.5px dashed #E2CBB2; outline-offset: -10px; }
-/* experience = notebook page: punched holes down the left edge */
-.notebook { padding-left: 64px; background:
-  radial-gradient(circle at 26px 50%, #F1DFC6 7px, #E2C6A4 7.5px, #E2C6A4 8.5px, transparent 9px) 0 0 / 52px 64px repeat-y,
-  var(--panel); }
+/* experience = highlighted like the CV: a filled caramel card with a yellow tab title */
+.notebook { --exp: #A8662B; --exp-ink: #FFF6E6; --exp-soft: #F6DDBE;
+  background: var(--exp); color: var(--exp-ink); outline-color: rgba(255, 238, 210, .55); margin-top: 26px; padding-top: 44px; }
+.notebook .frame-title { position: absolute; top: -22px; left: 28px; margin: 0; padding: 8px 26px 10px;
+  background: #FFD45C; color: #5A3A2E; border: 3px solid #FFF6E6; border-radius: 18px; box-shadow: 0 4px 0 #D9A93A; }
+.notebook .when { color: #FFD45C; }
+.notebook h4 { color: var(--exp-ink); }
+.notebook .gem-list.small li { color: var(--exp-soft); }
+.notebook .gem-list li::before { color: #FFD45C; }
+.notebook .quests::before { border-left-color: rgba(255, 238, 210, .5); }
+.notebook .quests > li::before { background: var(--exp); border-color: #FFD45C; }
+.notebook .quests > li:first-child::before { background: #FFD45C; }
+.notebook .edu { border-top-color: rgba(255, 238, 210, .5); }
 /* avatar as a perforated postage stamp with a paperclip */
 .stamp { position: relative; flex: none; width: 78px; height: 78px; transform: rotate(-4deg);
   background: radial-gradient(circle, var(--panel) 3px, #fff 3.6px) -5px -5px / 10px 10px; filter: drop-shadow(0 2px 2px rgba(120, 70, 40, .15)); }
@@ -700,7 +711,6 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   .year-pill { display: none; }
   .topbar .brand { margin-right: auto; }
   .banner[data-tag]::after { display: none; }
-  .notebook { padding-left: 52px; }
   .nav a:hover { background: none; color: var(--on-dark); }
   .nav-ico { color: var(--yellow); }
   .nav-ico { font-size: 12px; }
@@ -729,7 +739,7 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   /* hero: the scroll hint sits under the buttons instead of on top of them */
   .scroll-more { position: static; translate: none; margin: 18px auto 0; }
   /* experience: no punched holes / extra indent on a narrow card */
-  .notebook { padding-left: 20px !important; background: var(--panel) !important; }
+  .notebook .frame-title { left: 18px; padding: 6px 18px 8px; }
   .quests > li { padding-left: 28px; }
   /* filter tabs: one scrollable row, never a lone wrapped tab */
   .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-bottom: 4px; }
@@ -743,6 +753,8 @@ body { background: url("../assets/img/paper.webp") 0 0 / 320px 320px fixed, var(
   .card-body h3 { font-size: 14px; line-height: 1.2; }
   .card-body p { font-size: 11px; }
   .card-go { display: none; }
+  .card-thumbs { gap: 4px; margin-top: 5px; }
+  .card-thumbs img { border-radius: 6px; }
   /* shipped games: name + role get the full width, store links below */
   .credit { flex-wrap: wrap; align-items: flex-start; gap: 4px 12px; }
   .credit-icon { width: 48px; height: 48px; border-radius: 12px; }

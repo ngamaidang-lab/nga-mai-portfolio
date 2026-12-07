@@ -39,6 +39,20 @@ function renderChapters() {
   }).join('');
 }
 
+// three small screens per card, like the chapters; short lists are topped up from the page's own images
+function cardThumbs(p) {
+  const pics = [...(p.thumbs || [])];
+  p.blocks.flatMap(b => b.items || [b]).forEach(b => {
+    if (b.t !== 'img' || b.logo || pics.some(x => x.src === b.src)) return;
+    pics.push(b);
+  });
+  // one very long page image can fill the row with its middle and lower parts
+  const tall = pics.find(b => b.h > b.w * 3);
+  for (const pos of ['50%', '100%']) if (tall && pics.length < 3) pics.push({ ...tall, pos });
+  return pics.slice(0, 3).map(th =>
+    `<img src="${th.src}" alt="" loading="lazy"${th.pos ? ` style="object-position: center ${th.pos}"` : ''}>`).join('');
+}
+
 function renderGrid() {
   grid.innerHTML = PROJECTS.filter(p => !FEATURED_SLUGS.includes(p.slug)).map(p => {
     const x = projectText(p);
@@ -50,6 +64,7 @@ function renderGrid() {
     <a href="project.html?p=${p.slug}">
       <span class="card-tag">${catLabel(p.cat)}</span>
       <div class="card-img"><img src="${p.cover.src}" width="${p.cover.w}" height="${p.cover.h}" alt="" loading="lazy" style="view-transition-name: cover-${p.slug}">${peek}</div>
+      <div class="card-thumbs">${cardThumbs(p)}</div>
       <div class="card-body">
         <div><h3>${x.title}</h3><p>${x.meta}</p></div>
         <span class="card-go" aria-hidden="true">↗</span>
