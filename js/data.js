@@ -1481,8 +1481,8 @@ window.PROJECTS = [
    {
     "t": "phones",
     "items": [
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/07.webp", "w": 1080, "h": 1920, "cap": ""},
-     {"t": "img", "src": "assets/work/fruitpop-animationvfx/08.webp", "w": 1080, "h": 1920, "cap": ""}
+     {"t": "img", "src": "assets/work/fruitpop-animationvfx/07.webp?v=2", "w": 1080, "h": 1920, "cap": ""},
+     {"t": "img", "src": "assets/work/fruitpop-animationvfx/08.webp?v=2", "w": 1080, "h": 1920, "cap": ""}
     ]
    }
   ],
