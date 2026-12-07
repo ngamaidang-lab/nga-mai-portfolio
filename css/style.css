@@ -893,3 +893,5 @@ body:not(.staged), body:not(.staged) .topbar { background: url("../assets/img/pa
 .hero-duck { z-index: 1; }
 .hero-duck.over-header { z-index: 31; }
 .scene-hero:has(.hero-duck) .hero-text, .scene-hero:has(.hero-duck) .scroll-more { z-index: 32; }
+/* no props left in the contact block: the letter takes the full width */
+.letter-scene { grid-template-columns: 1fr; }
